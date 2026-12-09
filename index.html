@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Radar da Reforma Tributária</title>
+<meta name="description" content="Painel de acompanhamento da reforma tributária do consumo (CBS, IBS e Imposto Seletivo): radar de atualizações por órgão, boletim diário, guia Entenda a reforma com abas sobre o que muda, contribuintes, incidência, créditos, regimes especiais e transição, simulador de CBS e IBS com as regras da calculadora oficial da Receita, linha do tempo, calendário, normas e notas SAP.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: a regulatory control room for tax-reform project teams
+   IDEA an air-traffic radar screen: every body (Senado, Receita, CGIBS, SAP, CFC...) owns a sector, every act is a blip
+   PICTURE the radar itself, sectors by body, rings by recency, blip size and colour by impact; then a lane timeline per body
+   COLOUR cobalt #1a33d6 screen band, white ground, ink #11131c, signal red for high impact and deadlines, teal for go-lives
+   TYPE Space Grotesk 600 display + Inter text
+   LAYOUT laptop: title, countdown and readout left of a large radar in the cobalt band, then sticky body chips; phone: title, radar, figures, readout */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0d17);--ink:light-dark(#11131c,#eceef6);--mute:light-dark(#555b6b,#a2a7b8);--line:light-dark(#e2e4ec,#262a3c);--soft:light-dark(#f3f5fb,#141828);--band:light-dark(#1a33d6,#10186b);--acc:light-dark(#1a33d6,#8d9bff);--red:light-dark(#d4361c,#ff7a5c);--teal:light-dark(#0a7d6c,#4fd3bd);--grey:light-dark(#7b8091,#8e93a4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,4.6vw,52px)}
+h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:6px}
+h3{font-size:18px}
+a{color:var(--acc)}
+button{font:500 15px Inter,sans-serif;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:8px;min-height:40px;padding:0 12px;cursor:pointer}
+button:hover{border-color:var(--acc)}
+button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+select,input[type=search]{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:44px}
+.band{padding-block:clamp(26px,3.6vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);margin:0 0 18px;max-width:72ch}
+.scroll{overflow-x:auto}
+.top{background:var(--band);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(26px,3.6vw,48px))}
+.top a{color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);grid-template-areas:"t r" "i r";column-gap:clamp(20px,4vw,56px);align-items:start}
+.ht{grid-area:t}.radwrap{grid-area:r;align-self:center}.info{grid-area:i}
+.sub{color:#d9deff;margin:10px 0 22px;max-width:52ch}
+.count{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.count b{font:700 clamp(48px,7vw,84px)/1 "Space Grotesk",sans-serif;letter-spacing:-.04em}
+.count span{color:#d9deff;max-width:24ch;font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.22);border-block:1px solid rgba(255,255,255,.22);margin-bottom:18px}
+.figs div{background:var(--band);padding:10px 10px 10px 0}
+.figs b{display:block;font:600 30px/1.1 "Space Grotesk",sans-serif}
+.figs span{font-size:13px;color:#d9deff}
+.read{background:rgba(0,0,0,.22);border-radius:10px;padding:14px 16px;min-height:150px}
+.read .meta{font-size:13px;color:#d9deff;display:flex;flex-wrap:wrap;gap:4px 10px;margin-bottom:4px}
+.read h3{font:600 18px/1.3 Inter,sans-serif;letter-spacing:0;margin-bottom:4px}
+.read p{margin:0 0 6px;font-size:15px;color:#eef0ff}
+.fig{position:relative;aspect-ratio:1;width:100%;max-width:540px;margin-inline:auto}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font:500 13px Inter,sans-serif}
+.blip{cursor:pointer}
+.sector{cursor:pointer}
+.sweep{animation:spin 7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.sweep{display:none}}
+.hint{font-size:13px;color:#d9deff;text-align:center;margin:8px 0 0}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.barin{display:flex;gap:6px;overflow-x:auto;padding-block:10px;align-items:center}
+.chip{flex:none;min-height:38px;border-radius:999px;font-size:14px;padding:0 13px;display:inline-flex;gap:7px;align-items:center}
+.chip small{font-size:13px;color:var(--mute)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] small{color:var(--bg)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(22px,3.4vw,52px);align-items:start}
+.pick{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0 12px}
+.headline{font:600 clamp(19px,2vw,22px)/1.35 "Space Grotesk",sans-serif;letter-spacing:-.01em;margin:0 0 16px}
+.blk h3{font:600 15px Inter,sans-serif;letter-spacing:0;display:flex;align-items:center;gap:8px;margin:14px 0 6px}
+.blk h3 i{width:10px;height:10px;border-radius:50%}
+.blk ul,.panel ul{margin:0;padding-left:18px}
+.blk li{margin:0 0 6px}
+.acts{margin-top:16px;background:var(--soft);border-radius:10px;padding:12px 16px}
+.panel{border:1px solid var(--line);border-radius:12px;padding:18px}
+.panel h3{margin-bottom:4px}
+.pnums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.pnums b{display:block;font:600 28px/1 "Space Grotesk",sans-serif}
+.pnums span{font-size:13px;color:var(--mute)}
+.plist{list-style:none;padding:0!important;margin:0 0 14px}
+.plist li{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.plist time{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sh{font:600 14px Inter,sans-serif;letter-spacing:0;color:var(--mute);margin:14px 0 4px}
+.orow{display:grid;grid-template-columns:minmax(7.5em,11em) minmax(0,1fr) 2.2em;gap:10px;align-items:center;width:100%;background:none;border:0;border-radius:6px;padding:5px 4px;min-height:36px;text-align:left}
+.orow:hover{background:var(--soft)}
+.orow .tr{height:14px;background:var(--soft);border-radius:3px;position:relative;overflow:hidden}
+.orow .tr i{position:absolute;inset:0 auto 0 0;background:var(--acc);border-radius:3px}
+.orow .tr em{position:absolute;inset:0 auto 0 0;background:var(--red);border-radius:3px}
+.orow b{text-align:right;font-variant-numeric:tabular-nums}
+.lanes{display:grid;grid-template-columns:minmax(6em,12em) minmax(0,1fr);row-gap:2px;font-size:14px}
+.ln{padding:8px 8px 8px 0;font-weight:600;display:flex;align-items:center;border-top:1px solid var(--line);cursor:pointer}
+.tk{position:relative;height:44px;border-top:1px solid var(--line)}
+.lanes .dim{opacity:.35}
+.axis{position:relative;height:24px;color:var(--mute);font-size:13px}
+.axis span{position:absolute;top:2px;white-space:nowrap;padding-left:4px;border-left:1px solid var(--line)}
+.nowl{position:absolute;top:0;bottom:0;width:0;border-left:2px solid var(--ink);pointer-events:none}
+.nowl span{position:absolute;top:-2px;left:4px;font-size:13px;font-weight:600;white-space:nowrap;background:var(--bg);padding:0 3px}
+.mk{position:absolute;padding:0;min-height:0;border:2px solid var(--bg);transform:translate(-50%,-50%);cursor:pointer}
+.mk.u{border-radius:50%}
+.mk.e{border-radius:2px;transform:translate(-50%,-50%) rotate(45deg)}
+.mk:hover,.mk.on{outline:2px solid var(--ink);outline-offset:1px}
+.i-alto{background:var(--red)}.i-medio{background:var(--acc)}.i-baixo{background:var(--grey)}
+.t-publicacao{background:var(--acc)}.t-vigencia{background:var(--teal)}.t-prazo{background:var(--red)}.t-reuniao{background:var(--grey)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin:12px 0 0}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px;border-radius:2px}
+.legend i.c{border-radius:50%}.legend i.d{transform:rotate(45deg)}
+.det{margin-top:14px;border-left:3px solid var(--acc);padding:4px 0 4px 14px;min-height:70px}
+.det h3{font:600 17px/1.35 Inter,sans-serif;letter-spacing:0;margin:2px 0 4px}
+.det p{margin:0 0 4px;max-width:80ch}
+.det .meta{font-size:13px;color:var(--mute)}
+.alt{background:var(--soft)}
+.cal{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg)}
+.calhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.calhead h3{font-size:22px;text-transform:capitalize}
+.grid7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.dow{font-size:13px;color:var(--mute);text-align:center;padding:4px 0}
+.day{min-height:64px;border-radius:6px;background:var(--soft);padding:4px 5px;font-size:13px;text-align:left;display:flex;flex-direction:column;gap:3px;border:1px solid transparent;color:var(--ink)}
+.day.out{visibility:hidden}
+.day.today{border-color:var(--ink)}
+.day.sel{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.day .n{font-weight:600}
+.day .ev{display:block;height:6px;border-radius:3px}
+.msum{margin:14px 0 8px;font-size:15px}
+.evlist{list-style:none;margin:0;padding:0}
+.evlist li{display:grid;grid-template-columns:3.4em 10px minmax(0,1fr);gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.evlist time{font-weight:600;font-variant-numeric:tabular-nums}
+.evlist i{width:10px;height:10px;border-radius:2px;display:inline-block}
+small.o{color:var(--mute);display:block;font-size:13px}
+.pend{display:grid;gap:10px}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:13px 15px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.prow h3{font:600 16px Inter,sans-serif;letter-spacing:0;margin-bottom:3px}
+.prow p{margin:0;font-size:15px;color:var(--mute)}
+.due{text-align:right;white-space:nowrap}
+.due b{display:block;font:600 21px "Space Grotesk",sans-serif}
+.due small{color:var(--mute);font-size:13px}
+.due.urg b{color:var(--red)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 14px}
+.filters input{flex:1 1 16em;max-width:28em}
+.item{display:grid;grid-template-columns:7em minmax(0,1fr);gap:16px;padding:15px 0;border-top:1px solid var(--line)}
+.item time{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.item h3{font:600 17px/1.35 Inter,sans-serif;letter-spacing:0;margin-bottom:4px}
+.item p{margin:0 0 6px;max-width:78ch}
+.tag{display:inline-block;font-size:13px;font-weight:500;padding:2px 9px;border-radius:999px;background:var(--soft);border:1px solid var(--line);margin:0 6px 4px 0;white-space:nowrap}
+.tag.alto{background:var(--red);color:#fff;border-color:transparent}
+.tag.medio{background:color-mix(in srgb,var(--acc) 18%,var(--bg));border-color:transparent}
+.empty{color:var(--mute);padding:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--ink)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--mute);margin:12px 0 0}
+.trans{display:grid;grid-template-columns:8.5em repeat(8,minmax(0,1fr));gap:3px;font-size:13px;min-width:640px}
+.trans .h{font-weight:600;text-align:center;padding:6px 0}
+.trans .h.now{color:var(--acc)}
+.trans .r{font-weight:600;padding:8px 6px 8px 0;font-size:14px}
+.cell{padding:8px 6px;border-radius:4px;line-height:1.25;color:#fff}
+.c-new{background:#1a33d6}.c-test{background:color-mix(in srgb,#1a33d6 40%,var(--bg));color:var(--ink)}
+.c-old{background:color-mix(in srgb,var(--grey) 75%,var(--bg))}.c-off{color:var(--mute);border:1px dashed var(--line)}
+.c-down{background:color-mix(in srgb,var(--grey) 40%,var(--bg));color:var(--ink)}
+.orgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));gap:12px}
+.org{border-top:3px solid var(--acc);padding:12px 0}
+.org h3{font-size:18px;margin-bottom:4px}
+.org p{margin:0 0 8px;font-size:15px}
+.org .k{font-size:13px;color:var(--mute);margin-bottom:8px}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "r" "i"}.radwrap{margin-bottom:20px}.hero .fig{max-width:480px}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.figs b{font-size:24px}.day{min-height:48px;padding:3px}.lanes{grid-template-columns:4.6em minmax(0,1fr);font-size:13px}.item{grid-template-columns:minmax(0,1fr);gap:2px}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left;flex:none}.prow{grid-template-columns:minmax(0,1fr)}.due{text-align:left}.orow{grid-template-columns:6.5em minmax(0,1fr) 2em}}
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,3.4vw,52px);align-items:start}
+.sform label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:500;color:var(--mute)}
+.sform input,.sform select{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:44px;width:100%}
+.sform input:disabled{background:var(--soft);color:var(--mute)}
+.srow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.srow3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sfull{margin-bottom:6px}
+.sfs{border:1px solid var(--line);border-radius:10px;padding:10px 14px 14px;margin:12px 0 0;background:var(--bg)}
+.sfs legend{font-weight:600;font-size:14px;padding:0 4px}
+.sfs details{margin-top:10px}.sfs summary{cursor:pointer;font-size:14px;font-weight:500;margin-bottom:8px}
+.spre{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:14px;font-size:14px;color:var(--mute)}
+.spre button{min-height:36px;font-size:14px;border-radius:999px}
+.sclass{font-size:14px;margin:0;min-height:1.5em}
+.snote{font-size:13px;color:var(--mute);margin:8px 0 0}
+.sres{position:sticky;top:70px}
+.stot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:12px}
+.stot div{background:var(--bg);padding:12px}
+.stot b{display:block;font:600 26px/1.1 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums}
+.stot span{font-size:13px;color:var(--mute)}
+.sres td.v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.smem{font-size:14px;color:var(--mute);margin:10px 0 0}
+.smem li{margin-bottom:4px}
+.serr{border-left:3px solid var(--red);padding:6px 12px;background:var(--soft);border-radius:4px}
+.sxml{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.sxml summary{cursor:pointer;font-weight:600;font-size:15px}
+.sxml pre{font:13px/1.45 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow:auto;max-height:320px}
+@media(max-width:900px){.sim{grid-template-columns:minmax(0,1fr)}.sres{position:static}}
+@media(max-width:600px){.srow,.srow3{grid-template-columns:minmax(0,1fr)}.stot b{font-size:21px}}
+.sfull>label{font-size:14px;font-weight:500;color:var(--mute);display:block;margin-bottom:4px}
+.f4in{display:flex;gap:0}
+.f4in input{border-radius:8px 0 0 8px!important}
+.f4in button{border-radius:0 8px 8px 0;border-left:0;min-width:44px;min-height:44px;font-size:16px}
+.f4{border:1px solid var(--acc);border-radius:10px;background:var(--bg);margin-top:6px;box-shadow:0 8px 24px rgba(0,0,0,.12);overflow:hidden}
+.f4f{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:end;padding:10px 12px;background:var(--soft);border-bottom:1px solid var(--line)}
+.f4f label{flex:1 1 9em}
+.f4f select{min-height:38px!important;padding:6px 8px!important;font-size:14px!important}
+.f4f .f4ck{flex-direction:row!important;align-items:center;gap:6px!important;flex:1 1 12em}
+.f4f .f4ck input{width:auto!important;min-height:0!important}
+.f4l{max-height:320px;overflow-y:auto}
+.f4r{display:grid;grid-template-columns:5em 3em minmax(0,1fr);gap:4px 10px;padding:8px 12px;border-top:1px solid var(--line);cursor:pointer;font-size:14px;align-items:baseline}
+.f4r:first-child{border-top:0}
+.f4r b{font-variant-numeric:tabular-nums}
+.f4r .cst{color:var(--mute);font-variant-numeric:tabular-nums}
+.f4r .t{display:block;font-size:13px;color:var(--mute)}
+.f4r .x{font-size:12px;padding:0 6px;border-radius:999px;background:var(--soft);border:1px solid var(--line);margin-left:4px;white-space:nowrap}
+.f4r:hover,.f4r.on{background:color-mix(in srgb,var(--acc) 12%,var(--bg))}
+.f4r mark{background:color-mix(in srgb,var(--acc) 25%,transparent);color:inherit;border-radius:2px}
+.f4n{font-size:13px;color:var(--mute);margin:0;padding:6px 12px;border-top:1px solid var(--line)}
+.f4e{padding:12px;color:var(--mute);font-size:14px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 22px}
+.jump a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:7px 14px;font-weight:500;font-size:15px}
+.jump a:hover{background:rgba(255,255,255,.14)}
+.ctabs{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0 14px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.ctabs .chip[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cpanel{padding-top:14px}
+.cpanel h3{margin:0 0 8px}
+.cpanel h3:not(:first-child),.cpanel .clist+h3,.cpanel ul+h3{margin-top:20px}
+.cpanel p{max-width:72ch}
+.cpanel ul{padding-left:20px}
+.clist{list-style:none;padding:0!important;margin:0}
+.clist li{padding:8px 0;border-top:1px solid var(--line)}
+.clist li:first-child{border-top:0}
+h3.ok::before,h3.no::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:1px}
+h3.ok::before{background:var(--teal)}h3.no::before{background:var(--red)}
+.depara{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.3fr);gap:14px;align-items:center;background:var(--band);color:#fff;border-radius:14px;padding:18px}
+.dp-col{display:flex;flex-direction:column;gap:6px}
+.dp-h{font-size:13px;color:#d9deff;font-weight:600}
+.dp-col span:not(.dp-h){border-radius:8px;padding:8px 10px;font:600 17px "Space Grotesk",sans-serif}
+.dp-col small{display:block;font:400 12px Inter,sans-serif;color:inherit;opacity:.8}
+.dp-old{background:rgba(255,255,255,.12);text-decoration:line-through;text-decoration-color:rgba(255,255,255,.5)}
+.dp-new{background:#fff;color:#1a33d6}
+.dp-2{min-height:84px;display:flex;flex-direction:column;justify-content:center}
+.dp-zero{border:1px dashed rgba(255,255,255,.6)}
+.dp-arrow{font:600 34px "Space Grotesk",sans-serif}
+.ccards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ccard{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.ccard b{font-family:"Space Grotesk",sans-serif;font-size:17px}
+.ccard p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+.ctime{list-style:none;padding:0;margin:0;border-left:3px solid var(--acc)}
+.ctime li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:10px 0 10px 16px;position:relative}
+.ctime li::before{content:"";position:absolute;left:-8px;top:16px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.ctime b{font:600 19px "Space Grotesk",sans-serif}
+.cgl{display:grid;grid-template-columns:minmax(9em,14em) minmax(0,1fr);gap:0;margin:0}
+.cgl dt{font-weight:600;padding:9px 12px 9px 0;border-top:1px solid var(--line)}
+.cgl dd{margin:0;padding:9px 0;border-top:1px solid var(--line)}
+#cp-muda td:first-child{white-space:nowrap}
+@media(max-width:600px){.ccards{grid-template-columns:minmax(0,1fr)}.ctime li{grid-template-columns:minmax(0,1fr);gap:2px}.cgl{grid-template-columns:minmax(0,1fr)}.cgl dd{border-top:0;padding-top:0}.depara{grid-template-columns:minmax(0,1fr)}.dp-arrow{transform:rotate(90deg);text-align:center}}
+</style>
+</head><body>
+
+
+<header class="top band">
+<div class="wrap hero">
+<div class="ht">
+<h1>Radar da Reforma Tributária</h1>
+<p class="sub" id="upd">Carregando as atualizações…</p>
+<nav class="jump" aria-label="Atalhos"><a href="#hoje">Boletim do dia</a><a href="#contexto">Entenda a reforma</a><a href="#simulador">Simulador de CBS e IBS</a></nav>
+</div>
+<div class="info">
+<div class="count" id="count"></div>
+<div class="figs" id="figs"></div>
+<div class="read" id="read" aria-live="polite"></div>
+</div>
+<div class="radwrap">
+<div class="fig" id="radar" role="group" aria-label="Radar: cada setor é um órgão, cada ponto é uma atualização; quanto mais perto do centro, mais recente"></div>
+<p class="hint">Cada fatia é um órgão. Quanto mais perto do centro, mais recente. Ponto vermelho é impacto alto. Toque num ponto para ler.</p>
+</div>
+</div>
+</header>
+
+<nav class="bar" aria-label="Filtrar por órgão"><div class="wrap barin" id="chips"></div></nav>
+
+<section class="band"><div class="wrap two">
+<div id="hoje">
+<h2>Boletim do dia</h2>
+<div class="pick"><label for="bsel">Edição</label><select id="bsel"></select></div>
+<p class="headline" id="bhead"></p>
+<div id="bcols"></div>
+<div class="acts" id="bacts"></div>
+</div>
+<div class="panel" id="painel"></div>
+</div></section>
+
+<section class="band alt" id="contexto"><div class="wrap">
+<h2>Entenda a reforma</h2>
+<p class="lede">O essencial da reforma tributária do consumo em linguagem simples: o que é, o que muda, quem paga, onde incide e como ficam créditos, regimes especiais e transição. Base: EC 132/2023, LC 214/2025, LC 227/2026 e os regulamentos da CBS e do IBS.</p>
+<div class="ctabs" role="tablist" aria-label="Assuntos">
+<button class="chip" role="tab" id="ct-oque" aria-controls="cp-oque" aria-selected="true">O que é</button>
+<button class="chip" role="tab" id="ct-muda" aria-controls="cp-muda" aria-selected="false" tabindex="-1">O que muda</button>
+<button class="chip" role="tab" id="ct-quem" aria-controls="cp-quem" aria-selected="false" tabindex="-1">Quem paga e quem sente</button>
+<button class="chip" role="tab" id="ct-incide" aria-controls="cp-incide" aria-selected="false" tabindex="-1">O que incide e o que não</button>
+<button class="chip" role="tab" id="ct-credito" aria-controls="cp-credito" aria-selected="false" tabindex="-1">Créditos e pagamento</button>
+<button class="chip" role="tab" id="ct-especial" aria-controls="cp-especial" aria-selected="false" tabindex="-1">Tratamentos especiais</button>
+<button class="chip" role="tab" id="ct-transicao" aria-controls="cp-transicao" aria-selected="false" tabindex="-1">Transição</button>
+<button class="chip" role="tab" id="ct-glossario" aria-controls="cp-glossario" aria-selected="false" tabindex="-1">Glossário</button>
+</div>
+
+<div class="cpanel" role="tabpanel" id="cp-oque" aria-labelledby="ct-oque">
+<div class="two">
+<div>
+<h3>Cinco tributos viram um IVA dual e um imposto seletivo</h3>
+<p>A reforma troca os tributos sobre o consumo por um <b>IVA dual</b>, o modelo de imposto sobre valor agregado usado em mais de 170 países. "Dual" porque são dois tributos com as mesmas regras: um federal e um de estados e municípios.</p>
+<ul>
+<li><b>CBS</b> (Contribuição sobre Bens e Serviços): federal, administrada pela Receita Federal. Substitui PIS e Cofins.</li>
+<li><b>IBS</b> (Imposto sobre Bens e Serviços): de estados, Distrito Federal e municípios, administrado pelo Comitê Gestor do IBS (CGIBS). Substitui ICMS e ISS.</li>
+<li><b>Imposto Seletivo (IS)</b>: federal e extrafiscal. Incide sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, para desestimular o consumo.</li>
+<li><b>IPI</b>: tem a alíquota zerada a partir de 2027, exceto para produtos que também são fabricados na Zona Franca de Manaus, onde ele protege a competitividade da região.</li>
+</ul>
+<h3>Por que mudar</h3>
+<p>O sistema atual é fragmentado (mercadoria paga ICMS, serviço paga ISS), cobra imposto sobre imposto, restringe créditos e gera guerra fiscal entre estados e muito litígio. O resultado é custo escondido no preço, investimento e exportação penalizados e alto custo para cumprir as regras.</p>
+</div>
+<div>
+<div class="depara" aria-label="De-para dos tributos">
+<div class="dp-col"><span class="dp-h">Hoje</span><span class="dp-old">PIS</span><span class="dp-old">Cofins</span><span class="dp-old">IPI</span><span class="dp-old">ICMS</span><span class="dp-old">ISS</span></div>
+<div class="dp-arrow" aria-hidden="true">→</div>
+<div class="dp-col"><span class="dp-h">Depois</span><span class="dp-new dp-2">CBS <small>federal</small></span><span class="dp-zero">IPI zero <small>exceto ZFM</small></span><span class="dp-new dp-2">IBS <small>estados e municípios</small></span></div>
+</div>
+<p class="note">E mais o Imposto Seletivo, cobrado uma única vez sobre bens específicos.</p>
+<h3>Os princípios</h3>
+<ul class="clist">
+<li><b>Base ampla:</b> alcança bens materiais e imateriais, direitos e serviços, sem a divisão mercadoria × serviço.</li>
+<li><b>Não cumulatividade plena:</b> o que foi pago na compra vira crédito, com poucas exceções.</li>
+<li><b>Destino:</b> o tributo vai para o estado e o município onde está quem consome, e não onde está quem vende.</li>
+<li><b>Cobrança por fora:</b> CBS e IBS não entram na própria base e aparecem destacados na nota.</li>
+<li><b>Alíquota única por ente:</b> cada ente fixa a sua (a União, cada estado e cada município), e as exceções só podem estar na lei complementar.</li>
+<li><b>Neutralidade e transparência:</b> o tributo não deve mudar decisões de negócio, e o consumidor vê quanto paga.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="cpanel" role="tabpanel" id="cp-muda" aria-labelledby="ct-muda" hidden>
+<div class="scroll"><table class="stack"><thead><tr><th>Tema</th><th>Hoje</th><th>Com a reforma</th></tr></thead><tbody>
+<tr><td><b>Base</b></td><td>Fragmentada: ICMS e IPI sobre mercadorias, ISS sobre serviços listados, PIS e Cofins sobre receita.</td><td>Ampla: qualquer operação com bens (inclusive imóveis, intangíveis e direitos) e serviços.</td></tr>
+<tr><td><b>Onde se paga</b></td><td>Em grande parte na origem (ICMS); ISS no município do prestador, na regra geral.</td><td>No destino: local de entrega do bem ou de consumo do serviço.</td></tr>
+<tr><td><b>Crédito</b></td><td>Restrito: crédito físico no ICMS e conceito de insumo no PIS/Cofins. Muito litígio.</td><td>Crédito financeiro amplo: tudo o que foi tributado na compra, exceto uso e consumo pessoal.</td></tr>
+<tr><td><b>Cálculo</b></td><td>Por dentro: o imposto integra a própria base, e há imposto sobre imposto.</td><td>Por fora: CBS e IBS não integram a própria base nem a base um do outro. O IPI também fica fora da base.</td></tr>
+<tr><td><b>Alíquotas</b></td><td>Dezenas por estado e por produto, com benefícios negociados.</td><td>Uma alíquota por ente, com redutores fixos da lei (60%, 30% ou 100%) para setores definidos.</td></tr>
+<tr><td><b>Benefícios fiscais</b></td><td>Guerra fiscal entre estados.</td><td>Só os previstos na lei complementar. Os de ICMS acabam com o imposto, com fundo de compensação até 2032.</td></tr>
+<tr><td><b>Pagamento</b></td><td>Guia emitida e paga pelo contribuinte.</td><td>Guia e também split payment: o tributo é separado no momento do pagamento.</td></tr>
+<tr><td><b>Apuração</b></td><td>Várias declarações por tributo e por ente.</td><td>Apuração assistida: o fisco monta débitos e créditos a partir dos documentos eletrônicos e dos pagamentos.</td></tr>
+<tr><td><b>Saldo credor</b></td><td>Crédito acumulado difícil de recuperar, sobretudo no ICMS de exportadores.</td><td>Ressarcimento com prazos definidos em lei.</td></tr>
+<tr><td><b>Nota fiscal</b></td><td>Campos de ICMS, IPI, PIS, Cofins e ISS.</td><td>Novo grupo IBSCBS em todos os documentos eletrônicos, com CST e classificação tributária (cClassTrib).</td></tr>
+</tbody></table></div>
+<p class="note">Na prática, a empresa revê preço e margem, contratos de longo prazo, cadastros fiscais (CST, cClassTrib, NCM/NBS), regras de crédito, fluxo de caixa (split payment) e os sistemas que emitem notas e apuram tributos.</p>
+</div>
+
+<div class="cpanel" role="tabpanel" id="cp-quem" aria-labelledby="ct-quem" hidden>
+<div class="two">
+<div>
+<h3>Quem é contribuinte</h3>
+<ul class="clist">
+<li><b>Quem fornece bens ou serviços com habitualidade</b> ou em volume que caracterize atividade econômica. Inclui pessoa física nessa situação.</li>
+<li><b>Quem importa</b> bens ou serviços.</li>
+<li><b>Responsáveis:</b> plataformas digitais que intermedeiam vendas, o adquirente em hipóteses da lei (por exemplo, quando compra de fornecedor do exterior) e outros casos de responsabilidade solidária.</li>
+<li><b>Simples Nacional:</b> pode recolher CBS e IBS dentro do DAS ou optar por recolhê-los pelo regime regular. Dentro do DAS, o crédito do cliente fica limitado ao valor pago no Simples. No regime regular, o cliente toma o crédito cheio. A opção é semestral.</li>
+<li><b>MEI:</b> continua com o valor fixo mensal.</li>
+<li><b>Nanoempreendedor:</b> pessoa física com receita até metade do limite do MEI não é contribuinte, salvo se optar.</li>
+</ul>
+<h3>Quem não é</h3>
+<p>Quem compra para consumo próprio, sem atividade econômica, não é contribuinte: arca com o tributo no preço e o vê destacado na nota. Famílias de baixa renda podem receber parte de volta pelo cashback.</p>
+</div>
+<div>
+<h3>Quem sente o quê</h3>
+<div class="ccards">
+<div class="ccard"><b>Empresas</b><p>Preço e margem, contratos, crédito amplo, caixa com split payment, cadastros, notas e apuração. Os sistemas (ERP, emissores, folha de compras) precisam de ajuste.</p></div>
+<div class="ccard"><b>Fiscal, contabilidade e TI</b><p>Novas obrigações (DF-e com IBS/CBS, apuração assistida, DeRE), novas contas contábeis e convivência de dois sistemas até 2033.</p></div>
+<div class="ccard"><b>Consumidores</b><p>Tributo visível na nota e cashback para baixa renda. O efeito no preço varia por setor.</p></div>
+<div class="ccard"><b>Estados e municípios</b><p>Perdem a autonomia de conceder benefícios, ganham arrecadação no destino e passam a decidir juntos no Comitê Gestor.</p></div>
+<div class="ccard"><b>Setores com regime próprio</b><p>Saúde, educação, alimentos, agro, serviços financeiros, imóveis, combustíveis e outros têm reduções ou regras específicas.</p></div>
+<div class="ccard"><b>Exportadores</b><p>Exportação imune, com manutenção dos créditos e ressarcimento mais rápido do saldo.</p></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="cpanel" role="tabpanel" id="cp-incide" aria-labelledby="ct-incide" hidden>
+<div class="two">
+<div>
+<h3 class="ok">Incide</h3>
+<ul class="clist">
+<li>Operações onerosas com <b>bens</b> (móveis, imóveis, materiais e imateriais, inclusive direitos) e com <b>serviços</b>: venda, locação, cessão, licenciamento, prestação de serviço, entre outras.</li>
+<li><b>Importação</b> de bens e serviços, inclusive de serviços digitais do exterior.</li>
+<li>Algumas operações <b>sem pagamento</b>: brindes e bonificações (há exceções), fornecimento a parte relacionada abaixo do valor de mercado e bens usados por sócios e empregados para fins pessoais.</li>
+<li>Na base entram também <b>juros, multas, encargos, frete, seguro e o Imposto Seletivo</b> cobrados junto com a operação. ICMS, ISS e IPI ficam fora, assim como o desconto incondicional.</li>
+</ul>
+<p class="note">Para ver a base montada, use o simulador abaixo, em "Acréscimos e deduções da base".</p>
+</div>
+<div>
+<h3 class="no">Não incide</h3>
+<ul class="clist">
+<li><b>Exportações</b> de bens e serviços (imunes, com manutenção dos créditos).</li>
+<li><b>Relação de emprego:</b> serviços de empregados, administradores e conselheiros.</li>
+<li><b>Operações societárias e financeiras de capital:</b> dividendos e juros sobre capital próprio, integralização e devolução de capital, fusão, cisão e incorporação.</li>
+<li><b>Doações sem contraprestação</b> e transmissão de bens por herança.</li>
+<li><b>Transferências entre estabelecimentos</b> do mesmo contribuinte. A nota continua obrigatória.</li>
+</ul>
+<h3>Imunidades da Constituição</h3>
+<ul class="clist">
+<li>Entidades religiosas e templos, partidos políticos e suas fundações, sindicatos de trabalhadores e instituições de educação e de assistência social sem fins lucrativos.</li>
+<li>Livros, jornais, periódicos e o papel destinado à impressão.</li>
+<li>Fonogramas e videofonogramas musicais de autores brasileiros.</li>
+<li>Ouro como ativo financeiro.</li>
+<li>Rádio e TV abertas, de recepção livre e gratuita.</li>
+</ul>
+<p class="note">Compras da administração pública seguem regra própria: o tributo é reduzido e a arrecadação fica com o ente comprador.</p>
+</div>
+</div>
+</div>
+
+<div class="cpanel" role="tabpanel" id="cp-credito" aria-labelledby="ct-credito" hidden>
+<div class="two">
+<div>
+<h3>Crédito amplo, com uma condição</h3>
+<ul class="clist">
+<li><b>Dá crédito</b> tudo o que foi tributado na compra e usado na atividade: insumos, mercadorias, serviços, material de uso e consumo da empresa, energia, frete e ativo imobilizado.</li>
+<li><b>Não dá crédito</b> o bem ou serviço de uso ou consumo pessoal (joias, obras de arte, bebidas alcoólicas, tabaco, armas, entre outros listados), salvo exceções ligadas à atividade.</li>
+<li><b>Condição:</b> o crédito só pode ser usado quando o débito do fornecedor estiver extinto, seja pago pelo fornecedor, pelo split payment ou pelo próprio adquirente (LC 214, art. 47).</li>
+<li><b>O Imposto Seletivo não gera crédito.</b></li>
+<li><b>Saldo credor:</b> pode ser compensado nos meses seguintes ou ressarcido, nos prazos da lei.</li>
+</ul>
+</div>
+<div>
+<h3>Como se paga</h3>
+<ul class="clist">
+<li><b>Apuração mensal e assistida:</b> Receita e Comitê Gestor montam a apuração com os documentos eletrônicos e os pagamentos, e o contribuinte confere e ajusta.</li>
+<li><b>Split payment:</b> no pagamento (cartão, Pix, boleto), a parte dos tributos vai direto para o fisco, e o fornecedor recebe o valor líquido. A previsão é começar de forma facultativa entre empresas no 2º semestre de 2027.</li>
+<li><b>Recolhimento pelo adquirente:</b> o comprador pode pagar o tributo da operação para liberar o próprio crédito.</li>
+<li><b>Documentos fiscais:</b> NF-e, NFC-e, NFS-e, CT-e e outros trazem o grupo IBSCBS: CST, cClassTrib, base, alíquotas e valores.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="cpanel" role="tabpanel" id="cp-especial" aria-labelledby="ct-especial" hidden>
+<div class="two">
+<div>
+<h3>Reduções e alíquota zero</h3>
+<ul class="clist">
+<li><b>Redução de 60%:</b> educação, saúde, dispositivos médicos e de acessibilidade, medicamentos, alimentos do Anexo VII, produtos de higiene de baixa renda, produtos agropecuários e insumos, produções artísticas e culturais, segurança nacional, entre outros.</li>
+<li><b>Redução de 30%:</b> profissões intelectuais regulamentadas, como advogados, contadores, engenheiros, arquitetos e economistas, entre outras listadas na lei.</li>
+<li><b>Alíquota zero:</b> Cesta Básica Nacional (Anexo I), hortícolas, frutas e ovos, alguns medicamentos e dispositivos, ProUni, entre outros.</li>
+<li><b>Isenções específicas:</b> por exemplo, o transporte público coletivo e os automóveis para pessoas com deficiência e taxistas.</li>
+</ul>
+<p class="note">Cada caso tem um código de classificação tributária (cClassTrib). O matchcode do simulador lista todos, com a redução de cada um.</p>
+</div>
+<div>
+<h3>Regimes específicos</h3>
+<p>Têm regras próprias de base, alíquota ou crédito: combustíveis (monofásico, por litro), serviços financeiros, planos de saúde, concursos de prognósticos, bens imóveis, cooperativas, hotelaria e parques, bares e restaurantes, agências de turismo, sociedades anônimas do futebol, missões diplomáticas, Zona Franca de Manaus e áreas de livre comércio.</p>
+<h3>Cashback</h3>
+<p>Famílias de baixa renda do CadÚnico recebem de volta parte do tributo pago. São 100% da CBS e 20% do IBS no gás de cozinha, 50% da CBS e 20% do IBS em energia, água, esgoto e telecomunicações, e 20% nos demais casos. Os entes podem aumentar os percentuais.</p>
+<h3>Imposto Seletivo</h3>
+<p>Incide sobre veículos, embarcações e aeronaves, fumígenos, bebidas alcoólicas, bebidas açucaradas, bens minerais extraídos e concursos de prognósticos. É cobrado uma única vez, não gera crédito e, salvo na extração mineral, não incide na exportação. As alíquotas de 2027 estão na MP 1.399/2026, ainda em tramitação.</p>
+</div>
+</div>
+</div>
+
+<div class="cpanel" role="tabpanel" id="cp-transicao" aria-labelledby="ct-transicao" hidden>
+<ol class="ctime">
+<li><b>2026</b><span>Ano de teste: CBS de 0,9% e IBS de 0,1% destacados na nota e compensáveis com PIS e Cofins. Quem cumpre as obrigações acessórias fica dispensado de recolher.</span></li>
+<li><b>2027</b><span>A CBS começa com a alíquota cheia, PIS e Cofins acabam, o IPI é zerado (exceto ZFM) e o Imposto Seletivo começa. O IBS segue em teste: 0,05% estadual e 0,05% municipal.</span></li>
+<li><b>2028</b><span>Mesma configuração de 2027.</span></li>
+<li><b>2029 a 2032</b><span>ICMS e ISS caem para 90%, 80%, 70% e 60% das alíquotas atuais, e o IBS sobe na mesma medida. Os benefícios de ICMS encolhem junto, com compensação pelo fundo próprio.</span></li>
+<li><b>2033</b><span>Modelo pleno: ICMS e ISS extintos, só CBS, IBS e IS.</span></li>
+<li><b>2029 a 2078</b><span>A partilha do IBS entre estados e municípios migra aos poucos da origem para o destino, ao longo de 50 anos.</span></li>
+</ol>
+<p class="note">O quadro "De 2026 a 2033", mais abaixo nesta página, mostra a mesma transição ano a ano. O que ainda está em aberto (alíquota de referência, Imposto Seletivo, split payment) fica em "O que ainda falta definir".</p>
+</div>
+
+<div class="cpanel" role="tabpanel" id="cp-glossario" aria-labelledby="ct-glossario" hidden>
+<dl class="cgl">
+<dt>Alíquota de referência</dt><dd>Alíquota calculada para manter a arrecadação atual e fixada por resolução do Senado. Vale para o ente que não fixar a sua.</dd>
+<dt>Apuração assistida</dt><dd>Apuração feita pelo fisco com base nos documentos eletrônicos e pagamentos, que o contribuinte confere e ajusta.</dd>
+<dt>CBS</dt><dd>Contribuição sobre Bens e Serviços, federal. Substitui PIS e Cofins.</dd>
+<dt>cClassTrib</dt><dd>Código de classificação tributária: diz qual tratamento a operação recebe (integral, redução, isenção…). Vai na nota, junto com o CST.</dd>
+<dt>CGIBS</dt><dd>Comitê Gestor do IBS: órgão de estados e municípios que arrecada, distribui e regulamenta o IBS.</dd>
+<dt>Crédito financeiro</dt><dd>Crédito de tudo o que foi tributado na compra, sem precisar provar que o item é "insumo".</dd>
+<dt>CST</dt><dd>Código de situação tributária do IBS e da CBS (000 integral, 200 redução, 410 imunidade e não incidência…).</dd>
+<dt>DeRE</dt><dd>Declaração de regimes específicos, usada por setores como o financeiro.</dd>
+<dt>Destino</dt><dd>Princípio de que o tributo pertence ao local de consumo.</dd>
+<dt>DF-e</dt><dd>Documentos fiscais eletrônicos: NF-e, NFC-e, NFS-e, CT-e e outros.</dd>
+<dt>IBS</dt><dd>Imposto sobre Bens e Serviços, de estados e municípios. Substitui ICMS e ISS.</dd>
+<dt>Imposto Seletivo</dt><dd>Imposto federal sobre bens e serviços prejudiciais à saúde ou ao meio ambiente.</dd>
+<dt>IVA dual</dt><dd>Dois impostos sobre valor agregado com as mesmas regras, um federal (CBS) e um subnacional (IBS).</dd>
+<dt>Não cumulatividade</dt><dd>Cada etapa paga só sobre o valor que agrega, porque desconta o que já foi pago antes.</dd>
+<dt>Por fora</dt><dd>O tributo não integra a própria base e aparece separado do preço.</dd>
+<dt>Split payment</dt><dd>Separação automática do tributo no pagamento, que vai direto ao fisco.</dd>
+</dl>
+</div>
+<p class="note">Resumo informativo para orientação, não substitui parecer jurídico ou fiscal. Textos oficiais: <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm" rel="noopener">EC 132/2023</a> e <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" rel="noopener">LC 214/2025</a>.</p>
+</div></section>
+
+<section class="band" id="simulador"><div class="wrap">
+<h2>Simulador de CBS e IBS</h2>
+<p class="lede">Calcule CBS e IBS de um item com as regras da calculadora oficial da Receita: a mesma composição da base, as reduções de cada cClassTrib e o mesmo arredondamento. Use para conferir valores de nota, de multa e juros e de testes. A conta roda no seu navegador; nada é enviado.</p>
+<div class="sim">
+<form class="sform" id="sform" autocomplete="off" onsubmit="return false">
+<div class="spre" role="group" aria-label="Exemplos prontos"><span>Exemplos:</span>
+<button type="button" data-p="venda">Venda R$ 100</button>
+<button type="button" data-p="is">Venda + IS 5%</button>
+<button type="button" data-p="jur">Multa e juros 250 por dentro</button>
+<button type="button" data-p="med">Medicamento (redução 60%)</button>
+<button type="button" data-p="t26">Ano-teste 2026</button></div>
+<div class="srow">
+<label>Data do fato gerador<input type="date" id="s_data" value="2027-03-10"></label>
+<label>Como informar o valor<select id="s_modo"><option value="fora">Por fora: valor sem CBS/IBS</option><option value="dentro">Por dentro: total que já inclui CBS/IBS</option></select></label>
+</div>
+<div class="sfull"><label for="s_busca">Classificação tributária (cClassTrib)</label>
+<div class="f4in"><input type="text" id="s_busca" role="combobox" aria-expanded="false" aria-controls="s_f4" aria-autocomplete="list" placeholder="Código ou palavra: 000001, medicamento, exportação…"><button type="button" id="s_f4btn" aria-label="Abrir a lista de classificações" title="Abrir a lista (F4)">▾</button></div>
+<div class="f4" id="s_f4" hidden>
+<div class="f4f"><label>CST<select id="s_f4cst"><option value="">Todos</option></select></label><label>Tipo de alíquota<select id="s_f4tipo"><option value="">Todos</option><option>Padrão</option><option>Sem alíquota</option><option>Uniforme setorial</option><option>Uniforme nacional (referência)</option><option>Fixa</option></select></label><label class="f4ck"><input type="checkbox" id="s_f4nfe" checked> Só as que valem para NF-e</label></div>
+<div class="f4l" id="s_f4l" role="listbox" aria-label="Classificações tributárias"></div>
+<p class="f4n" id="s_f4n"></p>
+</div></div>
+<p class="sclass" id="s_class"></p>
+<fieldset class="sfs"><legend>Alíquotas nominais (%)</legend>
+<div class="srow3"><label>CBS<input inputmode="decimal" id="s_acbs"></label><label>IBS estadual<input inputmode="decimal" id="s_auf"></label><label>IBS municipal<input inputmode="decimal" id="s_amun"></label></div>
+<p class="snote" id="s_anota"></p></fieldset>
+<fieldset class="sfs"><legend id="s_lval">Valores (R$)</legend>
+<div class="srow3" id="s_campos"></div>
+<details><summary>Acréscimos e deduções da base</summary><div class="srow3" id="s_extra"></div></details>
+</fieldset>
+</form>
+<div class="sres" aria-live="polite">
+<div id="s_out"></div>
+<details class="sxml"><summary>Grupo IBSCBS do XML</summary><pre id="s_xml"></pre><button type="button" id="s_copy">Copiar XML</button></details>
+<details class="sxml"><summary>Conferido contra a calculadora oficial</summary><div id="s_conf"></div></details>
+</div>
+</div>
+</div></section>
+
+<section class="band alt" id="linha"><div class="wrap">
+<h2>Linha do tempo por órgão</h2>
+<p class="lede">Uma faixa por órgão. À esquerda da linha de hoje, o que já saiu; à direita, as datas marcadas. Toque numa marca para ver o detalhe.</p>
+<div class="scroll"><div id="lanes" style="min-width:560px"></div></div>
+<div class="legend"><span><i class="c i-alto"></i>Ato publicado, impacto alto</span><span><i class="c i-medio"></i>Impacto médio</span><span><i class="c i-baixo"></i>Impacto baixo</span><span><i class="d t-prazo"></i>Prazo</span><span><i class="d t-vigencia"></i>Entra em vigor</span><span><i class="d t-publicacao"></i>Publicação prevista</span><span><i class="d t-reuniao"></i>Reunião ou votação</span></div>
+<div class="det" id="ldet"></div>
+</div></section>
+
+<section class="band" id="mapa"><div class="wrap two">
+<div class="cal">
+<div class="calhead"><button id="prev" aria-label="Mês anterior">‹</button><h3 id="mtitle"></h3><button id="next" aria-label="Próximo mês">›</button></div>
+<div class="grid7" id="cal"></div>
+<p class="msum" id="msum"></p>
+<ul class="evlist" id="evlist"></ul>
+</div>
+<div id="pendencias">
+<h2>O que ainda falta definir</h2>
+<p class="lede">Decisões em aberto, com quem decide e o prazo quando existe.</p>
+<div class="pend" id="pend"></div>
+</div>
+</div></section>
+
+<section class="band alt" id="atualizacoes"><div class="wrap">
+<h2>Todas as atualizações</h2>
+<p class="lede" id="flede"></p>
+<div class="filters"><input type="search" id="q" placeholder="Buscar: DeRE, split, alíquota, 3857590…" aria-label="Buscar atualizações"><span id="imp"></span></div>
+<div id="feed"></div>
+</div></section>
+
+<section class="band" id="normas"><div class="wrap">
+<h2>Normas que estruturam a reforma</h2>
+<p class="lede">Da emenda constitucional aos atos técnicos, com a situação atual de cada um.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Norma</th><th>Data</th><th>Órgão</th><th>Situação</th><th>O que faz</th></tr></thead><tbody id="ntab"></tbody></table></div>
+</div></section>
+
+<section class="band alt" id="sap"><div class="wrap">
+<h2>SAP e notas técnicas</h2>
+<p class="lede">Notas SAP para CBS, IBS e IS e as notas técnicas que elas implementam. Comece pela nota mestra 3561376 e pelo Note Analyzer.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Nota</th><th>Liberada</th><th>Área</th><th>O que faz</th></tr></thead><tbody id="stab"></tbody></table></div>
+<h3 style="margin:28px 0 8px">Notas técnicas dos documentos fiscais</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>NT</th><th>Assunto</th><th>Produção</th></tr></thead><tbody id="nttab"></tbody></table></div>
+<p class="note">Números de notas SAP vêm de fontes públicas e consultorias. Confirme versão e pré-requisitos no SAP for Me antes de aplicar.</p>
+</div></section>
+
+<section class="band" id="transicao"><div class="wrap">
+<h2>De 2026 a 2033: o que liga e o que desliga</h2>
+<p class="lede">2026 é teste. Em 2027 a CBS substitui PIS e Cofins. De 2029 a 2032 o ICMS e o ISS encolhem enquanto o IBS cresce, até o modelo pleno em 2033.</p>
+<div class="scroll"><div class="trans" id="trans"></div></div>
+<div class="legend"><span><i class="c-new"></i>Tributo novo em cobrança</span><span><i class="c-test"></i>Teste</span><span><i class="c-old"></i>Tributo atual</span><span><i class="c-down"></i>Em redução</span></div>
+</div></section>
+
+<section class="band alt" id="orgaos"><div class="wrap">
+<h2>Quem decide o quê</h2>
+<p class="lede">Os órgãos e entidades acompanhados, o papel de cada um e quanto cada um mexeu na reforma nos últimos 30 dias.</p>
+<div class="orgs" id="orgs"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p>Atualizado diariamente a partir do Diário Oficial, Receita Federal, Comitê Gestor do IBS, Senado, Câmara, TCU, STF, Portal NF-e, conselhos de contabilidade e fontes públicas sobre notas SAP. Conteúdo informativo, não substitui parecer jurídico ou fiscal: confirme sempre no texto oficial.</p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(u||'')?esc(u):'';
+const pd=s=>{const[y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
+const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const MS=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const p2=n=>String(n).padStart(2,'0');
+const fd=s=>{if(!s)return'';const d=pd(s);return p2(d.getDate())+'/'+p2(d.getMonth()+1)+'/'+d.getFullYear()};
+const fds=s=>{const d=pd(s);return p2(d.getDate())+'/'+p2(d.getMonth()+1)};
+const fl=s=>{const d=pd(s);return d.getDate()+' de '+MES[d.getMonth()]+' de '+d.getFullYear()};
+const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const key=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate());
+const days=s=>Math.round((pd(s)-today)/864e5);
+const age=s=>-days(s);
+const IMP={alto:'Impacto alto',medio:'Impacto médio',baixo:'Impacto baixo'};
+const TIP={publicacao:'Publicação',vigencia:'Entra em vigor',prazo:'Prazo',reuniao:'Reunião ou votação'};
+const ORG=[
+ {k:'senado',n:'Senado',s:'Senado',re:/Senado|CAE/},
+ {k:'congresso',n:'Câmara e Congresso',s:'Câmara',re:/C[âa]mara|Congresso/},
+ {k:'gov',n:'Presidência e Fazenda',s:'Governo',re:/Presid|\bMF\b|Fazenda|Planalto|Executivo|Suframa|^Lei$/},
+ {k:'rfb',n:'Receita Federal',s:'Receita',re:/Receita|RFB/},
+ {k:'cgibs',n:'Comitê Gestor do IBS',s:'CGIBS',re:/CGIBS|Comit[eê] Gestor/},
+ {k:'tcu',n:'TCU',s:'TCU',re:/TCU/},
+ {k:'stf',n:'STF',s:'STF',re:/STF|Supremo/},
+ {k:'dfe',n:'Portal DF-e',s:'DF-e',re:/DF-e|NF-e|NFS-e|CT-e|ENCAT|Portal/},
+ {k:'sap',n:'SAP',s:'SAP',re:/\bSAP\b/},
+ {k:'contab',n:'Conselhos de contabilidade',s:'CFC',re:/CFC|CRC|Fenacon|Contab/},
+ {k:'estados',n:'Estados e municípios',s:'UF',re:/Comsefaz|Confaz|Sefaz|Estados|Munic|CNM|FNP/},
+ {k:'ent',n:'Empresas e entidades',s:'Entidades',re:/Empresas|CNI|CNT|CNA|CNC|Fiesp|OAB|Entidade/}];
+const OK=Object.fromEntries(ORG.map(o=>[o.k,o]));
+const orgsOf=s=>{const r=ORG.filter(o=>o.re.test(s||'')).map(o=>o.k);return r.length?r:['ent']};
+const inOrg=s=>sel==='todos'||orgsOf(s).includes(sel);
+const rnd=t=>{let h=7;for(const c of String(t))h=(h*31+c.charCodeAt(0))%2147483647;h=h*16807%2147483647;return h/2147483647};
+let D=null,sel='todos',cm=null,dsel=null,imp='todos',pick=null;
+
+function setOrg(k,scroll){sel=OK[k]?k:'todos';try{history.replaceState(null,'',sel==='todos'?location.pathname+location.search:'#orgao-'+sel)}catch(e){}
+  pick=null;renderAll();if(scroll)$('hoje').scrollIntoView({behavior:'smooth'})}
+function figs(){
+  const n7=D.atualizacoes.filter(u=>age(u.data)>=0&&age(u.data)<=7).length;
+  const a30=D.atualizacoes.filter(u=>u.impacto==='alto'&&age(u.data)>=0&&age(u.data)<=30).length;
+  const p15=D.eventos.filter(e=>e.tipo==='prazo'&&days(e.data)>=0&&days(e.data)<=15).length;
+  $('figs').innerHTML=`<div><b>${n7}</b><span>novidades em 7 dias</span></div><div><b>${a30}</b><span>de impacto alto em 30 dias</span></div><div><b>${p15}</b><span>prazos nos próximos 15 dias</span></div>`;
+  $('upd').textContent='Atualizado em '+fl(D.atualizado)+'. Senado, Receita, Comitê Gestor, Portal DF-e, SAP, conselhos de contabilidade e demais órgãos num só painel.';
+  const d=days(D.marco.data);
+  $('count').innerHTML=d>0?`<b>${d} dias</b><span>${esc(D.marco.rotulo)}</span>`:`<b>${fd(D.marco.data)}</b><span>${esc(D.marco.rotulo)}</span>`;
+}
+function readout(){
+  const list=D.atualizacoes.filter(u=>inOrg(u.orgao)).sort((a,b)=>a.data<b.data?1:-1);
+  const u=pick!==null?D.atualizacoes[pick]:(list.find(x=>x.impacto==='alto')||list[0]);
+  if(!u){$('read').innerHTML='<p>Nenhuma atualização deste órgão no radar ainda.</p>';return}
+  $('read').innerHTML=`<div class="meta"><span>${fd(u.data)}</span><span>${esc(u.orgao)}</span><span>${esc(u.tipo)}</span><span>${IMP[u.impacto]||''}</span></div><h3>${esc(u.titulo)}</h3><p>${esc(u.resumo)}</p>${safe(u.link)?`<a href="${safe(u.link)}" rel="noopener">Abrir a fonte</a>`:''}`;
+}
+const actOrgs=()=>ORG.filter(o=>D.atualizacoes.some(u=>orgsOf(u.orgao)[0]===o.k));
+function radar(){
+  const box=$('radar'),W=box.clientWidth,H=box.clientHeight;if(!W)return;
+  const S=Math.min(W,H),cx=W/2,cy=H/2,pad=S<460?64:50,R=S/2-pad,DM=60;
+  const rr=d=>R*(.1+.9*Math.sqrt(Math.min(Math.max(d,0),DM)/DM));
+  const act=actOrgs(),n=act.length||1,span=2*Math.PI/n,a0=-Math.PI/2;
+  const pt=(a,r)=>[cx+r*Math.cos(a),cy+r*Math.sin(a)];
+  const wedge=(a,b,r)=>{const[x1,y1]=pt(a,r),[x2,y2]=pt(b,r);return`M${cx},${cy}L${x1},${y1}A${r},${r} 0 ${b-a>Math.PI?1:0} 1 ${x2},${y2}Z`};
+  let h=`<defs><radialGradient id="rg"><stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></radialGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient></defs>`;
+  h+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="url(#rg)" stroke="rgba(255,255,255,.5)"/>`;
+  const si=act.findIndex(o=>o.k===sel);
+  if(si>=0)h+=`<path d="${wedge(a0+si*span,a0+(si+1)*span,R)}" fill="rgba(255,255,255,.16)"/>`;
+  h+=`<g class="sweep" style="transform-origin:${cx}px ${cy}px"><path d="${wedge(-0.9,0,R)}" fill="url(#sw)"/></g>`;
+  [7,15,30,60].forEach(d=>{h+=`<circle cx="${cx}" cy="${cy}" r="${rr(d)}" fill="none" stroke="rgba(255,255,255,.22)" stroke-dasharray="${d===60?'':'3 4'}"/>`});
+  act.forEach((o,i)=>{const[x,y]=pt(a0+i*span,R);h+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="rgba(255,255,255,.2)"/>`});
+  [7,30].forEach(d=>{h+=`<text x="${cx-5}" text-anchor="end" y="${cy-rr(d)-4}" fill="rgba(255,255,255,.75)">${d} dias</text>`});
+  const col={alto:'#ff7a5c',medio:'#ffffff',baixo:'#aab4ff'},sz={alto:7.5,medio:5.5,baixo:4};
+  D.atualizacoes.forEach((u,j)=>{const k=orgsOf(u.orgao)[0],i=act.findIndex(o=>o.k===k);if(i<0)return;
+    const a=a0+i*span+span*(.14+.72*rnd(u.titulo+u.data)),r=rr(age(u.data)),[x,y]=pt(a,r);
+    const dim=sel!=='todos'&&!orgsOf(u.orgao).includes(sel);
+    h+=`<g class="blip" data-i="${j}" tabindex="0" role="button" aria-label="${esc(fd(u.data)+', '+u.orgao+': '+u.titulo)}" opacity="${dim?.22:1}"><circle cx="${x}" cy="${y}" r="13" fill="transparent"/>${pick===j?`<circle cx="${x}" cy="${y}" r="${sz[u.impacto]+5}" fill="none" stroke="#fff" stroke-width="2"/>`:''}<circle cx="${x}" cy="${y}" r="${sz[u.impacto]||5}" fill="${col[u.impacto]||'#fff'}"/></g>`});
+  h+=`<circle cx="${cx}" cy="${cy}" r="4" fill="#fff"/>`;
+  act.forEach((o,i)=>{const a=a0+(i+.5)*span,[x,y]=pt(a,R+(S<460?12:18)),c=Math.cos(a),anc=Math.abs(c)<.25?'middle':c>0?'start':'end';
+    const cnt=D.atualizacoes.filter(u=>orgsOf(u.orgao).includes(o.k)).length;
+    h+=`<g class="sector" data-o="${o.k}" tabindex="0" role="button" aria-label="Filtrar ${esc(o.n)}"><text x="${x}" y="${y+4}" text-anchor="${anc}" fill="#fff" font-weight="${sel===o.k?700:500}" text-decoration="${sel===o.k?'underline':'none'}">${esc(o.s)} ${cnt}</text></g>`});
+  box.innerHTML=`<svg role="img" aria-hidden="false">${h}</svg>`;
+}
+function chips(){
+  const c=k=>D.atualizacoes.filter(u=>k==='todos'||orgsOf(u.orgao).includes(k)).length;
+  $('chips').innerHTML=[{k:'todos',s:'Todos os órgãos'},...ORG].map(o=>`<button class="chip" data-o="${o.k}" aria-pressed="${sel===o.k}">${esc(o.k==='todos'?o.s:o.n)}<small>${c(o.k)}</small></button>`).join('');
+}
+function boletim(){
+  const b=D.boletins.find(x=>x.data===$('bsel').value)||D.boletins[0];if(!b)return;
+  $('bhead').textContent=b.manchete;
+  const blk=(t,c,a)=>`<div class="blk"><h3><i style="background:${c}"></i>${t}</h3><ul>${(a||[]).map(x=>`<li>${esc(x)}</li>`).join('')||'<li>Nada a registrar.</li>'}</ul></div>`;
+  $('bcols').innerHTML=blk('O que mudou','var(--acc)',b.mudou)+blk('O que não mudou','var(--grey)',b.naoMudou)+blk('O que falta definir','var(--red)',b.falta);
+  $('bacts').innerHTML=`<h3 style="font:600 15px Inter,sans-serif;margin-bottom:6px">Para quem está em projeto</h3><ul style="margin:0;padding-left:18px">${(b.acoes||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  $('bacts').hidden=!(b.acoes&&b.acoes.length);
+}
+function painel(){
+  const nxt=D.eventos.filter(e=>inOrg(e.orgao)&&days(e.data)>=0).sort((a,b)=>a.data<b.data?-1:1);
+  const evl=a=>a.map(e=>`<li><time>${fds(e.data)}</time><span>${esc(e.titulo)}<small class="o">${esc(TIP[e.tipo]||e.tipo)} · ${esc(e.orgao)}</small></span></li>`).join('');
+  if(sel==='todos'){
+    const rows=ORG.map(o=>{const us=D.atualizacoes.filter(u=>orgsOf(u.orgao).includes(o.k)&&age(u.data)>=0&&age(u.data)<=30);return{o,n:us.length,a:us.filter(u=>u.impacto==='alto').length}}).sort((x,y)=>y.n-x.n);
+    const mx=Math.max(1,...rows.map(r=>r.n)),on=rows.filter(r=>r.n),off=rows.filter(r=>!r.n);
+    $('painel').innerHTML=`<h2>Quem mais mexeu em 30 dias</h2><p class="lede" style="margin-bottom:10px">Atualizações por órgão; a parte vermelha é de impacto alto. Toque num órgão para abrir o painel dele.</p>${on.map(r=>`<button class="orow" data-o="${r.o.k}"><span>${esc(r.o.n)}</span><span class="tr"><i style="width:${r.n/mx*100}%"></i><em style="width:${r.a/mx*100}%"></em></span><b>${r.n}</b></button>`).join('')}${off.length?`<p class="note">Sem novidades em 30 dias: ${off.map(r=>esc(r.o.n)).join(', ')}.</p>`:''}<h3 class="sh">Próximas datas</h3><ul class="plist">${evl(nxt.slice(0,5))}</ul>`;
+    return}
+  const o=OK[sel],info=(D.orgaos||[]).find(x=>orgsOf(x.nome).includes(sel));
+  const us=D.atualizacoes.filter(u=>inOrg(u.orgao)).sort((a,b)=>a.data<b.data?1:-1);
+  const pe=D.pendencias.filter(p=>inOrg(p.quem));
+  $('painel').innerHTML=`<h2>${esc(o.n)}</h2><p class="lede" style="margin:0">${esc(info?info.papel:'Órgão ou entidade acompanhada pelo radar.')}${info&&safe(info.link)?` <a href="${safe(info.link)}" rel="noopener">Site oficial</a>`:''}</p>
+  <div class="pnums"><div><b>${us.filter(u=>age(u.data)<=30).length}</b><span>atualizações em 30 dias</span></div><div><b>${nxt.filter(e=>days(e.data)<=60).length}</b><span>datas nos próximos 60 dias</span></div><div><b>${pe.length}</b><span>pendências em aberto</span></div></div>
+  <h3 class="sh">Últimas atualizações</h3><ul class="plist">${us.slice(0,4).map(u=>`<li><time>${fds(u.data)}</time><span>${esc(u.titulo)}<small class="o">${IMP[u.impacto]||''}${safe(u.link)?` · <a href="${safe(u.link)}" rel="noopener">fonte</a>`:''}</small></span></li>`).join('')||'<li><span></span><span>Nada registrado ainda.</span></li>'}</ul>
+  <h3 class="sh">Próximas datas</h3><ul class="plist">${evl(nxt.slice(0,4))||'<li><span></span><span>Nenhuma data marcada.</span></li>'}</ul>
+  ${pe.length?`<h3 class="sh">O que falta definir</h3><ul>${pe.map(p=>`<li>${esc(p.tema)}${p.prazo?' (até '+fd(p.prazo)+')':''}</li>`).join('')}</ul>`:''}
+  <p style="margin:14px 0 0"><button data-o="todos">Ver todos os órgãos</button></p>`;
+}
+function lanes(){
+  const st=new Date(today);st.setDate(st.getDate()-45);const en=new Date(today);en.setDate(en.getDate()+80);
+  const T=en-st,x=s=>(pd(s)-st)/T*100,inR=s=>pd(s)>=st&&pd(s)<=en;
+  const rows=ORG.filter(o=>D.atualizacoes.some(u=>inR(u.data)&&orgsOf(u.orgao).includes(o.k))||D.eventos.some(e=>inR(e.data)&&orgsOf(e.orgao).includes(o.k)));
+  let ax='';for(let d=new Date(st.getFullYear(),st.getMonth()+1,1);d<=en;d=new Date(d.getFullYear(),d.getMonth()+1,1))ax+=`<span style="left:${(d-st)/T*100}%">${MS[d.getMonth()]}${d.getMonth()===0?' '+d.getFullYear():''}</span>`;
+  const tx=(today-st)/T*100;
+  let h=`<div></div><div class="axis">${ax}<div class="nowl" style="left:${tx}%"><span>hoje</span></div></div>`;
+  rows.forEach(o=>{const dim=sel!=='todos'&&sel!==o.k?' dim':'';const seen={};
+    const off=s=>{seen[s]=(seen[s]||0)+1;return [50,26,74,38,62][(seen[s]-1)%5]};
+    let m='';
+    D.atualizacoes.forEach((u,i)=>{if(!inR(u.data)||!orgsOf(u.orgao).includes(o.k))return;const z={alto:14,medio:11,baixo:9}[u.impacto]||11;
+      m+=`<button class="mk u i-${esc(u.impacto)}${pick===i?' on':''}" data-u="${i}" style="left:${x(u.data)}%;top:${off(u.data)}%;width:${z}px;height:${z}px" aria-label="${esc(fd(u.data)+': '+u.titulo)}" title="${esc(fds(u.data)+' · '+u.titulo)}"></button>`});
+    D.eventos.forEach((e,i)=>{if(!inR(e.data)||!orgsOf(e.orgao).includes(o.k))return;
+      m+=`<button class="mk e t-${esc(e.tipo)}" data-e="${i}" style="left:${x(e.data)}%;top:${off(e.data)}%;width:10px;height:10px" aria-label="${esc(fd(e.data)+': '+e.titulo)}" title="${esc(fds(e.data)+' · '+e.titulo)}"></button>`});
+    h+=`<div class="ln${dim}" data-o="${o.k}" title="${esc(o.n)}">${esc(innerWidth<600?o.s:o.n)}</div><div class="tk${dim}"><div class="nowl" style="left:${tx}%"></div>${m}</div>`});
+  $('lanes').innerHTML=`<div class="lanes">${h}</div>`;
+}
+function ldet(kind,i){
+  if(kind==='u'){const u=D.atualizacoes[i];$('ldet').innerHTML=`<div class="meta">${fd(u.data)} · ${esc(u.orgao)} · ${esc(u.tipo)} · ${IMP[u.impacto]||''}</div><h3>${esc(u.titulo)}</h3><p>${esc(u.resumo)}</p>${safe(u.link)?`<a href="${safe(u.link)}" rel="noopener">Abrir a fonte</a>`:''}`}
+  else{const e=D.eventos[i],d=days(e.data);$('ldet').innerHTML=`<div class="meta">${fd(e.data)} · ${esc(e.orgao)} · ${esc(TIP[e.tipo]||e.tipo)}</div><h3>${esc(e.titulo)}</h3><p>${d>0?'Faltam '+d+' dias.':d===0?'É hoje.':'Foi há '+(-d)+' dias.'}</p>`}
+}
+function cal(){
+  const y=cm.getFullYear(),m=cm.getMonth(),mk=y+'-'+p2(m+1);
+  $('mtitle').textContent=MES[m]+' de '+y;
+  const ev=D.eventos.filter(e=>e.data.startsWith(mk)&&inOrg(e.orgao)).sort((a,b)=>a.data<b.data?-1:1);
+  const first=new Date(y,m,1).getDay(),n=new Date(y,m+1,0).getDate();
+  let h=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'].map(x=>`<div class="dow">${x}</div>`).join('');
+  for(let i=0;i<first;i++)h+='<div class="day out"></div>';
+  for(let d=1;d<=n;d++){const k=mk+'-'+p2(d),es=ev.filter(e=>e.data===k);
+    h+=`<button class="day${k===key(today)?' today':''}${k===dsel?' sel':''}" data-k="${k}" aria-label="${esc(d+' de '+MES[m]+(es.length?': '+es.map(e=>e.titulo).join('; '):''))}"><span class="n">${d}</span>${es.slice(0,4).map(e=>`<span class="ev t-${esc(e.tipo)}"></span>`).join('')}</button>`}
+  $('cal').innerHTML=h;
+  const ms=(D.meses||[]).find(x=>x.mes===mk);$('msum').textContent=ms?ms.resumo:'Sem resumo para este mês ainda.';
+  const list=dsel&&dsel.startsWith(mk)?ev.filter(e=>e.data===dsel):ev;
+  $('evlist').innerHTML=list.map(e=>`<li><time>${fds(e.data)}</time><i class="t-${esc(e.tipo)}"></i><span>${esc(e.titulo)}<small class="o">${esc(TIP[e.tipo]||e.tipo)} · ${esc(e.orgao)}</small></span></li>`).join('')||'<li><span></span><span></span><span>Nenhuma data neste mês'+(sel==='todos'?'':' para este órgão')+'.</span></li>';
+}
+function pend(){
+  const ps=D.pendencias.filter(p=>inOrg(p.quem));
+  $('pend').innerHTML=ps.map(p=>{const d=p.prazo?days(p.prazo):null;
+    const due=p.prazo?`<div class="due${d>=0&&d<=15?' urg':''}"><b>${fd(p.prazo)}</b><small>${d>0?'faltam '+d+' dias':d===0?'é hoje':'prazo passou'}</small></div>`:`<div class="due"><b>Sem data</b><small>${esc(p.status)}</small></div>`;
+    return`<div class="prow"><div><h3>${esc(p.tema)}</h3><p><b>${esc(p.quem)}</b> · ${esc(p.status)}. ${esc(p.nota)}</p></div>${due}</div>`}).join('')||'<p class="empty">Nenhuma pendência em aberto para este órgão.</p>';
+}
+function feed(){
+  const q=$('q').value.trim().toLowerCase();
+  const it=D.atualizacoes.filter(u=>inOrg(u.orgao)&&(imp==='todos'||u.impacto===imp)&&(!q||(u.titulo+' '+u.resumo+' '+u.tipo+' '+u.orgao).toLowerCase().includes(q))).sort((a,b)=>a.data<b.data?1:-1);
+  $('imp').innerHTML=[['todos','Todos'],['alto','Alto'],['medio','Médio'],['baixo','Baixo']].map(([k,t])=>`<button class="chip" data-imp="${k}" aria-pressed="${imp===k}">${t}</button> `).join('');
+  $('flede').textContent=`${it.length} ${it.length===1?'atualização':'atualizações'}${sel==='todos'?'':' de '+OK[sel].n}, da mais recente à mais antiga, com o que muda na prática.`;
+  $('feed').innerHTML=it.map(u=>`<article class="item"><time>${fd(u.data)}</time><div><h3>${esc(u.titulo)}</h3><p>${esc(u.resumo)}</p><span class="tag">${esc(u.orgao)}</span><span class="tag">${esc(u.tipo)}</span>${IMP[u.impacto]?`<span class="tag ${esc(u.impacto)}">${IMP[u.impacto]}</span>`:''}${safe(u.link)?` <a href="${safe(u.link)}" rel="noopener">Fonte</a>`:''}</div></article>`).join('')||'<p class="empty">Nenhuma atualização com esse filtro.</p>';
+}
+function tables(){
+  const ns=D.normas.filter(n=>inOrg(n.orgao)).sort((a,b)=>a.data<b.data?1:-1);
+  $('ntab').innerHTML=ns.map(n=>`<tr><td data-l="Norma"><b>${esc(n.norma)}</b></td><td class="n" data-l="Data">${fd(n.data)}</td><td data-l="Órgão">${esc(n.orgao)}</td><td data-l="Situação">${esc(n.status)}</td><td data-l="O que faz">${esc(n.resumo)}</td></tr>`).join('')||`<tr><td colspan="5" class="empty">Nenhuma norma deste órgão na lista.</td></tr>`;
+  $('stab').innerHTML=D.sap.map(s=>`<tr><td class="n" data-l="Nota">${esc(s.nota)}</td><td class="n" data-l="Liberada">${s.data?fd(s.data):'Referência'}</td><td data-l="Área">${esc(s.area)}</td><td data-l="O que faz"><b>${esc(s.titulo)}</b><br>${esc(s.resumo)}</td></tr>`).join('');
+  $('nttab').innerHTML=(D.notasTecnicas||[]).map(t=>`<tr><td class="n" data-l="NT">${esc(t.nt)}</td><td data-l="Assunto">${esc(t.assunto)}</td><td data-l="Produção">${esc(t.producao)}</td></tr>`).join('');
+}
+function trans(){
+  const yrs=[2026,2027,2028,2029,2030,2031,2032,2033];
+  const rows=[['CBS',[['c-test',1,'0,9% teste'],['c-new',2,'Alíquota de referência −0,1 pp'],['c-new',5,'Alíquota plena']]],
+   ['IBS',[['c-test',1,'0,1% teste'],['c-test',2,'0,05% UF + 0,05% município'],['c-new',4,'Sobe enquanto ICMS e ISS caem'],['c-new',1,'Pleno']]],
+   ['Imp. Seletivo',[['c-off',1,'Não existe'],['c-new',7,'Cobrado a partir de fev/2027 (MP 1.399 para 2027)']]],
+   ['PIS/Cofins',[['c-old',1,'Vigente'],['c-off',7,'Extintos']]],
+   ['IPI',[['c-old',1,'Vigente'],['c-down',7,'Zero, exceto produtos da Zona Franca de Manaus']]],
+   ['ICMS e ISS',[['c-old',3,'100%'],['c-down',1,'90%'],['c-down',1,'80%'],['c-down',1,'70%'],['c-down',1,'60%'],['c-off',1,'Extintos']]]];
+  let h='<div></div>'+yrs.map(y=>`<div class="h${y===today.getFullYear()?' now':''}">${y}</div>`).join('');
+  rows.forEach(([r,cs])=>{h+=`<div class="r">${r}</div>`+cs.map(([c,s,t])=>`<div class="cell ${c}" style="grid-column:span ${s}">${t}</div>`).join('')});
+  $('trans').innerHTML=h;
+}
+function orgs(){
+  $('orgs').innerHTML=ORG.map(o=>{const info=(D.orgaos||[]).find(x=>orgsOf(x.nome).includes(o.k));
+    const n=D.atualizacoes.filter(u=>orgsOf(u.orgao).includes(o.k)&&age(u.data)>=0&&age(u.data)<=30).length;
+    const pe=D.pendencias.filter(p=>orgsOf(p.quem).includes(o.k)).length;
+    return`<div class="org"><h3>${esc(o.n)}</h3><p>${esc(info?info.papel:'Acompanhado quando publica algo sobre a reforma.')}</p><div class="k">${n} ${n===1?'atualização':'atualizações'} em 30 dias · ${pe} ${pe===1?'pendência':'pendências'}${info&&safe(info.link)?` · <a href="${safe(info.link)}" rel="noopener">site oficial</a>`:''}</div><button data-o="${o.k}" data-go="1">Abrir no radar</button></div>`}).join('');
+}
+function renderAll(){chips();radar();readout();painel();lanes();cal();pend();feed();tables()}
+function boot(data){
+  D=data;D.boletins.sort((a,b)=>a.data<b.data?1:-1);
+  const h=(location.hash.match(/^#orgao-([a-z]+)$/)||[])[1];if(h&&OK[h])sel=h;
+  figs();
+  $('bsel').innerHTML=D.boletins.map(b=>`<option value="${esc(b.data)}">${fl(b.data)}</option>`).join('');boletim();
+  const a=pd(D.atualizado);cm=new Date(a.getFullYear(),a.getMonth(),1);
+  trans();orgs();renderAll();
+  const ro=new ResizeObserver(()=>radar());ro.observe($('radar'));
+  let lw=innerWidth;addEventListener('resize',()=>{if((lw<600)!==(innerWidth<600)){lw=innerWidth;lanes()}});
+}
+const pickU=i=>{pick=i;radar();readout();lanes();ldet('u',i)};
+$('radar').addEventListener('click',e=>{const b=e.target.closest('.blip');if(b)return pickU(+b.dataset.i);const s=e.target.closest('.sector');if(s)setOrg(sel===s.dataset.o?'todos':s.dataset.o)});
+$('radar').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const b=e.target.closest('.blip,.sector');if(!b)return;e.preventDefault();b.dispatchEvent(new MouseEvent('click',{bubbles:true}))});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b||b.closest('#radar'))return;setOrg(b.dataset.o,!!b.dataset.go)});
+$('lanes').addEventListener('click',e=>{const m=e.target.closest('.mk');if(!m)return;if(m.dataset.u!==undefined)pickU(+m.dataset.u);else ldet('e',+m.dataset.e)});
+$('bsel').addEventListener('change',boletim);
+$('prev').addEventListener('click',()=>{cm=new Date(cm.getFullYear(),cm.getMonth()-1,1);dsel=null;cal()});
+$('next').addEventListener('click',()=>{cm=new Date(cm.getFullYear(),cm.getMonth()+1,1);dsel=null;cal()});
+$('cal').addEventListener('click',e=>{const b=e.target.closest('.day');if(!b||!b.dataset.k)return;dsel=dsel===b.dataset.k?null:b.dataset.k;cal()});
+$('q').addEventListener('input',feed);
+$('imp').addEventListener('click',e=>{const b=e.target.closest('[data-imp]');if(!b)return;imp=b.dataset.imp;feed()});
+addEventListener('hashchange',()=>{const h=(location.hash.match(/^#orgao-([a-z]+)$/)||[])[1];if(h&&OK[h]&&h!==sel){sel=h;pick=null;renderAll()}});
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(boot).catch(err=>{$('upd').textContent='Não foi possível carregar os dados agora. Recarregue a página.';console.error(err)});
+}
+</script>
+<script>
+{
+/* Simulador CBS/IBS: replica as regras da calculadora oficial da Receita (v1.7.3):
+   base = valor do bem + acréscimos − deduções; alíquota efetiva = nominal × (1 − redução), 4 casas;
+   tributo = base × alíquota efetiva; arredondamento HALF_EVEN (NBR 5891). Aritmética decimal exata com BigInt. */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let C=null,cls=null,selC=null,f4i=-1,f4rows=[];
+// ---------- aritmética decimal
+const hev=(n,d)=>{ // divisão inteira com arredondamento HALF_EVEN; n>=0, d>0
+  const q=n/d,r=n%d,t=r*2n;
+  if(t>d||(t===d&&q%2n===1n))return q+1n;return q};
+const sdiv=(n,d)=>n<0n?-hev(-n,d):hev(n,d);
+const parse=(s,dec)=>{ // texto pt-BR ou ponto → inteiro escalado em 10^dec (HALF_EVEN); null se inválido
+  s=String(s??'').trim().replace(/\s|R\$/g,'');if(!s)return 0n;
+  if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');
+  if(!/^-?\d*(\.\d*)?$/.test(s)||s==='.'||s==='-')return null;
+  const neg=s.startsWith('-');if(neg)s=s.slice(1);
+  let[i,f='']=s.split('.');i=i||'0';
+  const extra=f.length>dec?f.slice(dec):'';f=(f+'0'.repeat(dec)).slice(0,dec);
+  let v=BigInt(i+f);
+  if(extra){const d=10n**BigInt(extra.length);v=v*d+BigInt(extra);v=hev(v,d)}
+  return neg?-v:v};
+const fmt=(v,dec,min)=>{ // inteiro escalado → texto com vírgula
+  const neg=v<0n;let s=(neg?-v:v).toString().padStart(dec+1,'0');
+  let i=s.slice(0,-dec)||'0',f=s.slice(-dec);
+  if(min!==undefined){while(f.length>min&&f.endsWith('0'))f=f.slice(0,-1)}
+  i=i.replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+  return(neg?'-':'')+i+(f?','+f:'')};
+const xnum=(v,dec,min)=>fmt(v,dec,min).replace(/\./g,'').replace(',','.');
+const money=v=>fmt(v,2);
+const pct=v=>fmt(v,4,2); // percentual escalado em 10^4
+// ---------- regras
+const ACR=[['juros','Juros'],['multas','Multas'],['encargos','Encargos'],['frete','Frete cobrado na operação'],['is','Imposto Seletivo'],['outros','Outros tributos e preços públicos'],['demais','Demais importâncias (seguro, taxas)']];
+const DED=[['icms','ICMS'],['iss','ISS'],['ipi','IPI'],['pis','PIS'],['cofins','Cofins'],['cosip','COSIP'],['desc','Desconto incondicional']];
+const bloqueado=(k,ano)=>(['pis','cofins'].includes(k)&&ano>=2027)||(['icms','iss'].includes(k)&&ano>=2033);
+function aliqOficial(data){return(C.aliq||[]).find(a=>data>=a.de&&data<=a.ate)}
+// motor: entrada já em inteiros escalados; devolve resultado ou {erro}
+function calcular(e){
+  const ano=+e.data.slice(0,4);
+  if(!(ano>=2026))return{erro:'CBS e IBS só existem a partir de 2026 (ano-teste).'};
+  const k=e.classe;if(!k)return{erro:'Escolha uma classificação tributária (cClassTrib).'};
+  if(k.a!=='Padrão'&&k.a!=='Sem alíquota')return{erro:`A classificação ${k.c} usa alíquota do tipo "${k.a}". Esse tipo (alíquota fixa, uniforme ou monofásica) não é simulado aqui; use a calculadora oficial.`};
+  const R={cbs:k.rc,uf:k.ru,mun:k.rm},trib=['cbs','uf','mun'];
+  const eff={},red={};
+  for(const t of trib){red[t]=parse(R[t],2);eff[t]=k.a==='Sem alíquota'?0n:hev(e.aliq[t]*(10000n-red[t]),10000n)}
+  let base,mem=[];
+  if(e.modo==='dentro'){
+    const soma=eff.cbs+eff.uf+eff.mun; // percentual × 10^4
+    base=hev(e.total*1000000n,1000000n+soma);
+    mem.push(`Base tirada por dentro: ${money(e.total)} ÷ (1 + ${pct(soma)}%) = ${money(base)}. Esta é a conta usada para multa e juros cobrados com o tributo embutido; a calculadora oficial recebe a base já pronta.`);
+  }else{
+    let soma=e.valor,ad=[],dd=[];
+    for(const[k2,n]of ACR){const v=e.c[k2]||0n;if(v){soma+=v;ad.push(n.toLowerCase()+' '+money(v))}}
+    for(const[k2,n]of DED){const v=e.c[k2]||0n;if(!v)continue;if(bloqueado(k2,ano))return{erro:`${n} não pode ser informado em ${ano}: ${['pis','cofins'].includes(k2)?'PIS e Cofins acabam em 2027':'ICMS e ISS acabam em 2033'}.`};soma-=v;dd.push(n+' '+money(v))}
+    if(soma<0n)return{erro:'A base ficou negativa: as deduções somam mais que o valor do bem com os acréscimos.'};
+    base=soma;
+    mem.push(`Base = valor ${money(e.valor)}${ad.length?' + '+ad.join(' + '):''}${dd.length?' − '+dd.join(' − '):''} = ${money(base)}.`);
+  }
+  const val={};for(const t of trib)val[t]=hev(base*eff[t],1000000n);
+  if(k.a==='Sem alíquota')mem.push(`A classificação ${k.c} (${k.t}) não tem alíquota: CBS e IBS ficam zerados.`);
+  else if(trib.some(t=>red[t]>0n))mem.push(`Redução da classificação ${k.c}: ${pct(red.cbs*100n)}% na CBS, ${pct(red.uf*100n)}% no IBS estadual e ${pct(red.mun*100n)}% no IBS municipal. Alíquota efetiva = nominal × (1 − redução), em 4 casas.`);
+  mem.push('Cada tributo = base × alíquota efetiva, arredondado ao centavo pelo método do banqueiro (meio centavo vai para o número par), como a calculadora oficial.');
+  return{base,eff,red,val,mem,classe:k,ano,aliq:e.aliq,modo:e.modo,total:e.total};
+}
+// ---------- tela
+const campo=(id,rot,dica)=>`<label>${esc(rot)}<input inputmode="decimal" id="s_${id}" placeholder="0,00"${dica?` title="${esc(dica)}"`:''}></label>`;
+function montarCampos(){
+  const m=$('s_modo').value;
+  $('s_campos').innerHTML=m==='dentro'?campo('total','Total cobrado (com CBS/IBS)'):campo('valor','Valor do bem ou serviço');
+  $('s_extra').innerHTML=ACR.map(([k,n])=>campo(k,'+ '+n)).join('')+DED.map(([k,n])=>campo(k,'− '+n)).join('');
+  $('s_extra').closest('details').hidden=m==='dentro';
+}
+function classeAtual(){return cls.find(x=>x.c===selC)||null}
+function lerEntrada(){
+  const data=$('s_data').value||'';const ano=+data.slice(0,4);
+  const of=aliqOficial(data);
+  for(const[t,id]of[['cbs','s_acbs'],['uf','s_auf'],['mun','s_amun']]){const i=$(id);
+    if(of){i.value=String(of[t]).replace('.',',');i.disabled=true}else{i.disabled=false;if(!i.value)i.value=String(C.premissa2027[t]).replace('.',',')}}
+  $('s_anota').textContent=of?`Alíquotas oficiais de ${ano} (ano-teste), da base da Receita.`:ano>=2027?C.premissa2027.nota+' Altere à vontade.':'';
+  for(const[k]of DED){const i=$('s_'+k);if(i){const b=bloqueado(k,ano);i.disabled=b;if(b)i.value=''}}
+  const e={data,modo:$('s_modo').value,classe:classeAtual(),aliq:{},c:{}};
+  for(const[t,id]of[['cbs','s_acbs'],['uf','s_auf'],['mun','s_amun']]){const v=parse($(id).value,4);if(v===null||v<0n)return{erro:'Alíquota inválida.'};e.aliq[t]=v}
+  const num=id=>{const el=$('s_'+id);if(!el)return 0n;const v=parse(el.value,2);return v};
+  if(e.modo==='dentro'){e.total=num('total');if(e.total===null||e.total<0n)return{erro:'Valor total inválido.'}}
+  else{e.valor=num('valor');if(e.valor===null||e.valor<0n)return{erro:'Valor do bem inválido.'};
+    for(const[k]of[...ACR,...DED]){const v=num(k);if(v===null||v<0n)return{erro:'Há um valor inválido nos acréscimos ou deduções.'};e.c[k]=v}}
+  return e;
+}
+function xml(r){
+  const k=r.classe,g=(t,tag)=>{const p=`p${tag}`,v=`v${tag}`;
+    return`      <g${tag}>\n        <${p}>${xnum(r.aliq[t],4,2)}</${p}>\n${r.red[t]>0n?`        <gRed>\n          <pRedAliq>${xnum(r.red[t],2)}</pRedAliq>\n          <pAliqEfet>${xnum(r.eff[t],4,2)}</pAliqEfet>\n        </gRed>\n`:''}        <${v}>${xnum(r.val[t],2)}</${v}>\n      </g${tag}>\n`};
+  return`<IBSCBS>\n  <CST>${k.s}</CST>\n  <cClassTrib>${k.c}</cClassTrib>\n  <gIBSCBS>\n    <vBC>${xnum(r.base,2)}</vBC>\n${g('uf','IBSUF').replace(/^ {6}/gm,'    ')}${g('mun','IBSMun').replace(/^ {6}/gm,'    ')}    <vIBS>${xnum(r.val.uf+r.val.mun,2)}</vIBS>\n${g('cbs','CBS').replace(/^ {6}/gm,'    ')}  </gIBSCBS>\n</IBSCBS>`;
+}
+function render(){
+  const k=classeAtual();
+  $('s_class').innerHTML=k?`<b>${esc(k.c)}</b> · CST ${esc(k.s)} · ${esc(k.t)} · ${esc(k.d)}${k.nfe?'':' · <i>não usada em NF-e</i>'}`:'';
+  const e=lerEntrada(),r=e.erro?e:calcular(e);
+  if(r.erro){$('s_out').innerHTML=`<p class="serr">${esc(r.erro)}</p>`;$('s_xml').textContent='';return}
+  const trib=r.val.cbs+r.val.uf+r.val.mun;
+  const linha=(n,t)=>`<tr><td>${n}</td><td class="v">${pct(r.aliq[t])}%</td><td class="v">${pct(r.red[t]*100n)}%</td><td class="v">${pct(r.eff[t])}%</td><td class="v"><b>${money(r.val[t])}</b></td></tr>`;
+  const fecha=r.modo==='dentro'?`<p class="smem">Base ${money(r.base)} + tributos ${money(trib)} = <b>${money(r.base+trib)}</b>${r.base+trib!==r.total?` (diferença de ${money(r.base+trib-r.total)} para o total informado, por arredondamento)`:' — fecha com o total informado'}.</p>`:'';
+  $('s_out').innerHTML=`<div class="stot"><div><b>${money(r.base)}</b><span>Base de cálculo</span></div><div><b>${money(r.val.cbs)}</b><span>CBS</span></div><div><b>${money(r.val.uf+r.val.mun)}</b><span>IBS (UF + município)</span></div></div>
+  <div class="scroll"><table class="stack"><thead><tr><th>Tributo</th><th>Alíquota</th><th>Redução</th><th>Efetiva</th><th>Valor (R$)</th></tr></thead><tbody>${linha('CBS','cbs')}${linha('IBS estadual','uf')}${linha('IBS municipal','mun')}<tr><td><b>Total CBS + IBS</b></td><td></td><td></td><td></td><td class="v"><b>${money(trib)}</b></td></tr></tbody></table></div>
+  ${fecha}<ul class="smem">${r.mem.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  $('s_xml').textContent=xml(r);
+}
+const PRE={
+  venda:{data:'2027-03-10',modo:'fora',c:'000001',v:{valor:'100,00'}},
+  is:{data:'2027-03-10',modo:'fora',c:'000001',v:{valor:'100,00',is:'5,00'}},
+  jur:{data:'2027-03-10',modo:'dentro',c:'000001',v:{total:'250,00'}},
+  med:{data:'2027-03-10',modo:'fora',c:'200032',v:{valor:'1.000,00'}},
+  t26:{data:'2026-12-10',modo:'fora',c:'000001',v:{valor:'100,00'}}};
+function aplicar(p){const x=PRE[p];if(!x)return;$('s_data').value=x.data;$('s_modo').value=x.modo;montarCampos();
+  selC=x.c;const k=cls.find(c=>c.c===x.c);$('s_busca').value=k?k.c+' – '+k.d:'';f4fechar();
+  for(const id of['s_acbs','s_auf','s_amun'])$(id).value='';
+  for(const[i,v]of Object.entries(x.v))$('s_'+i).value=v;
+  if(x.v.is)$('s_extra').closest('details').open=true;render()}
+// ---------- conferência: casos rodados na calculadora oficial (09/12/2026)
+function conferir(){
+  const P={cbs:112000n,uf:500n,mun:500n},cl=c=>cls.find(x=>x.c===c);
+  const caso=(nome,e,esp)=>{const r=calcular({c:{},...e});const got=r.erro?'erro':[r.base,r.val.cbs,r.val.uf,r.val.mun].map(money).join(' / ');return{nome,esp,got,ok:got===esp}};
+  const z={juros:0n};
+  const L=[
+    caso('Venda R$ 100, 2027',{data:'2027-03-10',modo:'fora',classe:cl('000001'),aliq:P,valor:10000n},'100,00 / 11,20 / 0,05 / 0,05'),
+    caso('Venda R$ 100 + IS 5,00',{data:'2027-03-10',modo:'fora',classe:cl('000001'),aliq:P,valor:10000n,c:{is:500n}},'105,00 / 11,76 / 0,05 / 0,05'),
+    caso('Multa e juros 250 por dentro',{data:'2027-03-10',modo:'dentro',classe:cl('000001'),aliq:P,total:25000n},'224,62 / 25,16 / 0,11 / 0,11'),
+    caso('Juros 150 + multa 74,62',{data:'2027-03-10',modo:'fora',classe:cl('000001'),aliq:P,valor:0n,c:{juros:15000n,multas:7462n}},'224,62 / 25,16 / 0,11 / 0,11'),
+    caso('Base 250: 0,125 vira 0,12',{data:'2027-03-10',modo:'fora',classe:cl('000001'),aliq:P,valor:25000n},'250,00 / 28,00 / 0,12 / 0,12'),
+    caso('Educação, redução de 60%',{data:'2027-03-10',modo:'fora',classe:cl('200028'),aliq:P,valor:33333n},'333,33 / 14,93 / 0,07 / 0,07'),
+    caso('Medicamento 60%, alíquotas com 4 casas',{data:'2027-03-10',modo:'fora',classe:cl('200032'),aliq:{cbs:112341n,uf:505n,mun:505n},valor:100000000n},'1.000.000,00 / 44.936,00 / 202,00 / 202,00'),
+    caso('Ano-teste dez/2026',{data:'2026-12-10',modo:'fora',classe:cl('000001'),aliq:{cbs:9000n,uf:1000n,mun:0n},valor:10000n},'100,00 / 0,90 / 0,10 / 0,00'),
+    caso('Composição da base 2027 (todos os campos)',{data:'2027-03-10',modo:'fora',classe:cl('000001'),aliq:P,valor:10000000n,c:{juros:100n,multas:200n,encargos:400n,frete:800n,is:1600n,outros:3200n,demais:6400n,icms:12800n,iss:25600n,cosip:204800n,ipi:409600n,desc:819200n}},'85.407,00 / 9.565,58 / 42,70 / 42,70')];
+  const ok=L.filter(x=>x.ok).length;
+  $('s_conf').innerHTML=`<p class="smem">${ok} de ${L.length} casos dão o mesmo resultado da calculadora oficial (aplicação 1.7.3, banco de 26/11/2026). Formato: base / CBS / IBS UF / IBS Mun.</p><div class="scroll"><table><thead><tr><th>Caso</th><th>Calculadora oficial</th><th>Este simulador</th></tr></thead><tbody>${L.map(x=>`<tr><td>${esc(x.nome)}</td><td class="v">${esc(x.esp)}</td><td class="v">${x.ok?'✓ ':'✗ '}${esc(x.got)}</td></tr>`).join('')}</tbody></table></div><p class="smem">Fonte das tabelas: ${esc(C.fonte)}.</p>`;
+}
+// ---------- matchcode da classificação (como a F4 do SAP)
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const rotulo=k=>k.c+' – '+k.d;
+function marca(txt,ps){let h=esc(txt);if(!ps.length)return h;
+  const n=norm(txt),hits=[];for(const p of ps){let i=n.indexOf(p);while(i>=0){hits.push([i,i+p.length]);i=n.indexOf(p,i+p.length)}}
+  if(!hits.length)return h;hits.sort((a,b)=>a[0]-b[0]);let o='',at=0;
+  for(const[a,b]of hits){if(a<at)continue;o+=esc(txt.slice(at,a))+'<mark>'+esc(txt.slice(a,b))+'</mark>';at=b}
+  return o+esc(txt.slice(at))}
+function f4montar(){
+  $('s_f4cst').innerHTML='<option value="">Todos</option>'+C.cst.map(s=>`<option value="${esc(s.c)}">${esc(s.c+' – '+s.d)}</option>`).join('');
+  const inp=$('s_busca');
+  inp.addEventListener('input',()=>{const v=inp.value.trim();const k=/^\d{6}$/.test(v)?cls.find(x=>x.c===v):null;selC=k?k.c:null;f4abrir();});
+  inp.addEventListener('focus',()=>{if(!selC)f4abrir()});
+  inp.addEventListener('keydown',e=>{const ab=!$('s_f4').hidden;
+    if(e.key==='F4'||(e.key==='ArrowDown'&&!ab)){e.preventDefault();f4abrir(true);return}
+    if(!ab)return;
+    if(e.key==='ArrowDown'){e.preventDefault();f4mover(1)}
+    else if(e.key==='ArrowUp'){e.preventDefault();f4mover(-1)}
+    else if(e.key==='Enter'){e.preventDefault();if(f4rows[f4i>=0?f4i:0])f4escolher(f4rows[f4i>=0?f4i:0].c)}
+    else if(e.key==='Escape'){e.preventDefault();f4fechar()}});
+  $('s_f4btn').addEventListener('click',()=>{$('s_f4').hidden?f4abrir(true):f4fechar()});
+  for(const id of['s_f4cst','s_f4tipo','s_f4nfe'])$(id).addEventListener('change',()=>f4filtrar());
+  $('s_f4l').addEventListener('mousedown',e=>e.preventDefault());
+  $('s_f4l').addEventListener('click',e=>{const r=e.target.closest('[data-c]');if(r)f4escolher(r.dataset.c)});
+  document.addEventListener('click',e=>{if(!e.target.closest('.sfull'))f4fechar()});
+}
+function f4abrir(tudo){const p=$('s_f4');p.hidden=false;$('s_busca').setAttribute('aria-expanded','true');f4filtrar(tudo)}
+function f4fechar(){const p=$('s_f4');if(!p)return;p.hidden=true;$('s_busca').setAttribute('aria-expanded','false');f4i=-1}
+function f4filtrar(tudo){
+  const k=classeAtual(),v=$('s_busca').value;
+  const q=(k&&v===rotulo(k))?'':norm(v.trim());
+  const ps=q.split(/\s+/).filter(Boolean);
+  const cst=$('s_f4cst').value,tp=$('s_f4tipo').value,nfe=$('s_f4nfe').checked;
+  f4rows=cls.filter(x=>(!cst||x.s===cst)&&(!tp||x.a===tp)&&(!nfe||x.nfe)&&ps.every(p=>x.c.startsWith(p)||x.s===p||norm(x.d+' '+x.t+' '+x.a).includes(p)));
+  f4i=f4rows.length?0:-1;
+  $('s_f4l').innerHTML=f4rows.map((x,i)=>{const red=x.a==='Padrão'&&(x.rc||x.ru||x.rm)?`<span class="x">redução ${x.rc===x.ru&&x.ru===x.rm?x.rc+'%':x.rc+'/'+x.ru+'/'+x.rm+'%'}</span>`:'';
+    const tipo=x.a==='Padrão'?'':`<span class="x">${esc(x.a)}</span>`;
+    return`<div class="f4r${i===f4i?' on':''}${x.c===selC?' sel':''}" role="option" id="f4o${i}" aria-selected="${i===f4i}" data-c="${esc(x.c)}"><b>${marca(x.c,ps)}</b><span class="cst">${esc(x.s)}</span><span>${marca(x.d,ps)}<span class="t">${marca(x.t,ps)}${red}${tipo}</span></span></div>`}).join('')||'<div class="f4e">Nenhuma classificação com esse filtro. Tente outra palavra, outro CST ou desmarque "Só as que valem para NF-e".</div>';
+  $('s_f4n').textContent=`${f4rows.length} de ${cls.length} classificações. Setas ↑ ↓ para navegar, Enter para escolher, Esc para fechar. Fonte: tabela oficial da Receita.`;
+  $('s_busca').setAttribute('aria-activedescendant',f4i>=0?'f4o'+f4i:'');
+}
+function f4mover(d){if(!f4rows.length)return;f4i=(f4i+d+f4rows.length)%f4rows.length;
+  const L=$('s_f4l');L.querySelectorAll('.f4r').forEach((r,i)=>{r.classList.toggle('on',i===f4i);r.setAttribute('aria-selected',i===f4i)});
+  const el=$('f4o'+f4i);if(el)el.scrollIntoView({block:'nearest'});$('s_busca').setAttribute('aria-activedescendant','f4o'+f4i)}
+function f4escolher(c){const k=cls.find(x=>x.c===c);if(!k)return;selC=c;$('s_busca').value=rotulo(k);f4fechar();render()}
+function boot(d){
+  C=d;cls=d.classes;
+  f4montar();
+  montarCampos();aplicar('venda');conferir();
+  $('sform').addEventListener('input',e=>{if(e.target.id==='s_modo')return;render()});
+  $('s_modo').addEventListener('change',()=>{montarCampos();render()});
+  $('s_data').addEventListener('change',()=>{for(const id of['s_acbs','s_auf','s_amun'])if($(id).disabled)$(id).value='';render()});
+  document.querySelector('.spre').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)aplicar(b.dataset.p)});
+  $('s_copy').addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText($('s_xml').textContent).then(()=>{$('s_copy').textContent='Copiado'},()=>{})});
+}
+fetch('calc.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(boot).catch(err=>{$('s_out').innerHTML='<p class="serr">Não foi possível carregar as tabelas do simulador. Recarregue a página.</p>';console.error(err)});
+}
+</script>
+<script>
+{
+/* Abas de "Entenda a reforma": teclado (setas, Home, End) e link direto por #contexto-<aba> */
+const tabs=[...document.querySelectorAll('#contexto [role=tab]')];
+const show=(t,foco)=>{for(const x of tabs){const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on}if(foco)t.focus()};
+for(const t of tabs){
+  t.addEventListener('click',()=>{show(t);try{history.replaceState(null,'','#contexto-'+t.id.slice(3))}catch(e){}});
+  t.addEventListener('keydown',e=>{const i=tabs.indexOf(t);let n=null;
+    if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];else if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+    else if(e.key==='Home')n=tabs[0];else if(e.key==='End')n=tabs[tabs.length-1];
+    if(n){e.preventDefault();show(n,true)}});
+}
+const fromHash=()=>{const m=location.hash.match(/^#contexto-([a-z]+)$/);if(!m)return;const t=document.getElementById('ct-'+m[1]);if(t){show(t);document.getElementById('contexto').scrollIntoView()}};
+fromHash();addEventListener('hashchange',fromHash);
+}
+</script>
+
+</body></html>

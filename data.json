@@ -1,0 +1,1479 @@
+{
+ "atualizado": "2026-12-09",
+ "marco": {
+  "data": "2027-01-01",
+  "rotulo": "para a CBS começar a ser cobrada e o PIS/Cofins acabar"
+ },
+ "boletins": [
+  {
+   "data": "2026-12-09",
+   "manchete": "A alíquota da CBS ficou para hoje: a pedido da Fazenda, a CAE adiou relatório e votação para 09/12, às 12h, e o relator Eduardo Braga fala em algo perto de 10%. Também saíram o Ato Conjunto nº 10 (prazo maior para pagar CBS e IBS de compras internacionais) e a prorrogação até 14/12 da consulta do IPI da Zona Franca.",
+   "mudou": [
+    "Senado: a CAE não votou em 08/12. Eduardo Braga pediu mais 24 horas para ajustar o cálculo com Fazenda e Receita, e a votação foi remarcada para 09/12, às 12h, em sessão extraordinária. Ele defende cerca de 10% (o TCU calculou 11,3%) e quer medição trimestral do hiato de conformidade.",
+    "Ato Conjunto RFB/CGIBS nº 10, de 04/12, publicado em 08/12 e já em vigor: nas remessas internacionais do Regime de Tributação Simplificada, CBS e IBS da importação podem ser pagos até o 21º dia após o pagamento ao serviço postal ou após a liberação da remessa expressa (só courier certificado OEA).",
+    "Receita Federal: a consulta pública sobre os produtos da Zona Franca de Manaus que mantêm IPI em 2027 foi prorrogada de 09/12 para 14/12.",
+    "NFS-e: desde 07/12 o padrão nacional usa o novo modelo com IBS e CBS, incluindo aluguéis e condomínios. No emissor nacional, a Calculadora da Receita calcula os tributos; a parte do Simples Nacional opera por completo em janeiro de 2027.",
+    "Fazenda (08/12, em evento, sem ato publicado): estuda mudar a data de vencimento da CBS por via administrativa, a depender do Comitê Gestor, e diz que o conteúdo da PEC 22/2026 (IPI sobre produtos do Imposto Seletivo) deve ir para a PEC do ajuste fiscal."
+   ],
+   "naoMudou": [
+    "CBS continua marcada para 01/01/2027, com PIS e Cofins extintos. A Fazenda reafirmou o calendário em 08/12.",
+    "Enquanto o Senado não decide, o número de referência segue em 11,3% (TCU). Prazo em 15/12, prorrogável a 22/12.",
+    "STF: a ADI 8053 (pedido de adiamento da CBS, relator Dias Toffoli) segue sem decisão. Não encontramos notícia sobre as informações enviadas pelo governo e pelo Congresso.",
+    "MP 1.399 (Imposto Seletivo): não encontramos votação na comissão mista até 08/12. A MP passa a trancar a pauta em 19/12.",
+    "Câmara: não encontramos registro do resultado da audiência de 08/12 na Comissão de Finanças e Tributação.",
+    "NTs de valor líquido, Simples híbrido e vinculação de pagamento e a 1ª etapa da NT 2025.002 v1.60 continuam com produção em 14/12/2026.",
+    "Prazos de 15/12: entrega da DeRE de novembro e opção das cooperativas pelo regime específico.",
+    "SAP: nenhuma nota nova numerada desde a 3858136, de 03/12. Split payment continua sem data de obrigatoriedade."
+   ],
+   "falta": [
+    "Relatório de Eduardo Braga, votação na CAE (09/12) e no Plenário do Senado.",
+    "Decisão do STF sobre o pedido de adiamento da CBS.",
+    "Votação da MP 1.399/2026 e destino da PEC 22/2026 (IPI) antes do recesso de 23/12.",
+    "Decreto com a lista definitiva dos produtos com IPI em 2027.",
+    "Ato que eventualmente mude a data de vencimento da CBS.",
+    "Ato conjunto com as regras da substituição de documentos fiscais.",
+    "Solução da SAP para separar a exclusão de IBS e CBS das bases do IPI e do ICMS."
+   ],
+   "acoes": [
+    "Acompanhar hoje, às 12h, a votação da CAE. Manter a alíquota da CBS parametrizável (11,3% do TCU até que o Senado aprove outro número).",
+    "Fiscal e comércio exterior: quem importa por remessa postal ou courier OEA deve revisar o fluxo de pagamento de CBS e IBS com o prazo de 21 dias do Ato Conjunto nº 10.",
+    "Indústria da Zona Franca: enviar até 14/12 as sugestões sobre a lista de produtos que mantêm IPI (NCM, descrição e justificativa técnica).",
+    "Serviços: quem emite NFS-e por software próprio deve confirmar com o fornecedor o suporte ao novo modelo nacional, sobretudo para aluguéis e condomínios.",
+    "Tesouraria: não alterar ainda a data de pagamento da CBS no planejamento de caixa; a mudança está só em estudo.",
+    "TI e SAP: antes de 14/12, conferir as casas decimais do valor unitário líquido (rejeição 1279), aplicar 3857590, 3857487 e 3858136 e rodar a nota mestra 3561376 no Note Analyzer. Entregar a DeRE de novembro e a opção das cooperativas até 15/12."
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "manchete": "Dia de decisão no Congresso: a CAE do Senado se reúne às 10h com a alíquota da CBS como primeiro item, mas até a noite de ontem o relatório de Eduardo Braga ainda não estava no sistema. Às 14h a Câmara debate na CFT os desafios para aplicar a reforma. Fora do Congresso, a NT 2026.011 (eventos da NF-e) ganhou datas e um parecer da Fazenda tira IBS e CBS da base do IPI.",
+   "mudou": [
+    "NT 2026.011 v1.00 (eventos da NF-e e NFC-e), aprovada pelo Ato Técnico nº 14, já tem cronograma no próprio texto. 1º grupo (eventos 211122, 211134, 412150 e 412154): teste em 11/01/2027 e produção em 18/01/2027. 2º grupo (demais eventos novos, como 112124, 112160, 211114, 211118, 211144, 211154, 211170, 211180 e 211190, e ajustes em eventos atuais): teste em 08/03/2027 e produção em 05/04/2027. A NT avisa que produção quer dizer serviço disponível, não obrigação de registrar.",
+    "Parecer SEI nº 3207/2026/MF, da PGFN, divulgado em 04/12 (emitido em 30/10 e aprovado pelo ministro da Fazenda em 17/11): IBS e CBS não entram na base de cálculo do IPI. O parecer não trata da base do ICMS nem do ISS, que cabe a estados e municípios.",
+    "SAP (06/12, sem número de nota): segundo o Reforma Clara, a SAP ainda analisa o parecer do IPI. Hoje a BAdI de exclusão retira IBS e CBS das bases do ICMS e do IPI ao mesmo tempo, sem separar os dois. Outro ponto: o campo do valor unitário líquido (vUnComLiq) sai com 2 casas decimais e pode gerar a rejeição 1279 quando a regra do valor líquido entrar em produção, em 14/12.",
+    "Câmara: a Comissão de Finanças e Tributação faz hoje, 08/12, às 14h, audiência sobre os desafios das empresas para aplicar a reforma do consumo (prazos, regras pendentes, sistemas de apuração e Simples Nacional), a pedido do deputado Paulo Guedes (PT-MG).",
+    "PEC 22/2026, que mantém o IPI sobre os produtos do Imposto Seletivo até ele começar, continuava em 04/12 à espera de despacho da presidência da Câmara. Segundo a IFI, sem ela a perda seria de cerca de R$ 4,2 bilhões em janeiro de 2027."
+   ],
+   "naoMudou": [
+    "CBS continua marcada para 01/01/2027. Nenhum ato adiou o início.",
+    "Alíquota de referência: o número do TCU segue em 11,3%. Prazo do Senado em 15/12, prorrogável a 22/12; sem resolução, vale o cálculo do TCU.",
+    "STF: o pedido de adiamento da CBS (CNA, CNC e CNT, relator Dias Toffoli) segue sem decisão. Não encontramos notícia sobre as informações enviadas por governo e Congresso.",
+    "MP 1.399 (Imposto Seletivo): a votação na comissão mista segue prevista para esta semana, mas não encontramos a reunião na agenda oficial do Congresso. A MP passa a trancar a pauta em 19/12.",
+    "NTs de valor líquido, Simples híbrido e vinculação de pagamento e a 1ª etapa da NT 2025.002 v1.60 continuam com produção em 14/12/2026.",
+    "Prazos de 15/12: primeira entrega mensal da DeRE e opção das cooperativas pelo regime específico.",
+    "SAP: nenhuma nota nova numerada desde a 3858136, de 03/12.",
+    "Split payment continua sem data de obrigatoriedade."
+   ],
+   "falta": [
+    "Relatório de Eduardo Braga e votação da alíquota da CBS na CAE e no Plenário do Senado.",
+    "Decisão do STF sobre o pedido de adiamento da CBS.",
+    "Conversão da MP 1.399/2026 em lei e votação da PEC 22/2026 (IPI) antes do recesso de 23/12.",
+    "Ato conjunto com as regras da substituição de documentos fiscais.",
+    "Lista definitiva dos produtos com IPI em 2027.",
+    "Solução da SAP para separar a exclusão de IBS e CBS das bases do IPI e do ICMS."
+   ],
+   "acoes": [
+    "Acompanhar hoje a CAE (10h) e a CFT da Câmara (14h). Manter a alíquota da CBS parametrizável até a resolução do Senado.",
+    "TI e SAP: conferir as casas decimais do valor unitário líquido (vUnComLiq) antes de 14/12; a regra da rejeição 1279 aceita só 0,01 de diferença entre valor líquido e quantidade vezes valor unitário.",
+    "Fiscal: revisar com o parecer da PGFN a base do IPI em 2027 (sem IBS e CBS) e decidir com o jurídico como tratar a base do ICMS em cada estado, já que a exclusão no SAP mexe nas duas.",
+    "Planejar os eventos da NT 2026.011: os primeiros (crédito sobre devolução de vendas anteriores a 2027, aceite de crédito por nota de débito e desembaraço em área incentivada) entram em teste em 11/01/2027.",
+    "Instituições financeiras, planos de saúde e concursos de prognósticos: entregar os eventos de novembro da DeRE até 15/12. Cooperativas: concluir a opção pelo regime específico até 15/12.",
+    "SAP: aplicar 3857590, 3857487 e 3858136 antes de 14/12 e conferir a nota mestra 3561376 no Note Analyzer."
+   ]
+  },
+  {
+   "data": "2026-12-07",
+   "manchete": "Fim de semana sem atos novos de peso. Às vésperas da CAE (terça, 08/12), o relator Eduardo Braga ainda não apresentou parecer sobre a alíquota da CBS. A DeRE já recebe em produção (beta) os eventos de novembro, com entrega até 15/12.",
+   "mudou": [
+    "DeRE: desde sexta, 04/12, às 9h, o ambiente de produção (beta) recebe os eventos mensais do período de novembro: D-1101 (balancete), D-1199 (fechamento), D-1106 no leiaute atual e D-2101, quando exigidos, além do D-1198 (reabertura). É preciso usar o pacote de XSD de produção e o campo tpAmb = 1. A produção restrita continua aberta para testes; o evento D-2251 ainda está em homologação final.",
+    "Resolução CGIBS nº 24, de 02/12/2026: regras de licitação, contratos e despesas do próprio Comitê Gestor. Revoga as Resoluções nº 11 e nº 19 e vale desde a divulgação no site do CGIBS. Não muda nada para os contribuintes.",
+    "Senado: até 06/12 não havia parecer sobre a alíquota de referência da CBS. Segundo a imprensa, o relator, Eduardo Braga, pretende apresentar uma avaliação própria antes da votação na CAE.",
+    "Ato Técnico Conjunto nº 14: o site do Comitê Gestor registra a publicação em 05/12; outras fontes citam DOU extra de 04/12. O conteúdo é o mesmo e vale desde a publicação."
+   ],
+   "naoMudou": [
+    "CBS continua marcada para 01/01/2027. Nenhum ato adiou o início.",
+    "CAE analisa a alíquota de referência da CBS na terça, 08/12, às 10h. O TCU calculou 11,3%.",
+    "Comissão mista da MP 1.399 (Imposto Seletivo) mantém a votação prevista para 08/12; a MP passa a trancar a pauta em 19/12.",
+    "STF: o pedido de adiamento da CBS (CNA, CNC e CNT, relator Dias Toffoli) segue sem decisão, na fase de informações.",
+    "NTs de valor líquido, Simples híbrido e vinculação de pagamento e a 1ª etapa da NT 2025.002 v1.60 continuam com produção em 14/12/2026.",
+    "Prazos de 15/12: primeira entrega mensal da DeRE, prazo do Senado (prorrogável a 22/12) e opção das cooperativas pelo regime específico.",
+    "SAP: nenhuma nota nova encontrada desde a 3858136, de 03/12.",
+    "Split payment continua sem data de obrigatoriedade."
+   ],
+   "falta": [
+    "Parecer do relator e votação da alíquota de referência da CBS na CAE e no Plenário do Senado.",
+    "Decisão do STF sobre o pedido de adiamento da CBS.",
+    "Conversão da MP 1.399/2026 em lei antes do recesso de 23/12.",
+    "Ato conjunto com as regras da substituição de documentos fiscais.",
+    "Lista definitiva dos produtos com IPI em 2027.",
+    "Data de produção da NT 2026.011 (eventos da NF-e e NFC-e)."
+   ],
+   "acoes": [
+    "Instituições financeiras, planos de saúde e concursos de prognósticos: enviar os eventos de novembro da DeRE na produção beta (tpAmb = 1, XSD de produção) até 15/12, depois de revisar os códigos da Tabela 11 no D-1011.",
+    "TI e SAP: hoje é o último dia previsto para a rejeição 1289 (notas de débito 03 e 08) chegar à homologação; testar antes da produção em 14/12.",
+    "SAP: aplicar 3857590, 3857487 e 3858136 antes de 14/12 e conferir a nota mestra 3561376 no Note Analyzer.",
+    "Acompanhar amanhã, 08/12, a CAE (alíquota da CBS) e a comissão mista da MP 1.399; manter a alíquota da CBS parametrizável.",
+    "Cooperativas: concluir a opção pelo regime específico até 15/12. Quem tem estoque: preparar o inventário de 31/12/2026 com memória de cálculo por item."
+   ]
+  },
+  {
+   "data": "2026-12-06",
+   "manchete": "Fim de semana sem atos novos no Diário Oficial. O dia serve para confirmar detalhes: o ato técnico de 30/11 é o nº 13 e traz a DeRE 1.4.0, com códigos de tributação renumerados, e a NT 2025.002 v1.60 entra em produção em três etapas, a primeira em 14/12. Na terça, 08/12, a CAE analisa a alíquota da CBS e a comissão mista vota a MP do Imposto Seletivo.",
+   "mudou": [
+    "Ato Técnico Conjunto RFB/CGIBS nº 13, de 30/11/2026 (publicado em 02/12), já tem número confirmado no site do Comitê Gestor. Ele aprova as NTs de valor líquido (2026.004 v1.02) e de Simples Nacional (2026.005 v1.01) do CT-e, BP-e, NFCom, NF3-e, NFAg e NFGás; as NTs 2026.005 v1.01, 2026.006 v1.02 e 2026.008 v1.02 da NF-e e NFC-e; a NT nº 009 v1.02 da NFS-e Nacional; e a DeRE v1.4.0. A produção é em 14/12/2026, salvo cronograma próprio de cada NT.",
+    "DeRE v1.4.0: novo evento D-1122 para pedir apropriação ou estorno de créditos de IBS e CBS de notas de compra. Na Tabela 11, 41 códigos de tributação foram incluídos, 75 mudaram de número ou alcance, 12 mudaram de sentido e 15 números foram reaproveitados. Os códigos das contas no evento D-1011 precisam ser revistos antes da entrega de 15/12. Os novos leiautes do D-1106, D-1121 e D-2102 valem a partir do período de janeiro de 2027 (entrega em 15/02/2027).",
+    "NT 2025.002 v1.60 (NF-e e NFC-e, publicada em 04/12): entra em produção em três etapas, em 14/12/2026 (novos campos, a maioria opcionais, e validações corrigidas ou flexibilizadas), 22/03/2027 e 26/04/2027. Segundo a NFE.io, a nova rejeição 1289 (regra B25.1-30, notas de débito tipos 03 e 08) entra em homologação até 07/12 e em produção em 14/12.",
+    "Cooperativas: em comunicado de 04/12, Receita e Comitê Gestor esclareceram que, por decisão judicial, o prazo para optar pelo regime específico é 15/12/2026, embora o sistema da CBS mostrasse 30/11. Já foram registradas 5.173 opções.",
+    "Pressão sobre a alíquota e o calendário: a CNT protocolou na CAE (03/12) estudo segundo o qual a alíquota de 11,3% elevaria em até 36% a carga federal do transporte; a entidade defende 9,3% a 9,5%. A CNI pediu adiamento para junho de 2027, e Fiesp, CACB e OAB defendem a cobrança só em 2028. São pedidos, não decisões."
+   ],
+   "naoMudou": [
+    "CBS continua marcada para 01/01/2027. A Receita reafirma o calendário e nenhum ato adiou o início.",
+    "CAE analisa a alíquota de referência da CBS na terça, 08/12, às 10h. Até 04/12 o relator, Eduardo Braga, não tinha apresentado parecer.",
+    "Comissão mista da MP 1.399 (Imposto Seletivo) mantém a votação prevista para 08/12; a MP passa a trancar a pauta em 19/12.",
+    "STF: o pedido de adiamento da CBS (CNA, CNC e CNT, relator Dias Toffoli) segue na fase de informações, sem decisão.",
+    "NTs de valor líquido, Simples híbrido e vinculação de pagamento seguem com produção em 14/12/2026; a primeira entrega mensal da DeRE continua em 15/12.",
+    "Prazo do Senado para a alíquota da CBS continua 15/12, prorrogável a 22/12; sem resolução, vale o cálculo do TCU (11,3%).",
+    "Split payment continua sem data de obrigatoriedade."
+   ],
+   "falta": [
+    "Parecer do relator e votação da alíquota de referência da CBS na CAE e no Plenário do Senado.",
+    "Decisão do STF sobre o pedido de adiamento da CBS.",
+    "Conversão da MP 1.399/2026 em lei antes do recesso de 23/12.",
+    "Ato conjunto com as regras da substituição de documentos fiscais.",
+    "Lista definitiva dos produtos com IPI em 2027.",
+    "Data de produção da NT 2026.011 (eventos da NF-e e NFC-e)."
+   ],
+   "acoes": [
+    "Fiscal e contabilidade: revisar o mapeamento de contas para os códigos de tributação da Tabela 11 (DeRE v1.4.0) e o evento D-1011 antes da entrega de 15/12.",
+    "TI e SAP: testar em homologação a rejeição 1289 das notas de débito (tipos 03 e 08) e os campos da 1ª etapa da NT 2025.002 v1.60 antes de 14/12; planejar as etapas de 22/03 e 26/04/2027.",
+    "Transporte, telecom e utilidades: validar as NTs v1.01/v1.02 do CT-e, BP-e, NFCom, NF3-e, NFAg e NFGás aprovadas pelo Ato Técnico nº 13.",
+    "Cooperativas que ainda não concluíram a opção pelo regime específico: finalizar até 15/12/2026.",
+    "Deixar a alíquota da CBS parametrizável e acompanhar a CAE em 08/12; sem resolução até 15/12 (ou 22/12), o número é 11,3%.",
+    "SAP: nenhuma nota nova encontrada desde 03/12; manter o plano de aplicar 3857590, 3857487 e 3858136 antes de 14/12."
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "manchete": "A CAE do Senado marcou para terça, 08/12, às 10h, a análise da alíquota de referência da CBS de 2027, mesmo dia da votação da MP do Imposto Seletivo na comissão mista. No STF, o ministro Toffoli deu 5 dias para governo, Congresso e Comitê Gestor se manifestarem sobre o pedido de adiamento da CBS, e um novo ato técnico (nº 14) atualizou as notas técnicas da NF-e e da NFC-e.",
+   "mudou": [
+    "Senado: a alíquota de referência da CBS é o primeiro item da CAE na terça, 08/12, às 10h (Aviso 1/2026, com o Acórdão TCU 2.933/2026). O relator é o senador Eduardo Braga. A previsão anterior era 09/12.",
+    "STF: em despacho de 02/12, o ministro Dias Toffoli pediu informações em 5 dias corridos ao Congresso, ao Ministério da Fazenda, à Receita e ao Comitê Gestor do IBS sobre a ação das confederações CNA, CNC e CNT que pede o adiamento da CBS. Depois, AGU e PGR têm 3 dias cada. Ainda não há decisão.",
+    "Ato Técnico Conjunto RFB/CGIBS nº 14 (assinado em 03/12, DOU extra de 04/12) aprova: NT 2025.002 v1.60 (ajustes da NF-e e NFC-e), NT 2026.011 v1.00 (eventos), NT 2026.010 v1.10 (DANFE da reforma), manual do DANFE NFC-e e QR Code (versão 6.1) e, no BP-e, a NT 2026.006 v1.00 (confirmação de embarque). Vale desde a publicação.",
+    "Ato técnico conjunto RFB/CGIBS assinado em 30/11 e publicado em 02/12 aprova as especificações dos documentos fiscais eletrônicos e da DeRE (manual, leiautes e regras de validação) e confirma 14/12/2026 para as mudanças das notas técnicas entrarem em produção.",
+    "O programa de conformidade (PNCT) tem número: Ato Conjunto RFB/CGIBS nº 9, de 01/12/2026 (DOU de 02/12). Adesão automática, sem multa para interpretação de boa-fé com fundamento técnico, válido até 31/12/2027.",
+    "NT 2026.008 v1.02 (02/12): só muda a data de produção do valor líquido para 14/12/2026. A regra NB01-30 fica para homologação em 01/02/2027 e produção em 01/03/2027.",
+    "SAP: nota 3858136 (03/12) corrige o imposto que some de itens sem faturamento na criação da ordem (VA01), em ECC e S/4HANA; exige a 3838711 para quem já a aplicou. Também foi esclarecido que a 3849644 cobre só NFS-e e não resolve a chave da NF-e 55 na MIRO."
+   ],
+   "naoMudou": [
+    "CBS continua marcada para 01/01/2027. O pedido de adiamento no STF ainda está na fase de informações.",
+    "Votação da MP 1.399 (Imposto Seletivo) na comissão mista segue prevista para 08/12. O relator, deputado Reginaldo Lopes, indicou que não deve mudar o texto sem pedido da Fazenda.",
+    "NTs 2026.005, 2026.006 e 2026.008 seguem com produção em 14/12/2026.",
+    "Primeira entrega mensal da DeRE segue em 15/12/2026, com dados de novembro.",
+    "Prazo do Senado para a alíquota da CBS continua 15/12, prorrogável a 22/12; sem resolução, vale o cálculo do TCU (11,3%).",
+    "Split payment continua sem data de obrigatoriedade."
+   ],
+   "falta": [
+    "Votação da alíquota de referência da CBS na CAE e no Plenário do Senado.",
+    "Decisão do STF sobre o pedido de adiamento da CBS.",
+    "Conversão da MP 1.399/2026 em lei: a MP entra em regime de urgência em 19/12 e o recesso começa em 23/12.",
+    "Ato conjunto com as regras da substituição de documentos fiscais.",
+    "Lista definitiva dos produtos com IPI em 2027.",
+    "Data de produção da nova NT 2026.011 (eventos) e detalhes da NT 2025.002 v1.60 no portal da NF-e."
+   ],
+   "acoes": [
+    "Fiscal e TI: baixar as versões aprovadas pelo Ato Técnico nº 14 (NT 2025.002 v1.60, NT 2026.010 v1.10, NT 2026.011) e comparar com o que já está em homologação.",
+    "Preparar a virada de 14/12 (valor líquido, Simples híbrido e vinculação de pagamento) e a entrega da DeRE em 15/12.",
+    "SAP: avaliar a nota 3858136 se usa a 3838711 em vendas; não contar com a 3849644 para a chave da NF-e 55 na MIRO.",
+    "Deixar a alíquota da CBS parametrizável: o número pode sair na CAE em 08/12 ou, sem resolução, ficar em 11,3%.",
+    "Cooperativas: opção pelo regime específico até 15/12/2026. Quem tem estoque: inventário de 31/12/2026 com memória de cálculo por item."
+   ]
+  },
+  {
+   "data": "2026-12-03",
+   "manchete": "Saíram os regulamentos 2.0 da CBS e do IBS, a lista prévia do IPI de 2027 e as regras do PNCT. No Congresso, foi instalada a comissão mista da MP 1.399 (Imposto Seletivo), com votação prevista para 8/12.",
+   "mudou": [
+    "Decreto nº 13.194/2026 altera o regulamento da CBS (Decreto 12.955). Vale desde 02/12, exceto os arts. 528 a 536, que valem a partir de 01/01/2027.",
+    "Resolução CGIBS nº 23/2026 traz a versão 2 do regulamento do IBS, espelhando as mudanças da CBS.",
+    "Documento fiscal emitido com erro poderá ser substituído, preservando a apuração e o crédito do adquirente. O detalhe virá em ato conjunto RFB/CGIBS.",
+    "Pagamento antecipado: o documento fiscal deve sair em até 5 dias, sem passar do 3º dia do período seguinte.",
+    "Estoque de abertura: o crédito presumido exige memória de cálculo por item, com inventário de 31/12/2026.",
+    "Receita divulgou a lista preliminar de 64 produtos que mantêm IPI em 2027 e 224 ex-tarifários previstos.",
+    "Regras do PNCT (Programa Nacional de Conformidade Tributária): dispensa de multa para erro de boa-fé, sem omissão nem embaraço à fiscalização.",
+    "Congresso instalou em 02/12 a comissão mista da MP 1.399/2026 (Imposto Seletivo). Preside a senadora Eliziane Gama e relata o deputado Reginaldo Lopes, que sinalizou não mudar o texto sem pedido da Fazenda. A votação na comissão está prevista para 08/12."
+   ],
+   "naoMudou": [
+    "CBS continua marcada para 01/01/2027. A Fazenda mantém a data e nenhum ato oficial adiou o início.",
+    "Primeira entrega mensal da DeRE segue em 15/12/2026, com dados de novembro.",
+    "NTs 2026.005, 2026.006 e 2026.008 seguem com produção em 14/12/2026.",
+    "Split payment continua sem data de obrigatoriedade.",
+    "Imposto Seletivo segue com cobrança prevista para 02/02/2027, após a noventena. A MP já vale, mas precisa virar lei até o fim do ano para a cobrança em 2027.",
+    "ADI 8053 (CNA, CNC e CNT pedem o adiamento da CBS) continua sem decisão do relator, ministro Dias Toffoli."
+   ],
+   "falta": [
+    "Senado ainda não votou a alíquota de referência da CBS de 2027. O TCU calculou 11,3%; o prazo vai até 15/12, prorrogável a 22/12.",
+    "Ato conjunto com as regras da substituição de documentos fiscais.",
+    "Lista definitiva dos produtos com IPI em 2027.",
+    "Conversão da MP 1.399/2026 (Imposto Seletivo) em lei: comissão vota em 08/12, a MP tranca a pauta em 19/12 e o recesso começa em 23/12."
+   ],
+   "acoes": [
+    "Cooperativas: opção pelo regime específico até 15/12/2026.",
+    "Quem tem estoque: preparar o inventário de 31/12/2026 com memória de cálculo por item.",
+    "SAP: aplicar as notas de valor líquido (3857590, 3857487) antes de 14/12.",
+    "Financeiro, seguros e fundos: revisar os eventos e prazos da DeRE no regulamento 2.0.",
+    "Indústrias de bebidas, fumo, veículos e extração: acompanhar emendas à MP 1.399 (há propostas de zerar o IS na extração) e manter o cadastro das alíquotas do IS pronto para 02/02/2027."
+   ]
+  },
+  {
+   "data": "2026-11-13",
+   "manchete": "Ato Conjunto RFB/CGIBS nº 7 adia para 2027 doze hipóteses de emissão que começariam em 1º de dezembro e leva a DeRE mensal para 15/12.",
+   "mudou": [
+    "NFS-e de plataformas digitais e do subitem 16.01: de 01/12/2026 para 01/03/2027.",
+    "BP-e semiurbano, metropolitano e aéreo e NF-e ABI: para 01/03/2027.",
+    "NFGas e NFAg: para 01/01/2027.",
+    "DeRE, eventos mensais: primeira entrega de 15/11 para 15/12/2026.",
+    "Simples Nacional ganha datas escalonadas, a maioria em março de 2027."
+   ],
+   "naoMudou": [
+    "Início da CBS em 01/01/2027.",
+    "Obrigação de informar IBS e CBS nos documentos já exigidos."
+   ],
+   "falta": [
+    "Data da rejeição automática de notas sem os campos de IBS e CBS."
+   ],
+   "acoes": [
+    "Revisar o cronograma de emissão por tipo de documento e regime."
+   ]
+  }
+ ],
+ "meses": [
+  {
+   "mes": "2026-10",
+   "resumo": "TCU calcula a alíquota de referência da CBS de 2027 em 11,3%, acima dos 9,21% estimados antes. NT 2026.006 (vinculação de pagamento, base do split payment) ganha a versão 1.01."
+  },
+  {
+   "mes": "2026-11",
+   "resumo": "Mês de adiamentos e definição de números. MP 1.399 fixa as alíquotas do Imposto Seletivo de 2027. O CGIBS aprova a versão 2 do regulamento do IBS. O Ato Conjunto nº 7 adia documentos fiscais para 2027. O Senado abre o debate da alíquota da CBS. A SAP solta um lote grande de notas de IS, valor líquido e base do ICMS."
+  },
+  {
+   "mes": "2026-12",
+   "resumo": "Reta final antes da virada. Saem os regulamentos 2.0 da CBS e do IBS, o PNCT (Ato Conjunto nº 9), o Ato Conjunto nº 10 das remessas internacionais, a lista prévia do IPI, o parecer da PGFN sobre a base do IPI, os Atos Técnicos nº 13 e nº 14 e o novo modelo da NFS-e nacional. A CAE adiou a alíquota da CBS para 09/12 e o STF colhe informações sobre o adiamento. Ainda neste mês: NTs em produção em 14/12, DeRE, cooperativas e prazo do Senado em 15/12, MP 1.399 e PEC do IPI antes do recesso e inventário do estoque de abertura em 31/12."
+  },
+  {
+   "mes": "2027-01",
+   "resumo": "CBS passa a ser cobrada com a alíquota fixada (11,2% se valer o cálculo do TCU, já com o redutor de 0,1 ponto). PIS e Cofins acabam e o IPI vai a zero, exceto para a Zona Franca. NFGas e NFAg ficam obrigatórias, a DeRE entra na 3ª fase e o primeiro grupo de eventos da NT 2026.011 vai a teste em 11/01 e à produção em 18/01."
+  },
+  {
+   "mes": "2027-02",
+   "resumo": "Imposto Seletivo começa a ser cobrado em 02/02. A regra NB01-30 do valor líquido entra em homologação em 01/02, a MP 1.399 tem prazo final de deliberação em 12/02 e a DeRE do período de janeiro, já com os novos leiautes, vence em 15/02."
+  }
+ ],
+ "atualizacoes": [
+  {
+   "data": "2026-12-08",
+   "orgao": "Câmara",
+   "tipo": "Audiência",
+   "titulo": "CFT debate os desafios para aplicar a reforma do consumo",
+   "resumo": "Audiência hoje, 08/12, às 14h, no plenário 4 da Comissão de Finanças e Tributação, a pedido do deputado Paulo Guedes (PT-MG). Pauta: prazos de adaptação, regras e alíquotas pendentes, limites dos sistemas de apuração e efeitos sobre micro e pequenas empresas do Simples Nacional.",
+   "impacto": "baixo",
+   "link": "https://paladinodaverdade.com.br/2026/12/07/comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo/"
+  },
+  {
+   "data": "2026-12-07",
+   "orgao": "Senado",
+   "tipo": "Pauta",
+   "titulo": "CAE confirma a CBS como 1º item; relatório ainda não apresentado",
+   "resumo": "A 29ª reunião da CAE, hoje (08/12) às 10h, tem o Aviso 1/2026 (alíquota de referência da CBS) como primeiro item, relatado por Eduardo Braga. Na noite de 07/12, o sistema do Senado ainda marcava o relatório como não apresentado. O TCU calculou 11,3% e um redutor de 44,16% para compras públicas.",
+   "impacto": "alto",
+   "link": "https://legis.senado.leg.br/comissoes/reuniao?reuniao=15096"
+  },
+  {
+   "data": "2026-12-06",
+   "orgao": "SAP",
+   "tipo": "Orientação",
+   "titulo": "Exclusão de IBS e CBS mexe nas bases do IPI e do ICMS juntas",
+   "resumo": "Segundo o Reforma Clara, a SAP ainda analisa o parecer da PGFN sobre o IPI, e a BAdI de exclusão hoje tira IBS e CBS das duas bases ao mesmo tempo. Também foi apontado que o valor unitário líquido (J_1B_VUNCOMLIQ) sai com 2 casas decimais e pode causar a rejeição 1279. Ainda não há nota SAP numerada para esses pontos.",
+   "impacto": "medio",
+   "link": "https://reformaclara.com.br/"
+  },
+  {
+   "data": "2026-12-06",
+   "orgao": "Senado",
+   "tipo": "Tramitação",
+   "titulo": "Relator ainda sem parecer na véspera da CAE",
+   "resumo": "Até 06/12 o senador Eduardo Braga não havia apresentado parecer sobre a alíquota de referência da CBS; segundo a imprensa, ele pretende levar uma avaliação própria antes da votação. A CAE começa a analisar o tema em 08/12. Há divergência entre as matérias sobre o efeito do prazo de 15/12 (algumas não citam a prorrogação até 22/12).",
+   "impacto": "baixo",
+   "link": "https://bh24horas.com.br/politica/cae-do-senado-analisa-aliquota-de-referencia-da-cbs-antes-do-prazo-de-15-de-dezembro"
+  },
+  {
+   "data": "2026-12-04",
+   "orgao": "Presidência / MF",
+   "tipo": "Parecer",
+   "titulo": "Parecer PGFN 3207/2026: IBS e CBS fora da base do IPI",
+   "resumo": "O Parecer SEI nº 3207/2026/MF foi emitido em 30/10, aprovado pelo ministro Dario Durigan em 17/11 e divulgado em 04/12. Conclui que IBS e CBS não entram na base do IPI e que o Tema 1.304 do STJ (PIS/Cofins na base do IPI) não se aplica a eles. Não trata das bases do ICMS e do ISS.",
+   "impacto": "medio",
+   "link": "https://www.reformatributaria.com/iva/ibs-cbs-nao-entram-na-base-de-calculo-do-ipi-diz-fazenda/"
+  },
+  {
+   "data": "2026-12-04",
+   "orgao": "Portal DF-e",
+   "tipo": "Nota técnica",
+   "titulo": "NT 2026.011: eventos da NF-e entram em produção em 2027",
+   "resumo": "O texto da NT 2026.011 v1.00 (aprovada pelo Ato Técnico nº 14) traz dois grupos. O primeiro (211122, 211134, 412150 e 412154) tem teste em 11/01/2027 e produção em 18/01/2027. O segundo, com os demais eventos novos e ajustes, tem teste em 08/03/2027 e produção em 05/04/2027. Produção significa serviço disponível, não obrigação de registro.",
+   "impacto": "medio",
+   "link": "https://portalspedbrasil.com.br/wp-content/uploads/CGIBS-RFB_ATC14_NT_2026.011_Eventos_RTC_261127.pdf"
+  },
+  {
+   "data": "2026-12-04",
+   "orgao": "Câmara",
+   "tipo": "Tramitação",
+   "titulo": "PEC 22/2026 (IPI) ainda sem despacho na Câmara",
+   "resumo": "A PEC, enviada pelo governo em 05/11, mantém o IPI sobre os produtos do Imposto Seletivo até o IS começar. Em 04/12 ela ainda aguardava despacho da presidência da Câmara e precisa de dois turnos nas duas Casas. A IFI estima perda de cerca de R$ 4,2 bilhões em janeiro de 2027 sem a PEC. A Fazenda diz que a rejeição pode pressionar a alíquota da CBS.",
+   "impacto": "medio",
+   "link": "https://www.contabeis.com.br/noticias/81477/pec-do-ipi-governo-corre-contra-o-prazo-para-evitar-perda-bilionaria-em-2027/"
+  },
+  {
+   "data": "2026-12-04",
+   "orgao": "Portal DF-e",
+   "tipo": "Nota técnica",
+   "titulo": "NT 2025.002 v1.60: produção em três etapas",
+   "resumo": "Primeira etapa em 14/12/2026 (novos campos, quase todos opcionais, e validações ajustadas); depois 22/03/2027 e 26/04/2027. A nova rejeição 1289 (notas de débito 03 e 08) vai à homologação até 07/12 e à produção em 14/12, segundo a NFE.io.",
+   "impacto": "alto",
+   "link": "https://www.idealsoftwares.com.br/idealnews/noticia.php?id=35084"
+  },
+  {
+   "data": "2026-12-04",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Comunicado",
+   "titulo": "Cooperativas: opção pelo regime específico vai até 15/12",
+   "resumo": "Por decisão judicial, vale o prazo de 15/12/2026, embora o sistema da CBS indicasse 30/11. A opção produz efeitos em 2027; havia 5.173 opções registradas.",
+   "impacto": "medio",
+   "link": "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i"
+  },
+  {
+   "data": "2026-12-04",
+   "orgao": "Senado",
+   "tipo": "Estudo",
+   "titulo": "CNT leva à CAE estudo contra a alíquota de 11,3%",
+   "resumo": "Estudo protocolado em 03/12 estima alta de até 36% na carga federal do transporte, pela queda do crédito sobre diesel e sobre a contratação de autônomos. A CNT defende alíquota entre 9,3% e 9,5%. A CAE vota o tema em 08/12; até 04/12 não havia parecer do relator.",
+   "impacto": "medio",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/comissao-do-senado-marca-para-terca-feira-8-votacao-de-aliquota-de-referencia-da-cbs/"
+  },
+  {
+   "data": "2026-12-04",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato técnico",
+   "titulo": "Ato Técnico Conjunto nº 14 aprova novas versões de NTs da NF-e, NFC-e e BP-e",
+   "resumo": "Assinado em 03/12: NT 2025.002 v1.60, NT 2026.011 v1.00 (eventos), NT 2026.010 v1.10 (DANFE), manual do DANFE NFC-e e QR Code 6.1 e NT 2026.006 v1.00 do BP-e (confirmação de embarque). Há divergência na data de publicação: o Atlas Público cita DOU extra de 04/12 e o site do Comitê Gestor lista 05/12.",
+   "impacto": "alto",
+   "link": "https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-notas-tecnicas-de-nf-e-nfc-108009"
+  },
+  {
+   "data": "2026-12-04",
+   "orgao": "Senado",
+   "tipo": "Pauta",
+   "titulo": "CAE analisa a alíquota da CBS em 08/12",
+   "resumo": "Reunião de terça, 08/12, às 10h, com o cálculo da alíquota de referência da CBS de 2027 como primeiro item (Aviso 1/2026). Relator: Eduardo Braga. Prazo do Senado: 15/12.",
+   "impacto": "alto",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+  },
+  {
+   "data": "2026-12-04",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Comunicado",
+   "titulo": "DeRE: produção beta recebe os eventos mensais de novembro",
+   "resumo": "Desde 04/12, às 9h, o ambiente de produção (beta) aceita D-1101, D-1199, D-1106 (leiaute atual), D-2101 e D-1198, com XSD de produção e tpAmb = 1. Entrega de novembro até 15/12/2026; período de janeiro de 2027, com novos leiautes, até 15/02/2027. O D-2251 segue em homologação final.",
+   "impacto": "alto",
+   "link": "https://fenacon.org.br/?p=56894"
+  },
+  {
+   "data": "2026-12-03",
+   "orgao": "SAP",
+   "tipo": "Nota SAP",
+   "titulo": "Nota 3858136: imposto some em itens sem faturamento na VA01",
+   "resumo": "Corrige a perda do imposto em itens sem faturamento ao criar a ordem, em ECC e S/4HANA. Pré-requisito 3838711 para quem já a aplicou; a 3833198 vale só para ECC. Também foi esclarecido que a 3849644 trata só de NFS-e.",
+   "impacto": "medio",
+   "link": "https://reformaclara.com.br/"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "CFC",
+   "tipo": "Reconhecimento",
+   "titulo": "PNCT 2027 reconhece o contador como assistente técnico de conformidade",
+   "resumo": "O Ato Conjunto nº 9 (programa de conformidade de 2027) admite o profissional com registro no CRC, indicado pelo contribuinte, como responsável pela assistência técnica. A participação não amplia sua responsabilidade legal, e o CFC pode emitir manifestações técnicas sobre dúvidas relevantes de IBS e CBS.",
+   "impacto": "medio",
+   "link": "https://www.legisweb.com.br/noticia/?id=35015"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Documentação técnica",
+   "titulo": "DeRE v1.4.0: novo evento de crédito e códigos renumerados",
+   "resumo": "Cria o evento D-1122 (apropriação ou estorno de créditos), muda a sistemática do D-1121 e revisa a Tabela 11: 41 códigos novos, 75 alterados, 12 com novo sentido e 15 números reaproveitados. Revisar o D-1011 antes da entrega de 15/12. Novos leiautes valem a partir do período de janeiro de 2027.",
+   "impacto": "alto",
+   "link": "https://www.legisweb.com.br/noticia/?id=35052"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "STF",
+   "tipo": "Despacho",
+   "titulo": "Toffoli pede informações sobre o adiamento da CBS",
+   "resumo": "Congresso, Fazenda, Receita e Comitê Gestor têm 5 dias corridos para responder à ação de CNA, CNC e CNT; depois AGU e PGR, 3 dias cada. As matérias não citam o número da ação (registrada aqui como ADI 8053).",
+   "impacto": "alto",
+   "link": "https://www.reformatributaria.com/justica/toffoli-da-5-dias-para-governo-e-comite-se-manifestarem-sobre-adiamento-da-reforma-tributaria"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 9/2026 regulamenta o PNCT",
+   "resumo": "De 01/12, publicado em 02/12. Adesão automática ao programa de conformidade, sem penalidade em obrigações acessórias para interpretação de boa-fé com fundamento técnico, manifestação técnica de conformidade e avisos que não iniciam fiscalização. Efeitos até 31/12/2027.",
+   "impacto": "medio",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato técnico",
+   "titulo": "Ato Técnico Conjunto nº 13: especificações de DF-e e DeRE; produção em 14/12",
+   "resumo": "Ato Técnico Conjunto RFB/CGIBS nº 13, de 30/11, publicado em 02/12. Aprova as NTs de valor líquido e de Simples Nacional de NF-e, NFC-e, CT-e, BP-e, NFCom, NF3-e, NFAg e NFGás, a NT nº 009 v1.02 da NFS-e Nacional e a DeRE v1.4.0, e confirma 14/12/2026 para a produção das mudanças.",
+   "impacto": "medio",
+   "link": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "Portal DF-e",
+   "tipo": "Nota técnica",
+   "titulo": "NT 2026.008 v1.02: valor líquido confirmado para 14/12",
+   "resumo": "Sem mudança de leiaute; só a data de produção passa a 14/12/2026. A regra NB01-30 vai à homologação em 01/02/2027 e à produção em 01/03/2027.",
+   "impacto": "medio",
+   "link": "https://inventti.com.br/reforma-tributaria-nt-2026-008-v1-02-confirma-producao-do-valor-liquido-na-nf-e-e-nfc-e-em-14-12-2026/"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "Presidência / MF",
+   "tipo": "Decreto",
+   "titulo": "Decreto nº 13.194/2026 altera o regulamento da CBS",
+   "resumo": "Revisa o Decreto 12.955 em brindes e doações, substituição de documentos com erro, pagamento antecipado, data prevista de entrega limitada a 90 dias, programas de fidelidade, serviços financeiros, arranjos de pagamento, imóveis, cooperativas, produtor rural, Zona Franca, regime automotivo e estoque de abertura.",
+   "impacto": "alto",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "CGIBS",
+   "tipo": "Resolução",
+   "titulo": "Resolução CGIBS nº 23/2026: versão 2 do regulamento do IBS",
+   "resumo": "Atualiza a Resolução CGIBS nº 6 com as mesmas linhas do decreto da CBS, incluindo a estrutura dos eventos da DeRE, base da apuração assistida.",
+   "impacto": "alto",
+   "link": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "Receita Federal",
+   "tipo": "Lista / programa",
+   "titulo": "Lista prévia do IPI em 2027 e regras do PNCT",
+   "resumo": "64 produtos mantêm as alíquotas de IPI e 224 ex-tarifários estão previstos (Zona Franca). O PNCT dispensa multa para erro de boa-fé baseado em interpretação fundamentada.",
+   "impacto": "medio",
+   "link": "https://agendadopoder.com.br/reforma-tributaria-receita-divulga-regras-da-cbs-e-lista-de-produtos-que-manterao-o-ipi-em-2027/"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "Congresso",
+   "tipo": "Tramitação",
+   "titulo": "Instalada a comissão mista da MP 1.399 (Imposto Seletivo)",
+   "resumo": "Presidência da senadora Eliziane Gama e relatoria do deputado Reginaldo Lopes. Votação na comissão prevista para 08/12; a MP passa a trancar a pauta em 19/12. Pelo texto, a extração de petróleo, gás e minérios fica com IS zero em 2027; há emendas para tornar isso permanente.",
+   "impacto": "medio",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "CGIBS",
+   "tipo": "Resolução",
+   "titulo": "Resolução CGIBS nº 24/2026: licitações e despesas do Comitê",
+   "resumo": "Norma interna sobre contratações, alçadas de despesa e controle no Comitê Gestor. Revoga as Resoluções nº 11 e nº 19 de 2026. Sem efeito para contribuintes.",
+   "impacto": "baixo",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf"
+  },
+  {
+   "data": "2026-12-01",
+   "orgao": "Portal DF-e",
+   "tipo": "Nota técnica",
+   "titulo": "NT 2026.010: novo DANFE em produção",
+   "resumo": "O DANFE (NF-e modelo 55) ganha bloco de IBS, CBS e IS e um novo quadro de produtos.",
+   "impacto": "medio",
+   "link": "https://spedy.com.br/blog/novo-danfe-da-reforma-tributaria"
+  },
+  {
+   "data": "2026-12-01",
+   "orgao": "SAP",
+   "tipo": "Nota SAP",
+   "titulo": "Notas 3856795 e 3810475/3810474 (v2)",
+   "resumo": "3856795 é pré-requisito da 3847650 e corrige o erro LOGBR_SUPPLIER_INVOICE_SGTN. A v2 de 3810475/3810474 trata a rejeição 610.",
+   "impacto": "medio",
+   "link": "https://reformaclara.com.br/"
+  },
+  {
+   "data": "2026-11-30",
+   "orgao": "Receita Federal",
+   "tipo": "Agenda",
+   "titulo": "Agenda tributária de dezembro no DOU",
+   "resumo": "Confirma a primeira transmissão mensal da DeRE em 15/12/2026, referente a novembro.",
+   "impacto": "baixo",
+   "link": "https://www.mixvale.com.br/2026/12/01/receita-federal-publica-agenda-tributaria-de-dezembro-de-2026-com-dctfweb-anual-dere-e-decripto/"
+  },
+  {
+   "data": "2026-11-28",
+   "orgao": "SAP",
+   "tipo": "Nota SAP",
+   "titulo": "Valor líquido no XML: 3857590, 3857589 e 3857487",
+   "resumo": "3857590 (pré-req. 3857589) ajusta o XML da NF-e de saída às NTs 2026.008 e 2025.002. A 3857487, de 27/11, faz o mesmo no CT-e (NT 2026.004).",
+   "impacto": "alto",
+   "link": "https://reformaclara.com.br/"
+  },
+  {
+   "data": "2026-11-27",
+   "orgao": "SAP",
+   "tipo": "Nota SAP",
+   "titulo": "Imposto Seletivo nas compras e IBS/CBS na base do ICMS",
+   "resumo": "3841654 (IS ad valorem, TAXBRA), 3847650 (IS ad rem) e 3844803 (IS, CBS e IBS na base do ICMS e do ISS nas compras).",
+   "impacto": "alto",
+   "link": "https://reformaclara.com.br/"
+  },
+  {
+   "data": "2026-11-27",
+   "orgao": "STF",
+   "tipo": "Ação",
+   "titulo": "ADI 8053: confederações pedem adiamento da CBS",
+   "resumo": "CNA, CNC e CNT alegam que faltam atos para aplicar a CBS e pedem que a noventena só corra após a publicação deles, mantendo o regime de teste de 2026. Relator: ministro Dias Toffoli. Sem decisão até agora.",
+   "impacto": "alto",
+   "link": "https://noticias.stf.jus.br/?p=168237"
+  },
+  {
+   "data": "2026-11-26",
+   "orgao": "Senado",
+   "tipo": "Tramitação",
+   "titulo": "Relator prevê votar a alíquota da CBS na CAE até 9/12",
+   "resumo": "O senador Eduardo Braga espera votar a resolução até 9 de dezembro. Em 18/11 ele sugeriu 12,5%.",
+   "impacto": "alto",
+   "link": "https://www.urbanovitalino.com.br/aliquota-da-cbs-relator-preve-votacao-na-cae-ate-9-de-dezembro-e-propoe-premissa-que-reduziria-os-113-do-tcu/"
+  },
+  {
+   "data": "2026-11-26",
+   "orgao": "SAP",
+   "tipo": "Nota SAP",
+   "titulo": "Chave da NF-e no FI e split payment",
+   "resumo": "3847067 (v6), 3848823, 3844129, 3844130 e 3849644. No ECC, a chave da NF-e 55 de entrada (MIRO) não chegava ao FI.",
+   "impacto": "medio",
+   "link": "https://reformaclara.com.br/"
+  },
+  {
+   "data": "2026-11-23",
+   "orgao": "RFB + CFC",
+   "tipo": "Ação orientativa",
+   "titulo": "Receita e CFC vão orientar 25 mil contadores sobre destaque de CBS e IBS",
+   "resumo": "Cruzamento de notas emitidas até 15/11 achou cerca de 72 mil empresas com destaque ausente ou parcial (menos de 86% dos campos), ligadas a pouco mais de 25 mil profissionais. A ação é preventiva: a falta de destaque, sozinha, não prova descumprimento.",
+   "impacto": "medio",
+   "link": "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11478"
+  },
+  {
+   "data": "2026-11-19",
+   "orgao": "SAP",
+   "tipo": "Nota SAP",
+   "titulo": "3838711 v2: CBS e IBS na base do ICMS, IPI e ISS",
+   "resumo": "Ajusta o esquema de vendas RVABRA e amplia a BAdI BADI_J1B_EXTEND_TAXES. Pré-requisito 3839165.",
+   "impacto": "alto",
+   "link": "https://reformaclara.com.br/duvidas/"
+  },
+  {
+   "data": "2026-11-18",
+   "orgao": "Senado",
+   "tipo": "Audiência",
+   "titulo": "CAE debate a alíquota de referência da CBS",
+   "resumo": "Audiências em 17 e 18/11 com o ministro da Fazenda, Dario Durigan, e o presidente do TCU. O percentual de 11,3% foi questionado por indústria e OAB.",
+   "impacto": "medio",
+   "link": "https://www.contabeis.com.br/noticias/80927/senado-debate-aliquota-de-11-3-da-cbs-para-2027/"
+  },
+  {
+   "data": "2026-11-13",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 7/2026 adia documentos fiscais",
+   "resumo": "Altera o Ato Conjunto nº 4: NFS-e especiais, BP-e e NF-e ABI vão a 01/03/2027, NFGas e NFAg a 01/01/2027, DeRE mensal a 15/12/2026 e o Simples ganha duas datas.",
+   "impacto": "alto",
+   "link": "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/tributario-ij/ato-conjunto-rfb-cgibs-7-26-adia-prazos-de-obrigatoriedade-dos-documentos-fiscais-com-ibs-e-cbs"
+  },
+  {
+   "data": "2026-11-12",
+   "orgao": "CFC + Fenacon",
+   "tipo": "Grupo de trabalho",
+   "titulo": "Sala de situação com a Receita começa a funcionar",
+   "resumo": "CFC, Fenacon, Receita Federal e Sebrae fizeram a primeira reunião em 12/11, na sede do CFC. Os encontros são semanais e recebem problemas levantados por contadores, com prioridade para Simples Nacional e transição do PIS/Cofins para a CBS.",
+   "impacto": "medio",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-cfc-fenacon-e-receita-criam-grupo-para-resolver-problemas-da-transicao/"
+  },
+  {
+   "data": "2026-11-12",
+   "orgao": "Portal DF-e",
+   "tipo": "Aviso",
+   "titulo": "NTs 2026.005, 2026.006 e 2026.008 adiadas para 14/12",
+   "resumo": "Simples híbrido, vinculação de pagamento (split) e valor líquido saem de 16/11 para 14/12/2026 em produção. A NT 2025.002 não foi adiada.",
+   "impacto": "medio",
+   "link": "https://reformaclara.com.br/"
+  },
+  {
+   "data": "2026-11-12",
+   "orgao": "SAP",
+   "tipo": "Nota SAP",
+   "titulo": "3848212 e 3848213: condições do Imposto Seletivo",
+   "resumo": "Criam no esquema RVABRA as condições IS03 (percentual) e IS05 (quantidade), acima da CBS e do IBS.",
+   "impacto": "medio",
+   "link": "https://reformaclara.com.br/duvidas/"
+  },
+  {
+   "data": "2026-11-10",
+   "orgao": "CFC + Fenacon",
+   "tipo": "Manifestação técnica",
+   "titulo": "Nove propostas entregues à Receita para a transição",
+   "resumo": "Documento assinado por CFC, Fenacon, os 27 CRCs e 41 sindicatos pede, entre outros pontos: implantação gradual dos campos de IBS e CBS, sem rejeição ou multa por erro na transição; piloto aberto a todos; módulo de ajustes na apuração assistida; PNCT regulamentado antes de 2027; e uma sala de situação semanal. A Receita atendeu parte dos pedidos em 11/11.",
+   "impacto": "medio",
+   "link": "https://cfc.org.br/noticias/cfc-e-fenacon-entregam-a-receita-nove-propostas-para-a-reforma-tributaria/"
+  },
+  {
+   "data": "2026-11-10",
+   "orgao": "CGIBS",
+   "tipo": "Reunião",
+   "titulo": "4ª Reunião Ordinária aprova a versão 2 do regulamento",
+   "resumo": "Em Joinville, o Conselho Superior aprova ajustes em três artigos do setor financeiro e adia em um mês a segunda fase da DeRE.",
+   "impacto": "medio",
+   "link": "https://comsefaz.org.br/novo/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-prorroga-a-dere-em-reuniao-em-joinville/"
+  },
+  {
+   "data": "2026-11-04",
+   "orgao": "Presidência",
+   "tipo": "Medida provisória",
+   "titulo": "MP 1.399/2026 fixa as alíquotas do Imposto Seletivo de 2027",
+   "resumo": "Regime provisório até 31/12/2027: alíquotas próximas do IPI atual com fatores de conversão. Cobrança a partir de fevereiro de 2027. O PL das alíquotas de 2028 deve ir ao Congresso até 31/05/2027.",
+   "impacto": "alto",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027"
+  },
+  {
+   "data": "2026-10-30",
+   "orgao": "Portal DF-e",
+   "tipo": "Nota técnica",
+   "titulo": "NT 2026.006 v1.01: vinculação de pagamento",
+   "resumo": "Cria o grupo YC (gPgtoVinc) e o evento 110300 na NF-e e NFC-e. Os campos preparam o split payment e não são exigidos em 2026.",
+   "impacto": "medio",
+   "link": "https://migrate.info/en/blog/brasil/nt-2026-006-vinculacao-transacao-pagamento-nfe-split-payment"
+  },
+  {
+   "data": "2026-10-28",
+   "orgao": "TCU",
+   "tipo": "Acórdão",
+   "titulo": "TCU calcula a alíquota de referência da CBS de 2027 em 11,3%",
+   "resumo": "Acórdão 2933/2026: 11,3468%, arredondado para 11,3%, e redutor de 44,16% nas compras públicas. Cabe ao Senado fixar por resolução.",
+   "impacto": "alto",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027"
+  },
+  {
+   "data": "2026-12-08",
+   "orgao": "Senado",
+   "tipo": "Pauta",
+   "titulo": "CAE adia para 09/12 a votação da alíquota da CBS",
+   "resumo": "A pedido do Ministério da Fazenda, o relator Eduardo Braga pediu mais 24 horas e o presidente da CAE, Renan Calheiros, remarcou o relatório e a votação para quarta, 09/12, às 12h, em sessão extraordinária. Braga defende algo perto de 10% (o TCU calculou 11,3%) e quer medir o hiato de conformidade a cada trimestre, com prestação de contas ao Senado. O prazo do Senado segue em 15/12, prorrogável a 22/12.",
+   "impacto": "alto",
+   "link": "https://www.infomoney.com.br/politica/cae-do-senado-adia-votacao-de-analise-da-aliquota-referencia-da-cbs/"
+  },
+  {
+   "data": "2026-12-08",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 10: CBS e IBS de remessas internacionais pagos em até 21 dias",
+   "resumo": "Ato Conjunto RFB/CGIBS nº 10, de 04/12, publicado em 08/12 e em vigor desde a publicação. Nas compras internacionais do Regime de Tributação Simplificada, a CBS e o IBS da importação podem ser recolhidos até o 21º dia depois do pagamento ao serviço postal (remessa postal) ou da liberação no Siscomex Remessa (courier, só se certificado como OEA e enquanto a certificação valer).",
+   "impacto": "medio",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf"
+  },
+  {
+   "data": "2026-12-08",
+   "orgao": "Receita Federal",
+   "tipo": "Consulta pública",
+   "titulo": "Consulta sobre o IPI da Zona Franca prorrogada até 14/12",
+   "resumo": "A Receita estendeu de 09/12 para 14/12 a consulta pública sobre as listas prévias de produtos que mantêm IPI a partir de 2027 por causa da Zona Franca de Manaus e dos novos ex-tarifários ligados a eles. Sugestões de inclusão, exclusão ou correção vão por e-mail (cotin.df.cosit@rfb.gov.br), com NCM, descrição e justificativa técnica.",
+   "impacto": "medio",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-para-definicao-das-aliquotas-do-ipi-a-partir-de-2027"
+  },
+  {
+   "data": "2026-12-07",
+   "orgao": "Receita Federal",
+   "tipo": "Comunicado",
+   "titulo": "NFS-e nacional ganha novo modelo com IBS e CBS",
+   "resumo": "Desde 07/12 a nota de serviço do padrão nacional usa o novo modelo da reforma, com campos para Simples Nacional, aluguel de bens móveis e imóveis e condomínios. No emissor nacional, a Calculadora de Tributos da Receita calcula IBS e CBS na emissão; quem usa software próprio deve confirmar com o fornecedor. A parte do Simples opera por completo em janeiro de 2027. Até o fim de 2026 a nota sem IBS e CBS não é rejeitada, mas a omissão é tratada como não conformidade.",
+   "impacto": "medio",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+  },
+  {
+   "data": "2026-12-08",
+   "orgao": "Presidência / MF",
+   "tipo": "Declaração",
+   "titulo": "Fazenda estuda mudar o vencimento da CBS e levar o IPI à PEC do ajuste fiscal",
+   "resumo": "Em evento em 08/12, a equipe da Fazenda disse que mantém a CBS em janeiro de 2027 e estuda, por via administrativa, mudar a data de vencimento da CBS para aliviar o caixa das empresas, o que depende de validação do Comitê Gestor. Também disse que o conteúdo da PEC 22/2026 (IPI sobre produtos do Imposto Seletivo) deve ser incorporado à PEC do ajuste fiscal e que o decreto com a lista definitiva do IPI sai o quanto antes. Ainda não há ato publicado.",
+   "impacto": "medio",
+   "link": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria/"
+  }
+ ],
+ "eventos": [
+  {
+   "data": "2026-10-28",
+   "titulo": "TCU aprova alíquota de referência da CBS (11,3%)",
+   "orgao": "TCU",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-10-30",
+   "titulo": "NT 2026.006 v1.01",
+   "orgao": "Portal DF-e",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-11-04",
+   "titulo": "MP 1.399: alíquotas do Imposto Seletivo",
+   "orgao": "Presidência",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-11-10",
+   "titulo": "CGIBS: 4ª Reunião Ordinária (Joinville)",
+   "orgao": "CGIBS",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-11-13",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 7 no DOU",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-11-16",
+   "titulo": "NT 2025.002 (devolução) em produção",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2026-11-17",
+   "titulo": "Audiência na CAE: alíquota da CBS",
+   "orgao": "Senado",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-11-18",
+   "titulo": "Segunda audiência na CAE",
+   "orgao": "Senado",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-11-27",
+   "titulo": "ADI 8053 no STF: pedido de adiamento da CBS",
+   "orgao": "STF",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-01",
+   "titulo": "NT 2026.010: novo DANFE em produção",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2026-12-01",
+   "titulo": "NF-e de quem não é contribuinte do ICMS passa a valer",
+   "orgao": "RFB + CGIBS",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Decreto 13.194 e Resolução CGIBS 23 (regulamentos 2.0)",
+   "orgao": "MF + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Lista prévia do IPI 2027 e regras do PNCT",
+   "orgao": "Receita Federal",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Instalada a comissão mista da MP 1.399",
+   "orgao": "Congresso",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "STF: Toffoli pede informações sobre o adiamento da CBS",
+   "orgao": "STF",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Ato Conjunto nº 9 (PNCT) e NT 2026.008 v1.02",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "Ato Técnico nº 13: NTs de DF-e e DeRE 1.4.0",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-04",
+   "titulo": "Ato Técnico Conjunto nº 14: novas versões de NTs",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-04",
+   "titulo": "Cooperativas: prazo de opção confirmado em 15/12",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-04",
+   "titulo": "DeRE: produção beta passa a receber eventos mensais",
+   "orgao": "RFB + CGIBS",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2026-12-07",
+   "titulo": "NT 2025.002 v1.60: rejeição 1289 em homologação (até)",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2026-12-07",
+   "titulo": "NFS-e nacional: novo modelo com IBS e CBS",
+   "orgao": "Receita Federal",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2026-12-08",
+   "titulo": "CAE adia a análise da alíquota da CBS para 09/12",
+   "orgao": "Senado",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-12-08",
+   "titulo": "CFT da Câmara: audiência sobre a implementação da reforma (14h)",
+   "orgao": "Câmara",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-12-08",
+   "titulo": "Ato Conjunto nº 10 (remessas internacionais) no DOU",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-09",
+   "titulo": "CAE vota a alíquota da CBS (12h, sessão extraordinária)",
+   "orgao": "Senado",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-12-14",
+   "titulo": "NTs de valor líquido, Simples e vinculação de pagamento em produção (todos os DF-e)",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2026-12-14",
+   "titulo": "NT 2025.002 v1.60: 1ª etapa em produção",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2026-12-14",
+   "titulo": "Fim da consulta pública do IPI da Zona Franca",
+   "orgao": "Receita Federal",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-15",
+   "titulo": "DeRE: primeira entrega mensal (novembro)",
+   "orgao": "RFB + CGIBS",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-15",
+   "titulo": "Prazo do Senado para fixar a alíquota da CBS",
+   "orgao": "Senado",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-15",
+   "titulo": "Cooperativas: fim do prazo de opção pelo regime específico",
+   "orgao": "RFB + CGIBS",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-19",
+   "titulo": "MP 1.399 entra em regime de urgência",
+   "orgao": "Congresso",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-22",
+   "titulo": "Prazo prorrogado do Senado; depois vale o cálculo do TCU",
+   "orgao": "Senado",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-23",
+   "titulo": "Início do recesso parlamentar",
+   "orgao": "Congresso",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-31",
+   "titulo": "Inventário do estoque de abertura (data-base)",
+   "orgao": "Empresas",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2027-01-01",
+   "titulo": "CBS cobrada; PIS/Cofins extintos; IPI zero (exceto ZFM)",
+   "orgao": "Lei",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-01-01",
+   "titulo": "NFGas e NFAg obrigatórias; DeRE 3ª fase",
+   "orgao": "RFB + CGIBS",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-01-11",
+   "titulo": "NT 2026.011: 1º grupo de eventos em teste",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-01-18",
+   "titulo": "NT 2026.011: 1º grupo de eventos em produção",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-02-01",
+   "titulo": "NT 2026.008: regra NB01-30 em homologação",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-02-02",
+   "titulo": "Imposto Seletivo começa a ser cobrado",
+   "orgao": "Presidência",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-02-12",
+   "titulo": "Fim do prazo de deliberação da MP 1.399",
+   "orgao": "Congresso",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2027-02-15",
+   "titulo": "DeRE: entrega de janeiro (novos leiautes D-1106, D-1121, D-2102)",
+   "orgao": "RFB + CGIBS",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2027-03-01",
+   "titulo": "NFS-e de plataformas e 16.01, BP-e, NF-e ABI, Simples",
+   "orgao": "RFB + CGIBS",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-03-01",
+   "titulo": "NT 2026.008: regra NB01-30 em produção",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-03-08",
+   "titulo": "NT 2026.011: 2º grupo de eventos em teste",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-03-22",
+   "titulo": "NT 2025.002 v1.60: 2ª etapa em produção",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-04-05",
+   "titulo": "NT 2026.011: 2º grupo de eventos em produção",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-04-26",
+   "titulo": "NT 2025.002 v1.60: 3ª etapa em produção",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-05-31",
+   "titulo": "Prazo do PL das alíquotas do IS para 2028",
+   "orgao": "Presidência",
+   "tipo": "prazo"
+  }
+ ],
+ "normas": [
+  {
+   "norma": "EC 132/2023",
+   "data": "2023-12-20",
+   "orgao": "Congresso",
+   "tipo": "Emenda constitucional",
+   "status": "Em vigor",
+   "resumo": "Cria IBS, CBS e Imposto Seletivo e o calendário de transição até 2033."
+  },
+  {
+   "norma": "LC 214/2025",
+   "data": "2025-01-16",
+   "orgao": "Congresso",
+   "tipo": "Lei complementar",
+   "status": "Em vigor",
+   "resumo": "Lei geral do IBS, da CBS e do IS: incidência, créditos, regimes, split payment e transição."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 1/2025",
+   "data": "2025-12-22",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor",
+   "resumo": "Obrigações acessórias de 2026; apuração de 2026 apenas informativa."
+  },
+  {
+   "norma": "LC 227/2026",
+   "data": "2026-01-13",
+   "orgao": "Congresso",
+   "tipo": "Lei complementar",
+   "status": "Em vigor",
+   "resumo": "Veio do PLP 108/2024: institui o Comitê Gestor do IBS, o processo administrativo do IBS, a partilha e normas do ITCMD."
+  },
+  {
+   "norma": "Decreto nº 12.955/2026",
+   "data": "2026-04-29",
+   "orgao": "Presidência",
+   "tipo": "Decreto",
+   "status": "Alterado (13.194)",
+   "resumo": "Regulamento da CBS, publicado no DOU de 30/04/2026."
+  },
+  {
+   "norma": "Resolução CGIBS nº 6/2026",
+   "data": "2026-04-30",
+   "orgao": "CGIBS",
+   "tipo": "Resolução",
+   "status": "Alterado (13 e 23)",
+   "resumo": "Regulamento do IBS, com 617 artigos."
+  },
+  {
+   "norma": "Portaria Conjunta MF/CGIBS nº 7/2026",
+   "data": "2026-04-30",
+   "orgao": "MF + CGIBS",
+   "tipo": "Portaria",
+   "status": "Em vigor",
+   "resumo": "Reconhece como disposições comuns o Livro I dos dois regulamentos."
+  },
+  {
+   "norma": "Resolução CGIBS nº 13/2026",
+   "data": "2026-07-22",
+   "orgao": "CGIBS",
+   "tipo": "Resolução",
+   "status": "Em vigor",
+   "resumo": "Altera o art. 617 do regulamento do IBS (vigência e efeitos)."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 4/2026",
+   "data": "2026-07-30",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Alterado (nº 7)",
+   "resumo": "Calendário de obrigatoriedade dos documentos fiscais eletrônicos com IBS e CBS."
+  },
+  {
+   "norma": "Ato Técnico Conjunto RFB/CGIBS nº 5/2026",
+   "data": "2026-09-01",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato técnico",
+   "status": "Em vigor",
+   "resumo": "Documentação técnica do split payment (setembro de 2026)."
+  },
+  {
+   "norma": "Acórdão TCU 2933/2026",
+   "data": "2026-10-28",
+   "orgao": "TCU",
+   "tipo": "Acórdão",
+   "status": "Aguarda Senado",
+   "resumo": "Alíquota de referência da CBS de 2027: 11,3%."
+  },
+  {
+   "norma": "MP 1.399/2026",
+   "data": "2026-11-04",
+   "orgao": "Presidência",
+   "tipo": "Medida provisória",
+   "status": "Em tramitação (comissão mista, relator Reginaldo Lopes; sem votação até 08/12)",
+   "resumo": "Alíquotas do Imposto Seletivo para 2027."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 7/2026",
+   "data": "2026-11-11",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor",
+   "resumo": "Adia documentos fiscais para 2027 e a DeRE mensal para 15/12."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 9/2026",
+   "data": "2026-12-01",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (efeitos até 31/12/2027)",
+   "resumo": "Regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para 2027."
+  },
+  {
+   "norma": "Decreto nº 13.194/2026",
+   "data": "2026-12-02",
+   "orgao": "Presidência",
+   "tipo": "Decreto",
+   "status": "Em vigor",
+   "resumo": "Regulamento da CBS 2.0."
+  },
+  {
+   "norma": "Resolução CGIBS nº 23/2026",
+   "data": "2026-12-02",
+   "orgao": "CGIBS",
+   "tipo": "Resolução",
+   "status": "Em vigor",
+   "resumo": "Regulamento do IBS 2.0."
+  },
+  {
+   "norma": "Ato Técnico Conjunto RFB/CGIBS nº 13/2026",
+   "data": "2026-11-30",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato técnico",
+   "status": "Em vigor (publicado em 02/12)",
+   "resumo": "Aprova NTs de valor líquido e Simples Nacional de todos os DF-e, a NT nº 009 v1.02 da NFS-e Nacional e a DeRE v1.4.0; produção em 14/12/2026."
+  },
+  {
+   "norma": "Ato Técnico Conjunto RFB/CGIBS nº 14/2026",
+   "data": "2026-12-03",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato técnico",
+   "status": "Em vigor (publicado em 05/12 segundo o CGIBS; há fonte citando DOU extra de 04/12)",
+   "resumo": "Aprova NT 2025.002 v1.60, NT 2026.011 v1.00, NT 2026.010 v1.10, manual DANFE NFC-e 6.1 e NT 2026.006 v1.00 do BP-e."
+  },
+  {
+   "norma": "Parecer SEI nº 3207/2026/MF (PGFN)",
+   "data": "2026-10-30",
+   "orgao": "Presidência / MF",
+   "tipo": "Parecer",
+   "status": "Aprovado pelo ministro em 17/11/2026; divulgado em 04/12",
+   "resumo": "IBS e CBS não integram a base de cálculo do IPI. Não trata das bases do ICMS e do ISS."
+  },
+  {
+   "norma": "PEC 22/2026",
+   "data": "2026-11-05",
+   "orgao": "Presidência",
+   "tipo": "Proposta de emenda constitucional",
+   "status": "Aguarda despacho na Câmara; Fazenda fala em levá-la à PEC do ajuste fiscal (08/12)",
+   "resumo": "Mantém o IPI sobre os produtos sujeitos ao Imposto Seletivo até o IS começar a ser cobrado."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 10/2026",
+   "data": "2026-12-04",
+   "orgao": "RFB + CGIBS",
+   "status": "Em vigor (publicado em 08/12)",
+   "resumo": "Dá até 21 dias para pagar CBS e IBS da importação em remessas internacionais do Regime de Tributação Simplificada (postal ou courier OEA)."
+  }
+ ],
+ "notasTecnicas": [
+  {
+   "nt": "NT 2025.002",
+   "assunto": "Leiaute IBS/CBS/IS na NF-e; devolução com referência",
+   "producao": "Em produção desde 16/11/2026; v1.60 em três etapas: 14/12/2026, 22/03/2027 e 26/04/2027 (rejeição 1289 em 14/12)"
+  },
+  {
+   "nt": "NT 2026.004",
+   "assunto": "Valor líquido no CT-e, BP-e, NFCom, NF3-e, NFAg e NFGás (v1.02)",
+   "producao": "14/12/2026 (Ato Técnico nº 13)"
+  },
+  {
+   "nt": "NT 2026.005 (CT-e, BP-e, NFCom)",
+   "assunto": "Simples Nacional nos demais DF-e (v1.01)",
+   "producao": "14/12/2026 (Ato Técnico nº 13)"
+  },
+  {
+   "nt": "NT 2026.005",
+   "assunto": "Simples Nacional híbrido (NF-e, NFC-e, BP-e)",
+   "producao": "14/12/2026 (v1.01)"
+  },
+  {
+   "nt": "NT 2026.006",
+   "assunto": "Vinculação com a transação de pagamento (split)",
+   "producao": "14/12/2026 (v1.02), campos não exigidos em 2026"
+  },
+  {
+   "nt": "NT 2026.008",
+   "assunto": "Valor líquido da NF-e",
+   "producao": "14/12/2026 (v1.02); regra NB01-30 em 01/03/2027"
+  },
+  {
+   "nt": "NT 2026.010",
+   "assunto": "Novo DANFE com IBS, CBS e IS",
+   "producao": "01/12/2026; v1.10 aprovada em 04/12"
+  },
+  {
+   "nt": "NT 2026.011",
+   "assunto": "Eventos da NF-e e NFC-e (v1.00)",
+   "producao": "1º grupo: teste 11/01/2027, produção 18/01/2027; 2º grupo: teste 08/03/2027, produção 05/04/2027"
+  },
+  {
+   "nt": "NT 2026.006 (BP-e)",
+   "assunto": "BP-e: confirmação de embarque (v1.00)",
+   "producao": "Aprovada em 04/12/2026; confirmar data no portal"
+  },
+  {
+   "nt": "DeRE v1.4.0",
+   "assunto": "Documentação da DeRE: evento D-1122 e Tabela 11 revisada",
+   "producao": "Período de nov/2026 entregue até 15/12/2026; novos leiautes a partir do período de jan/2027 (entrega em 15/02/2027)"
+  }
+ ],
+ "sap": [
+  {
+   "nota": "3561376",
+   "data": "",
+   "titulo": "Nota mestra: Brazilian Tax Reform, Delivery and Support Guidelines",
+   "area": "Guia",
+   "resumo": "Versões mínimas de ECC e S/4HANA, lista das entregas e XML para o Note Analyzer. Atualizada com frequência."
+  },
+  {
+   "nota": "3563053",
+   "data": "",
+   "titulo": "Support Package mínimo",
+   "area": "Guia",
+   "resumo": "Define o SP mínimo por release de ECC e S/4HANA."
+  },
+  {
+   "nota": "3200109",
+   "data": "",
+   "titulo": "SAP Note Analyzer",
+   "area": "Guia",
+   "resumo": "Ferramenta para aplicar o pacote de notas da nota mestra."
+  },
+  {
+   "nota": "3858136",
+   "data": "2026-12-03",
+   "titulo": "Imposto some em itens sem faturamento na VA01",
+   "area": "Vendas (SD)",
+   "resumo": "ECC e S/4HANA. Exige a 3838711 para quem já a aplicou; a 3833198 é só para ECC."
+  },
+  {
+   "nota": "3857590",
+   "data": "2026-11-28",
+   "titulo": "XML da NF-e de saída: valor líquido",
+   "area": "NF-e / DRC",
+   "resumo": "NTs 2026.008 e 2025.002. Pré-requisito 3857589."
+  },
+  {
+   "nota": "3857487",
+   "data": "2026-11-27",
+   "titulo": "XML do CT-e de saída: valor líquido",
+   "area": "CT-e",
+   "resumo": "NT 2026.004."
+  },
+  {
+   "nota": "3841654",
+   "data": "2026-11-27",
+   "titulo": "Imposto Seletivo ad valorem nas compras",
+   "area": "Cálculo (TAXBRA)",
+   "resumo": "IS por percentual no esquema de compras."
+  },
+  {
+   "nota": "3847650",
+   "data": "2026-11-27",
+   "titulo": "Imposto Seletivo ad rem nas compras",
+   "area": "Cálculo",
+   "resumo": "IS por quantidade. Exige a 3856795 (01/12)."
+  },
+  {
+   "nota": "3844803",
+   "data": "2026-11-27",
+   "titulo": "IS, CBS e IBS na base do ICMS e do ISS (compras)",
+   "area": "Cálculo",
+   "resumo": "Pode apresentar o erro LOGBR_SUPPLIER_INVOICE_SGTN, resolvido pela 3856795."
+  },
+  {
+   "nota": "3847067",
+   "data": "2026-11-26",
+   "titulo": "Chave da NF-e no FI e split payment (v6)",
+   "area": "FI / MIRO",
+   "resumo": "Junto com 3848823, 3844129, 3844130 e 3849644. Atenção: a 3849644 cobre só NFS-e e não resolve a chave da NF-e 55 na MIRO."
+  },
+  {
+   "nota": "3838711",
+   "data": "2026-11-19",
+   "titulo": "CBS e IBS na base do ICMS, IPI e ISS (vendas), v2",
+   "area": "Cálculo (RVABRA)",
+   "resumo": "Amplia a BAdI BADI_J1B_EXTEND_TAXES para liminares e entendimentos estaduais. Pré-requisito 3839165."
+  },
+  {
+   "nota": "3848213",
+   "data": "2026-11-12",
+   "titulo": "Condições IS03 e IS05 do Imposto Seletivo",
+   "area": "Cálculo (RVABRA)",
+   "resumo": "Pré-requisito 3848212. Sem alíquota até o cadastro."
+  },
+  {
+   "nota": "3810475",
+   "data": "2026-12-01",
+   "titulo": "Rejeição 610 (v2)",
+   "area": "NF-e / DRC",
+   "resumo": "Com a 3810474 (v2)."
+  },
+  {
+   "nota": "KBA 3799969",
+   "data": "2026-11-24",
+   "titulo": "Nota de débito 04 (multa e juros)",
+   "area": "Processo",
+   "resumo": "É feita pela J1B1N, não pela MIRO."
+  }
+ ],
+ "pendencias": [
+  {
+   "tema": "Alíquota de referência da CBS em 2027",
+   "quem": "Senado (CAE)",
+   "prazo": "2026-12-15",
+   "status": "Votação na CAE remarcada para 09/12, 12h",
+   "nota": "TCU calculou 11,3%. Em 08/12, a pedido da Fazenda, a CAE adiou relatório e votação em 24 horas. Eduardo Braga defende cerca de 10%; a CNI também pede 10% e a CNT, 9,3% a 9,5%. Depois da CAE, a resolução ainda precisa do Plenário. Prazo prorrogável a 22/12; sem resolução, vale o cálculo do TCU."
+  },
+  {
+   "tema": "Regras da substituição de documento fiscal",
+   "quem": "RFB + CGIBS",
+   "prazo": "",
+   "status": "Aguardando ato",
+   "nota": "Prevista no regulamento 2.0, a depender de ato conjunto."
+  },
+  {
+   "tema": "Lista definitiva dos produtos com IPI em 2027",
+   "quem": "Receita Federal",
+   "prazo": "2027-01-01",
+   "status": "Consulta pública até 14/12",
+   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A consulta sobre os produtos da Zona Franca foi prorrogada de 09/12 para 14/12; a Fazenda diz que o decreto com a lista definitiva sai o quanto antes."
+  },
+  {
+   "tema": "Conversão da MP 1.399 (Imposto Seletivo) em lei",
+   "quem": "Congresso",
+   "prazo": "2026-12-22",
+   "status": "Em comissão",
+   "nota": "Comissão mista instalada em 02/12 (relator Reginaldo Lopes). A votação era esperada para a semana de 08/12, mas até 08/12 não encontramos reunião de votação na agenda oficial; há pedido de audiência pública (Requerimento nº 1). Urgência a partir de 19/12, recesso em 23/12 e prazo final em 12/02/2027."
+  },
+  {
+   "tema": "PEC 22/2026: IPI sobre produtos do Imposto Seletivo em janeiro de 2027",
+   "quem": "Câmara / Congresso",
+   "prazo": "2026-12-22",
+   "status": "Aguarda despacho",
+   "nota": "Sem despacho da presidência da Câmara desde 05/11. Em 08/12 a Fazenda disse que o conteúdo deve ser incorporado à PEC do ajuste fiscal. Sem isso, o IPI desses produtos vai a zero em janeiro, com perda estimada pela IFI em R$ 4,2 bilhões."
+  },
+  {
+   "tema": "Rejeição de notas sem campos de IBS e CBS",
+   "quem": "RFB + CGIBS",
+   "prazo": "",
+   "status": "Sem data",
+   "nota": "Prevista para 03/08/2026 e adiada. A obrigação de informar continua."
+  },
+  {
+   "tema": "Obrigatoriedade do split payment",
+   "quem": "Receita Federal",
+   "prazo": "",
+   "status": "Sem data",
+   "nota": "Previsão: facultativo e B2B no 2º semestre de 2027. A Receita fala em 2028 para a obrigatoriedade, sem ato publicado."
+  },
+  {
+   "tema": "Pedidos de adiamento para 2028 no STF",
+   "quem": "STF",
+   "prazo": "",
+   "status": "Fase de informações",
+   "nota": "ADI 8053 (CNA, CNC e CNT), relator Dias Toffoli. A ação pede que a noventena conte a partir da resolução do Senado sobre a alíquota e que o regime de 2026 continue até lá. Em 02/12 Toffoli pediu informações em 5 dias; depois AGU e PGR, 3 dias cada. CNI (junho de 2027), Fiesp, CACB e OAB (2028) também pedem adiamento. Sem decisão até 09/12/2026."
+  },
+  {
+   "tema": "Alíquotas do Imposto Seletivo a partir de 2028",
+   "quem": "Executivo / Congresso",
+   "prazo": "2027-05-31",
+   "status": "Futuro",
+   "nota": "O projeto de lei deve ser enviado até 31/05/2027."
+  },
+  {
+   "tema": "Data de vencimento da CBS em 2027",
+   "quem": "Presidência / MF + CGIBS",
+   "prazo": "",
+   "status": "Em estudo",
+   "nota": "A Fazenda estuda mudar o vencimento por via administrativa para aliviar o caixa das empresas, a depender do Comitê Gestor. Nenhum ato publicado."
+  }
+ ],
+ "orgaos": [
+  {
+   "nome": "Receita Federal",
+   "papel": "Administra a CBS e o Imposto Seletivo; edita atos com o CGIBS.",
+   "link": "https://www.gov.br/receitafederal/pt-br"
+  },
+  {
+   "nome": "Comitê Gestor do IBS (CGIBS)",
+   "papel": "Edita o regulamento do IBS, arrecada e distribui o imposto entre estados e municípios.",
+   "link": "https://www.cgibs.gov.br"
+  },
+  {
+   "nome": "Ministério da Fazenda / Presidência",
+   "papel": "Decretos (regulamento da CBS) e medidas provisórias.",
+   "link": "https://www.gov.br/fazenda/pt-br"
+  },
+  {
+   "nome": "Senado Federal",
+   "papel": "Fixa por resolução as alíquotas de referência.",
+   "link": "https://www12.senado.leg.br/noticias"
+  },
+  {
+   "nome": "TCU",
+   "papel": "Calcula as alíquotas de referência e envia ao Senado.",
+   "link": "https://portal.tcu.gov.br"
+  },
+  {
+   "nome": "Congresso Nacional",
+   "papel": "Leis complementares, conversão de MPs e leis do Imposto Seletivo.",
+   "link": "https://www.congressonacional.leg.br"
+  },
+  {
+   "nome": "Portal Nacional da NF-e (ENCAT)",
+   "papel": "Notas técnicas dos documentos fiscais eletrônicos.",
+   "link": "https://www.nfe.fazenda.gov.br"
+  },
+  {
+   "nome": "STF",
+   "papel": "Julga ações sobre a reforma, incluindo pedidos de adiamento.",
+   "link": "https://portal.stf.jus.br"
+  },
+  {
+   "nome": "Suframa",
+   "papel": "Controles e projetos incentivados da Zona Franca de Manaus.",
+   "link": "https://www.gov.br/suframa/pt-br"
+  },
+  {
+   "nome": "SAP",
+   "papel": "Notas e correções legais para ECC, S/4HANA e DRC, a partir da nota mestra 3561376.",
+   "link": "https://me.sap.com"
+  },
+  {
+   "nome": "Conselhos de contabilidade (CFC, CRCs e Fenacon)",
+   "papel": "Representam os contadores junto à Receita e ao Comitê Gestor, mantêm a sala de situação semanal e emitem orientações técnicas.",
+   "link": "https://cfc.org.br/noticias/"
+  }
+ ]
+}
