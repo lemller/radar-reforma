@@ -1,0 +1,46 @@
+# Copia o data.json mais recente do Radar (atualizado todo dia às 06:51 por uma rotina no Claude)
+# e publica no site. Roda na nuvem do GitHub; não depende de nenhuma máquina ligada.
+name: Atualiza boletim
+
+on:
+  schedule:
+    - cron: "30 11 * * *"   # 08:30 em Brasília
+    - cron: "30 15 * * *"   # 12:30 em Brasília (segunda tentativa)
+  workflow_dispatch: {}      # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualiza-boletim
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Baixa o data.json publicado
+        run: |
+          set -euo pipefail
+          URL="https://91bbe9f2-a5e8-46e5-9d45-733749c738ad.frame.claudeusercontent.com/_f/latest/data.json"
+          curl -fsSL --retry 3 --retry-delay 10 "$URL" -o /tmp/data.json
+          # só aceita se for o arquivo certo: JSON válido, com data de atualização e boletins
+          jq -e '(.atualizado|type=="string") and (.boletins|type=="array") and (.atualizacoes|length>0)' /tmp/data.json > /dev/null
+          NOVO=$(jq -r .atualizado /tmp/data.json)
+          ATUAL=$(jq -r .atualizado data.json)
+          echo "Site: $ATUAL | Publicado: $NOVO"
+          # nunca volta para uma edição mais antiga
+          if [[ "$NOVO" < "$ATUAL" ]]; then echo "Publicado é mais antigo; nada a fazer."; exit 0; fi
+          cp /tmp/data.json data.json
+
+      - name: Publica se mudou
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data.json; then echo "Sem mudanças."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Boletim de $(jq -r .atualizado data.json)"
+          git push
