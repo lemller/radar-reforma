@@ -7,39 +7,42 @@
  "boletins": [
   {
    "data": "2026-12-09",
-   "manchete": "A alíquota da CBS ficou para hoje: a pedido da Fazenda, a CAE adiou relatório e votação para 09/12, às 12h, e o relator Eduardo Braga fala em algo perto de 10%. Também saíram o Ato Conjunto nº 10 (prazo maior para pagar CBS e IBS de compras internacionais) e a prorrogação até 14/12 da consulta do IPI da Zona Franca.",
+   "manchete": "A CAE do Senado aprovou hoje, em votação simbólica, a alíquota de referência da CBS de 2027 em 10,5%, abaixo dos 11,3% do TCU, com redutor de 39,7% nas compras públicas. O texto, fechado em acordo com a Fazenda, segue com urgência para o Plenário do Senado; até o fechamento desta edição não encontramos o resultado da votação final.",
    "mudou": [
-    "Senado: a CAE não votou em 08/12. Eduardo Braga pediu mais 24 horas para ajustar o cálculo com Fazenda e Receita, e a votação foi remarcada para 09/12, às 12h, em sessão extraordinária. Ele defende cerca de 10% (o TCU calculou 11,3%) e quer medição trimestral do hiato de conformidade.",
-    "Ato Conjunto RFB/CGIBS nº 10, de 04/12, publicado em 08/12 e já em vigor: nas remessas internacionais do Regime de Tributação Simplificada, CBS e IBS da importação podem ser pagos até o 21º dia após o pagamento ao serviço postal ou após a liberação da remessa expressa (só courier certificado OEA).",
-    "Receita Federal: a consulta pública sobre os produtos da Zona Franca de Manaus que mantêm IPI em 2027 foi prorrogada de 09/12 para 14/12.",
-    "NFS-e: desde 07/12 o padrão nacional usa o novo modelo com IBS e CBS, incluindo aluguéis e condomínios. No emissor nacional, a Calculadora da Receita calcula os tributos; a parte do Simples Nacional opera por completo em janeiro de 2027.",
-    "Fazenda (08/12, em evento, sem ato publicado): estuda mudar a data de vencimento da CBS por via administrativa, a depender do Comitê Gestor, e diz que o conteúdo da PEC 22/2026 (IPI sobre produtos do Imposto Seletivo) deve ir para a PEC do ajuste fiscal."
+    "Senado (CAE, 09/12): aprovado o parecer de Eduardo Braga que fixa a alíquota de referência da CBS de 2027 em 10,5% (10,4859% sem arredondar), 0,8 ponto abaixo dos 11,3% do TCU. A comissão aprovou também urgência para o Plenário. A resolução do Senado não passa pela Câmara nem por sanção.",
+    "Compras públicas: o redutor da CBS nas compras da administração direta, autarquias e fundações (inclusive importações) passa a 39,7% no texto da CAE, contra 44,16% calculados pelo TCU.",
+    "Como chegou a 10,5%: o relator usou hiato de conformidade (sonegação e inadimplência) de 12,5%, contra 15,9% do TCU, contando com o efeito do split payment. Ele propõe medir o hiato a cada trimestre, com a primeira avaliação no fim de 2027, e recalcular a alíquota todo ano.",
+    "O número saiu de acordo com a Fazenda: Braga se reuniu em 08/12 com o ministro Dario Durigan, o futuro ministro Luiz Carlos Trabuco (em transição na pasta) e o secretário da Receita, Robinson Barreirinhas.",
+    "Ato Conjunto RFB/CGIBS nº 10 (de 04/12, publicado em 08/12, já em vigor): CBS e IBS de remessas internacionais do Regime de Tributação Simplificada podem ser pagos até o 21º dia após o pagamento ao serviço postal ou a liberação da remessa expressa (courier OEA).",
+    "Receita Federal: consulta pública sobre os produtos da Zona Franca que mantêm IPI em 2027 prorrogada de 09/12 para 14/12.",
+    "Receita Federal (07/12, em evento, sem ato publicado): o adquirente pode usar o recolhimento pelo adquirente (RAD) também em compras de empresas do Simples Nacional puro, quando o fornecedor já informa IBS e CBS na nota."
    ],
    "naoMudou": [
-    "CBS continua marcada para 01/01/2027, com PIS e Cofins extintos. A Fazenda reafirmou o calendário em 08/12.",
-    "Enquanto o Senado não decide, o número de referência segue em 11,3% (TCU). Prazo em 15/12, prorrogável a 22/12.",
-    "STF: a ADI 8053 (pedido de adiamento da CBS, relator Dias Toffoli) segue sem decisão. Não encontramos notícia sobre as informações enviadas pelo governo e pelo Congresso.",
-    "MP 1.399 (Imposto Seletivo): não encontramos votação na comissão mista até 08/12. A MP passa a trancar a pauta em 19/12.",
-    "Câmara: não encontramos registro do resultado da audiência de 08/12 na Comissão de Finanças e Tributação.",
+    "CBS continua marcada para 01/01/2027, com PIS e Cofins extintos.",
+    "A alíquota ainda não está fixada: falta o Plenário do Senado e a publicação da resolução. Prazo em 15/12, prorrogável a 22/12; sem resolução, vale o cálculo do TCU (11,3%).",
+    "STF: a ADI 8053 (pedido de adiamento da CBS, relator Dias Toffoli) segue sem decisão.",
+    "MP 1.399 (Imposto Seletivo): segundo o site do Congresso em 09/12, a matéria continua com o relator, sem reunião de votação na comissão mista. Passa a trancar a pauta em 19/12.",
+    "PEC 22/2026 (IPI sobre produtos do Imposto Seletivo) continua sem despacho na Câmara; a Fazenda fala em levar o conteúdo à PEC do ajuste fiscal.",
     "NTs de valor líquido, Simples híbrido e vinculação de pagamento e a 1ª etapa da NT 2025.002 v1.60 continuam com produção em 14/12/2026.",
     "Prazos de 15/12: entrega da DeRE de novembro e opção das cooperativas pelo regime específico.",
     "SAP: nenhuma nota nova numerada desde a 3858136, de 03/12. Split payment continua sem data de obrigatoriedade."
    ],
    "falta": [
-    "Relatório de Eduardo Braga, votação na CAE (09/12) e no Plenário do Senado.",
+    "Votação da alíquota da CBS no Plenário do Senado e publicação da resolução.",
     "Decisão do STF sobre o pedido de adiamento da CBS.",
     "Votação da MP 1.399/2026 e destino da PEC 22/2026 (IPI) antes do recesso de 23/12.",
     "Decreto com a lista definitiva dos produtos com IPI em 2027.",
     "Ato que eventualmente mude a data de vencimento da CBS.",
     "Ato conjunto com as regras da substituição de documentos fiscais.",
+    "Orientação formal sobre o RAD em compras do Simples Nacional puro.",
     "Solução da SAP para separar a exclusão de IBS e CBS das bases do IPI e do ICMS."
    ],
    "acoes": [
-    "Acompanhar hoje, às 12h, a votação da CAE. Manter a alíquota da CBS parametrizável (11,3% do TCU até que o Senado aprove outro número).",
-    "Fiscal e comércio exterior: quem importa por remessa postal ou courier OEA deve revisar o fluxo de pagamento de CBS e IBS com o prazo de 21 dias do Ato Conjunto nº 10.",
-    "Indústria da Zona Franca: enviar até 14/12 as sugestões sobre a lista de produtos que mantêm IPI (NCM, descrição e justificativa técnica).",
-    "Serviços: quem emite NFS-e por software próprio deve confirmar com o fornecedor o suporte ao novo modelo nacional, sobretudo para aluguéis e condomínios.",
-    "Tesouraria: não alterar ainda a data de pagamento da CBS no planejamento de caixa; a mudança está só em estudo.",
+    "Fiscal, TI e SAP: preparar o cadastro da CBS com 10,5% como cenário principal e 11,3% como alternativa, mas só ativar o número depois de publicada a resolução do Senado.",
+    "Quem vende ao governo: revisar a parametrização do redutor de compras públicas (39,7% no texto da CAE, 44,16% no TCU) e os contratos com órgãos públicos.",
+    "Preço e contratos: refazer as simulações de preço de 2027 com 10,5% e rever cláusulas de reajuste tributário dos contratos de longo prazo.",
+    "Indústria da Zona Franca: enviar até 14/12 as sugestões sobre a lista de produtos que mantêm IPI. Importadores por remessa postal ou courier OEA: ajustar o fluxo ao prazo de 21 dias do Ato Conjunto nº 10.",
+    "Compras: mapear fornecedores do Simples Nacional e avaliar o uso do RAD para liberar crédito, aguardando orientação oficial.",
     "TI e SAP: antes de 14/12, conferir as casas decimais do valor unitário líquido (rejeição 1279), aplicar 3857590, 3857487 e 3858136 e rodar a nota mestra 3561376 no Note Analyzer. Entregar a DeRE de novembro e a opção das cooperativas até 15/12."
    ]
   },
@@ -255,11 +258,11 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saem os regulamentos 2.0 da CBS e do IBS, o PNCT (Ato Conjunto nº 9), o Ato Conjunto nº 10 das remessas internacionais, a lista prévia do IPI, o parecer da PGFN sobre a base do IPI, os Atos Técnicos nº 13 e nº 14 e o novo modelo da NFS-e nacional. A CAE adiou a alíquota da CBS para 09/12 e o STF colhe informações sobre o adiamento. Ainda neste mês: NTs em produção em 14/12, DeRE, cooperativas e prazo do Senado em 15/12, MP 1.399 e PEC do IPI antes do recesso e inventário do estoque de abertura em 31/12."
+   "resumo": "Reta final antes da virada. Saem os regulamentos 2.0 da CBS e do IBS, o PNCT (Ato Conjunto nº 9), o Ato Conjunto nº 10 das remessas internacionais, a lista prévia do IPI, o parecer da PGFN sobre a base do IPI, os Atos Técnicos nº 13 e nº 14 e o novo modelo da NFS-e nacional. Em 09/12 a CAE aprova a CBS de referência em 10,5%, que ainda depende do Plenário; o STF colhe informações sobre o adiamento. Ainda neste mês: NTs em produção em 14/12, DeRE, cooperativas e prazo do Senado em 15/12, MP 1.399 e PEC do IPI antes do recesso e inventário do estoque de abertura em 31/12."
   },
   {
    "mes": "2027-01",
-   "resumo": "CBS passa a ser cobrada com a alíquota fixada (11,2% se valer o cálculo do TCU, já com o redutor de 0,1 ponto). PIS e Cofins acabam e o IPI vai a zero, exceto para a Zona Franca. NFGas e NFAg ficam obrigatórias, a DeRE entra na 3ª fase e o primeiro grupo de eventos da NT 2026.011 vai a teste em 11/01 e à produção em 18/01."
+   "resumo": "CBS passa a ser cobrada com a alíquota que o Senado fixar (10,5% aprovados na CAE; 11,3% do TCU se não houver resolução), menos 0,1 ponto em 2027 e 2028. PIS e Cofins acabam e o IPI vai a zero, exceto para a Zona Franca. NFGas e NFAg ficam obrigatórias, a DeRE entra na 3ª fase e o primeiro grupo de eventos da NT 2026.011 vai a teste em 11/01 e à produção em 18/01."
   },
   {
    "mes": "2027-02",
@@ -716,6 +719,24 @@
    "resumo": "Em evento em 08/12, a equipe da Fazenda disse que mantém a CBS em janeiro de 2027 e estuda, por via administrativa, mudar a data de vencimento da CBS para aliviar o caixa das empresas, o que depende de validação do Comitê Gestor. Também disse que o conteúdo da PEC 22/2026 (IPI sobre produtos do Imposto Seletivo) deve ser incorporado à PEC do ajuste fiscal e que o decreto com a lista definitiva do IPI sai o quanto antes. Ainda não há ato publicado.",
    "impacto": "medio",
    "link": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria/"
+  },
+  {
+   "data": "2026-12-09",
+   "orgao": "Senado",
+   "tipo": "Votação",
+   "titulo": "CAE aprova CBS de referência de 10,5% para 2027",
+   "resumo": "Em votação simbólica, a CAE aprovou o parecer de Eduardo Braga: alíquota de referência da CBS de 2027 em 10,5% (TCU: 11,3%) e redutor de 39,7% nas compras públicas (TCU: 44,16%). O relator usou hiato de conformidade de 12,5% (TCU: 15,9%) e propõe medi-lo a cada trimestre, com recálculo anual da alíquota. O texto saiu de acordo com a Fazenda e segue com urgência para o Plenário. Prazo em 15/12, prorrogável a 22/12.",
+   "impacto": "alto",
+   "link": "https://www.migalhas.com.br/quentes/470148/cae-do-senado-aprova-aliquota-de-10-5-para-cbs"
+  },
+  {
+   "data": "2026-12-07",
+   "orgao": "Receita Federal",
+   "tipo": "Declaração",
+   "titulo": "RAD também vale para compras do Simples Nacional puro",
+   "resumo": "Em encontro com especialistas no Ministério da Fazenda, um auditor da Receita disse que o adquirente pode usar o recolhimento pelo adquirente (RAD) em compras de empresas do Simples puro, quando o fornecedor já informa IBS e CBS na nota. É uma fala, não um ato: aguardar orientação oficial.",
+   "impacto": "baixo",
+   "link": "https://www.reformatributaria.com/iva/adquirente-pode-usar-rad-em-compras-do-simples-nacional-puro-diz-receita/"
   }
  ],
  "eventos": [
@@ -871,7 +892,7 @@
   },
   {
    "data": "2026-12-09",
-   "titulo": "CAE vota a alíquota da CBS (12h, sessão extraordinária)",
+   "titulo": "CAE aprova a alíquota de referência da CBS em 10,5%",
    "orgao": "Senado",
    "tipo": "reuniao"
   },
@@ -1112,7 +1133,7 @@
    "data": "2026-10-28",
    "orgao": "TCU",
    "tipo": "Acórdão",
-   "status": "Aguarda Senado",
+   "status": "CAE aprovou 10,5% em 09/12; falta o Plenário do Senado",
    "resumo": "Alíquota de referência da CBS de 2027: 11,3%."
   },
   {
@@ -1120,7 +1141,7 @@
    "data": "2026-11-04",
    "orgao": "Presidência",
    "tipo": "Medida provisória",
-   "status": "Em tramitação (comissão mista, relator Reginaldo Lopes; sem votação até 08/12)",
+   "status": "Em tramitação (com o relator Reginaldo Lopes; sem votação na comissão mista até 09/12)",
    "resumo": "Alíquotas do Imposto Seletivo para 2027."
   },
   {
@@ -1350,10 +1371,10 @@
  "pendencias": [
   {
    "tema": "Alíquota de referência da CBS em 2027",
-   "quem": "Senado (CAE)",
+   "quem": "Senado (Plenário)",
    "prazo": "2026-12-15",
-   "status": "Votação na CAE remarcada para 09/12, 12h",
-   "nota": "TCU calculou 11,3%. Em 08/12, a pedido da Fazenda, a CAE adiou relatório e votação em 24 horas. Eduardo Braga defende cerca de 10%; a CNI também pede 10% e a CNT, 9,3% a 9,5%. Depois da CAE, a resolução ainda precisa do Plenário. Prazo prorrogável a 22/12; sem resolução, vale o cálculo do TCU."
+   "status": "Aprovada na CAE (10,5%); falta o Plenário",
+   "nota": "Em 09/12 a CAE aprovou 10,5% (TCU: 11,3%) e redutor de 39,7% nas compras públicas (TCU: 44,16%), com urgência para o Plenário. A resolução não vai à Câmara nem à sanção. Prazo 15/12, prorrogável a 22/12; sem resolução, vale o cálculo do TCU."
   },
   {
    "tema": "Regras da substituição de documento fiscal",
@@ -1374,7 +1395,7 @@
    "quem": "Congresso",
    "prazo": "2026-12-22",
    "status": "Em comissão",
-   "nota": "Comissão mista instalada em 02/12 (relator Reginaldo Lopes). A votação era esperada para a semana de 08/12, mas até 08/12 não encontramos reunião de votação na agenda oficial; há pedido de audiência pública (Requerimento nº 1). Urgência a partir de 19/12, recesso em 23/12 e prazo final em 12/02/2027."
+   "nota": "Comissão mista instalada em 02/12 (relator Reginaldo Lopes). Em 09/12 o site do Congresso ainda mostrava a matéria com o relator, sem reunião de votação. Urgência a partir de 19/12, recesso em 23/12 e prazo final em 12/02/2027."
   },
   {
    "tema": "PEC 22/2026: IPI sobre produtos do Imposto Seletivo em janeiro de 2027",
