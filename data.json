@@ -1,10 +1,47 @@
 {
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-11",
  "marco": {
   "data": "2027-01-01",
   "rotulo": "para a CBS começar a ser cobrada e o PIS/Cofins acabar"
  },
  "boletins": [
+  {
+   "data": "2026-12-11",
+   "manchete": "O Congresso concluiu na madrugada de 11/12 o PL 6.155, que põe em lei as alíquotas do Imposto Seletivo de 2027, e o texto vai à sanção. Na véspera, o Senado aprovou a PEC 26, que mantém o IPI dos produtos do IS até o novo imposto começar, e a resolução da CBS de 10,5% foi promulgada, segundo o Valor.",
+   "mudou": [
+    "PL 6.155/2026: o Senado aprovou em 10/12 (47 a 25) e a Câmara concluiu a votação das mudanças em 11/12, aceitando só a emenda do IR sobre LCI, LCA, FII e Fiagro. O Imposto Seletivo de 2027 (veículos, aeronaves, embarcações, fumígenos, bebidas alcoólicas e açucaradas, 0,5% para concursos de prognósticos) segue para sanção, com cobrança prevista a partir de 02/02/2027.",
+    "PEC 26/2026 (ajuste fiscal): aprovada no Senado em 10/12 (68 a 7 e 66 a 8) e em 1º turno na Câmara (356 a 116). Ela traz o conteúdo da PEC 22: o IPI continua sobre os produtos do Imposto Seletivo até o IS começar. Falta o 2º turno na Câmara, marcado para 11/12.",
+    "CBS de 10,5%: o PRS 76/2026 foi à promulgação e, segundo o Valor, a resolução foi publicada na tarde de 10/12. Ainda não encontramos o número nem a página do DOU. O redutor das compras públicas citado nas matérias é 39,6%.",
+    "STF: a Receita informou ao relator Dias Toffoli que adiar a reforma por 12 meses custaria R$ 65,5 bilhões em 2027 (90 dias: R$ 24,1 bilhões).",
+    "NFS-e Nacional: as releases 1 a 3 da NT 009 estão em produção desde 08/12 (um cronograma anterior dizia 07/12). A release 4, com o Simples Nacional, está prevista para 24/12.",
+    "SAP: a nota mestra 3561376 chegou à versão 83 com quatro notas novas (3846340, 3858258, 3851620 e 3860044, esta a nota líder de FI com chave de acesso, split, RAD e apuração assistida), segundo o Reforma Clara."
+   ],
+   "naoMudou": [
+    "CBS começa em 01/01/2027, com PIS e Cofins extintos; a alíquota padrão fica em 10,4% em 2027 e 2028 (10,5% menos 0,1 ponto do teste do IBS).",
+    "STF: a ADI 8053, que pede o adiamento, continua sem decisão.",
+    "MP 1.399 continua em vigor até a sanção do PL 6.155.",
+    "Ato da Receita sobre o pagamento da CBS em duas etapas (estimativa e ajuste) ainda não foi publicado.",
+    "Produção em 14/12 das NTs de valor líquido, Simples, vinculação de pagamento e 1ª etapa da NT 2025.002 v1.60 (com os ajustes da v1.61).",
+    "Prazos de 14/12 (consulta do IPI da Zona Franca) e 15/12 (DeRE de novembro e opção das cooperativas).",
+    "Split payment continua sem data de obrigatoriedade."
+   ],
+   "falta": [
+    "Sanção (e eventuais vetos) do PL 6.155 com o Imposto Seletivo.",
+    "2º turno da PEC 26 na Câmara e promulgação antes do recesso de 23/12.",
+    "Número e texto publicado da resolução da CBS, para conferir o redutor das compras públicas.",
+    "Ato da Receita e do Comitê Gestor sobre o prazo de pagamento da CBS.",
+    "Decisão do STF sobre o pedido de adiamento.",
+    "Decreto com a lista definitiva dos produtos com IPI em 2027 (Zona Franca).",
+    "Solução padrão da SAP para tirar IBS e CBS só da base do IPI (prometida via RCM) e para a CST 410 (rejeição 1076)."
+   ],
+   "acoes": [
+    "Fiscal e SAP: parametrizar a CBS de 2027 com 10,4% (referência de 10,5% menos 0,1 ponto) e conferir o redutor de compras públicas quando o texto da resolução aparecer no DOU.",
+    "Indústrias de bebidas, fumo, veículos, aeronaves, embarcações e apostas: preparar o cadastro do Imposto Seletivo para 02/02/2027 com base no texto aprovado do PL 6.155 e acompanhar vetos; planejar janeiro com IPI, caso a PEC 26 seja promulgada.",
+    "SAP: rodar o Note Analyzer com a versão 83 da 3561376; nos pedidos de compra abertos que serão recebidos em 2027, recalcular os impostos (Atualizar) item a item; testar devoluções de notas de 2026 (controle de cópia e base do ICMS); lançar a MIGO com a data de emissão da NF na virada.",
+    "Prestadores e TI de NFS-e: validar emissões com as releases 1 a 3 da NT 009 e preparar o Simples Nacional para 24/12.",
+    "Até 15/12: entregar a DeRE de novembro e a opção das cooperativas; até 14/12: sugestões sobre o IPI da Zona Franca. Planejar o caixa de janeiro sem contar com o ato de estimativa e ajuste da CBS."
+   ]
+  },
   {
    "data": "2026-12-10",
    "manchete": "O Plenário do Senado aprovou na noite de 09/12 a alíquota de referência da CBS de 2027 em 10,5%, e o texto vai à promulgação sem passar pela Câmara nem pela sanção. No mesmo dia, a Câmara aprovou o texto-base do PL 6.155/2026, que leva para uma lei as alíquotas do Imposto Seletivo da MP 1.399 e segue agora para o Senado.",
@@ -297,7 +334,7 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saem os regulamentos 2.0 da CBS e do IBS, os Atos Conjuntos nº 9 (PNCT) e nº 10 (remessas), os Atos Técnicos nº 13 e nº 14 e a NT 2025.002 v1.61. Em 09/12 o Senado aprova a CBS de referência em 10,5% e a Câmara aprova o PL 6.155 com as alíquotas do Imposto Seletivo. Ainda no mês: NTs em produção em 14/12, DeRE e cooperativas em 15/12, PL 6.155 no Senado antes do recesso e inventário do estoque de abertura em 31/12."
+   "resumo": "Reta final antes da virada. Saem os regulamentos 2.0 da CBS e do IBS, os Atos Conjuntos nº 9 (PNCT) e nº 10 (remessas), os Atos Técnicos nº 13 e nº 14 e a NT 2025.002 v1.61. O Senado fixa a CBS de referência em 10,5% (resolução promulgada em 10/12) e o Congresso conclui em 11/12 o PL 6.155, com o Imposto Seletivo, que vai à sanção; a PEC 26, que mantém o IPI até o IS começar, passa no Senado e no 1º turno da Câmara. Ainda no mês: NTs em produção em 14/12, DeRE e cooperativas em 15/12, NFS-e do Simples em 24/12 e inventário do estoque de abertura em 31/12."
   },
   {
    "mes": "2027-01",
@@ -305,10 +342,91 @@
   },
   {
    "mes": "2027-02",
-   "resumo": "Imposto Seletivo começa a ser cobrado em 02/02, se o PL 6.155 (ou a MP 1.399) estiver em vigor. A regra NB01-30 do valor líquido entra em homologação em 01/02, a MP 1.399 tem prazo final em 12/02 e a DeRE do período de janeiro, com os novos leiautes, vence em 15/02."
+   "resumo": "Imposto Seletivo começa a ser cobrado em 02/02, pelas regras do PL 6.155 depois da sanção (ou da MP 1.399, se a lei atrasar). A regra NB01-30 do valor líquido entra em homologação em 01/02, a MP 1.399 tem prazo final em 12/02 e a DeRE do período de janeiro, com os novos leiautes, vence em 15/02."
   }
  ],
  "atualizacoes": [
+  {
+   "data": "2026-12-11",
+   "orgao": "Câmara",
+   "tipo": "Votação",
+   "titulo": "Câmara conclui o PL 6.155 e o Imposto Seletivo vai à sanção",
+   "resumo": "Na madrugada de 11/12 a Câmara votou as mudanças do Senado no projeto do ajuste fiscal: manteve só a emenda do IR de 5% sobre LCI, LCA, CRI, CRA, FII e Fiagro e rejeitou as demais. O texto, que traz as alíquotas e regras do Imposto Seletivo de 2027 da MP 1.399, segue para sanção. Cobrança prevista a partir de 02/02/2027. Placar da votação final não informado nas fontes.",
+   "impacto": "alto",
+   "link": "https://www.moneytimes.com.br/camara-rejeita-flexibilizacoes-do-senado-e-projeto-de-lei-do-ajuste-fiscal-vai-para-sancao-de-lula-fets/"
+  },
+  {
+   "data": "2026-12-10",
+   "orgao": "Senado",
+   "tipo": "Votação",
+   "titulo": "Senado aprova o PL 6.155 com o Imposto Seletivo; texto volta à Câmara",
+   "resumo": "Aprovado por 47 a 25, com relatoria de Renan Filho. O Senado manteve a parte do Imposto Seletivo (veículos, aeronaves, embarcações, fumígenos, bebidas alcoólicas e açucaradas e 0,5% para concursos de prognósticos), mas mudou outros pontos do ajuste fiscal, e por isso o projeto voltou à Câmara.",
+   "impacto": "alto",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
+  },
+  {
+   "data": "2026-12-10",
+   "orgao": "Senado",
+   "tipo": "Promulgação",
+   "titulo": "Resolução da CBS de 10,5% é promulgada, segundo o Valor",
+   "resumo": "O PRS 76/2026, aprovado em 09/12, foi enviado à promulgação. Segundo o Valor (reproduzido por agregadores), Davi Alcolumbre publicou a resolução na tarde de 10/12. Não encontramos o número da resolução nem a página do DOU. Pelas matérias, o redutor das compras públicas caiu de 44,2% (TCU) para 39,6%. Na prática, a alíquota padrão da CBS fica em 10,4% em 2027 e 2028 (menos 0,1 ponto do teste do IBS).",
+   "impacto": "alto",
+   "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176876"
+  },
+  {
+   "data": "2026-12-10",
+   "orgao": "Senado",
+   "tipo": "Votação",
+   "titulo": "PEC 26 do ajuste fiscal mantém o IPI nos produtos do Imposto Seletivo",
+   "resumo": "O Senado aprovou a PEC 26/2026 em dois turnos (68 a 7 e 66 a 8). O relator, Camilo Santana, incluiu o conteúdo da PEC 22: o IPI continua sobre os produtos do Imposto Seletivo até o IS começar, evitando um janeiro de 2027 sem nenhum dos dois. O texto foi para a Câmara.",
+   "impacto": "alto",
+   "link": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/senado-aprova-pec-que-mantem-ipi-nos-produtos-do-imposto-seletivo-no-inicio-de-2027"
+  },
+  {
+   "data": "2026-12-10",
+   "orgao": "Câmara",
+   "tipo": "Votação",
+   "titulo": "Câmara aprova a PEC 26 em 1º turno; 2º turno ficou para 11/12",
+   "resumo": "Texto-base aprovado na noite de 10/12 por 356 a 116 (3 abstenções); a PEC foi apensada à PEC 287/2016. O 2º turno e os destaques foram marcados para 11/12. Há acordo para retirar o trecho sobre FPE, FPM e Fundeb; se houver mudança de mérito, a PEC volta ao Senado antes da promulgação.",
+   "impacto": "alto",
+   "link": "https://www.gazetadopovo.com.br/economia/camara-aprova-pec-do-ajuste-fiscal-de-lula-em-primeiro-turno/"
+  },
+  {
+   "data": "2026-12-10",
+   "orgao": "SAP",
+   "tipo": "Nota SAP",
+   "titulo": "Nota mestra 3561376 chega à versão 83 com quatro notas novas",
+   "resumo": "Segundo o Reforma Clara, entram na lista: 3846340 (NFS-e Nacional, NT 009), 3858258 (CT-e de entrada, NT 2026.004), 3851620 (vNFTot na entrada) e 3860044 (nota líder de FI: chave de acesso, split payment, RAD e apuração assistida). Rodar de novo o Note Analyzer.",
+   "impacto": "medio",
+   "link": "https://reformaclara.com.br/sap/"
+  },
+  {
+   "data": "2026-12-10",
+   "orgao": "SAP",
+   "tipo": "Orientação",
+   "titulo": "Virada no SAP: pedidos de compra abertos e devoluções de notas de 2026",
+   "resumo": "Trocar o código de IVA de um pedido de compra aberto não recalcula os impostos: é preciso usar Atualizar item a item (ou programa em massa ou nova linha para o saldo). Na devolução de nota de 2026 com a 3838711 aplicada, o controle de cópia C recalcula e sobe a base do ICMS; a orientação é a 3836725 com tipo de preço D. A SEFAZ aceita a nota errada, então só o teste mostra o erro.",
+   "impacto": "medio",
+   "link": "https://reformaclara.com.br/sap/nota-3838711-versao-2-testes-base-icms/#devolucao-virada"
+  },
+  {
+   "data": "2026-12-09",
+   "orgao": "SAP",
+   "tipo": "Orientação",
+   "titulo": "IPI sem IBS e CBS na base: SAP diz que a solução virá pelo RCM",
+   "resumo": "Segundo o Reforma Clara, a SAP respondeu em 08/12 que a separação (tirar IBS e CBS só da base do IPI, como diz o Parecer 3207) será publicada no RCM, ainda sem nota nem data. Na entrada, a recomendação para a virada é lançar a MIGO com a data de emissão da NF; a solução de MM das notas 3861650/3861653 estava prevista para 11/12.",
+   "impacto": "baixo",
+   "link": "https://reformaclara.com.br/sap/ibs-cbs-fora-da-base-do-ipi-parecer-3207-e-rejeicao-1279-vuncomliq/"
+  },
+  {
+   "data": "2026-12-09",
+   "orgao": "Receita Federal",
+   "tipo": "Informação ao STF",
+   "titulo": "Receita diz ao STF que adiar a CBS custaria R$ 65,5 bilhões",
+   "resumo": "Nas informações para a ação das confederações (relator Dias Toffoli), a Receita estimou perda de R$ 65,5 bilhões em 2027 se a reforma for adiada por 12 meses, e de R$ 24,1 bilhões com adiamento de 90 dias. O STF ainda não decidiu.",
+   "impacto": "medio",
+   "link": "https://www.jornaldocomercio.com/economia/2026/12/1273452-receita-diz-ao-stf-que-adiamento-da-reforma-tem-impacto-de-rs-655-bi-na-arrecadacao.html"
+  },
   {
    "data": "2026-12-09",
    "orgao": "Senado",
@@ -344,6 +462,15 @@
    "resumo": "Em votação simbólica, a CAE aprovou o parecer de Eduardo Braga: alíquota de referência da CBS de 2027 em 10,5% (TCU: 11,3%) e redutor de 39,7% nas compras públicas (TCU: 44,16%). O relator usou hiato de conformidade de 12,5% (TCU: 15,9%) e propõe medi-lo a cada trimestre, com recálculo anual da alíquota. O texto saiu de acordo com a Fazenda e segue com urgência para o Plenário. Prazo em 15/12, prorrogável a 22/12.",
    "impacto": "alto",
    "link": "https://www.migalhas.com.br/quentes/470148/cae-do-senado-aprova-aliquota-de-10-5-para-cbs"
+  },
+  {
+   "data": "2026-12-08",
+   "orgao": "Portal DF-e",
+   "tipo": "Nota técnica",
+   "titulo": "NFS-e Nacional: releases 1 a 3 da NT 009 em produção; Simples em 24/12",
+   "resumo": "As releases 1, 2 e 3 da NT 009 (CST e cClassTrib reposicionados, grupo vAjusteBC, importação de serviços, condomínios, série da DPS na chave, emissão por representante) entraram em produção em 08/12; um cronograma anterior citava 07/12. A release 4, com as regras do Simples Nacional, está prevista para 24/12/2026 em produção restrita e produção. O portal avisa que o cronograma pode mudar.",
+   "impacto": "medio",
+   "link": "https://fenacon.org.br/reforma-tributaria/nfs-e-releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-08-de-dezembro/"
   },
   {
    "data": "2026-12-08",
@@ -1017,6 +1144,36 @@
    "tipo": "publicacao"
   },
   {
+   "data": "2026-12-10",
+   "titulo": "Senado aprova PL 6.155 (47 a 25) e PEC 26 do ajuste fiscal",
+   "orgao": "Senado",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-12-10",
+   "titulo": "Resolução da CBS de 10,5% promulgada (segundo o Valor)",
+   "orgao": "Senado",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-10",
+   "titulo": "Câmara aprova PEC 26 em 1º turno",
+   "orgao": "Câmara",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-12-11",
+   "titulo": "Câmara conclui PL 6.155; Imposto Seletivo vai à sanção",
+   "orgao": "Câmara",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-12-11",
+   "titulo": "PEC 26 (IPI até o início do IS): 2º turno na Câmara",
+   "orgao": "Câmara",
+   "tipo": "reuniao"
+  },
+  {
    "data": "2026-12-14",
    "titulo": "NTs de valor líquido, Simples e vinculação de pagamento em produção (todos os DF-e)",
    "orgao": "Portal DF-e",
@@ -1059,6 +1216,12 @@
    "tipo": "prazo"
   },
   {
+   "data": "2026-12-24",
+   "titulo": "NFS-e Nacional: release 4 da NT 009 (Simples Nacional)",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
    "data": "2026-12-31",
    "titulo": "Inventário do estoque de abertura (data-base)",
    "orgao": "Empresas",
@@ -1096,7 +1259,7 @@
   },
   {
    "data": "2027-02-02",
-   "titulo": "Imposto Seletivo começa a ser cobrado",
+   "titulo": "Imposto Seletivo começa a ser cobrado (PL 6.155, após sanção)",
    "orgao": "Presidência",
    "tipo": "vigencia"
   },
@@ -1249,7 +1412,7 @@
    "data": "2026-11-04",
    "orgao": "Presidência",
    "tipo": "Medida provisória",
-   "status": "Em vigor; conteúdo incorporado ao PL 6.155/2026, aprovado na Câmara em 09/12",
+   "status": "Em vigor; conteúdo incorporado ao PL 6.155/2026, aprovado pelo Congresso e enviado à sanção",
    "resumo": "Alíquotas do Imposto Seletivo para 2027."
   },
   {
@@ -1313,7 +1476,7 @@
    "data": "2026-11-05",
    "orgao": "Presidência",
    "tipo": "Proposta de emenda constitucional",
-   "status": "Aguarda despacho na Câmara (sem novidade até 10/12)",
+   "status": "Conteúdo incorporado à PEC 26/2026 (aprovada no Senado em 10/12)",
    "resumo": "Mantém o IPI sobre os produtos sujeitos ao Imposto Seletivo até o IS começar a ser cobrado."
   },
   {
@@ -1324,20 +1487,28 @@
    "resumo": "Dá até 21 dias para pagar CBS e IBS da importação em remessas internacionais do Regime de Tributação Simplificada (postal ou courier OEA)."
   },
   {
-   "norma": "Resolução do Senado: alíquota de referência da CBS 2027",
+   "norma": "Resolução do Senado (PRS 76/2026): alíquota de referência da CBS 2027",
    "data": "2026-12-09",
    "orgao": "Senado",
    "tipo": "Resolução",
-   "status": "Aprovada no Plenário em 09/12; aguarda promulgação e publicação",
+   "status": "Promulgada; publicação em 10/12 noticiada pelo Valor, número ainda não confirmado",
    "resumo": "Fixa a CBS de referência de 2027 em 10,5% e o redutor das compras públicas (39,6% ou 39,7%, conforme a fonte)."
   },
   {
    "norma": "PL 6.155/2026",
    "data": "2026-12-09",
-   "orgao": "Câmara",
+   "orgao": "Congresso",
    "tipo": "Projeto de lei",
-   "status": "Texto-base aprovado na Câmara em 09/12; vai ao Senado",
+   "status": "Aprovado no Senado (10/12) e concluído na Câmara (11/12); aguarda sanção",
    "resumo": "Projeto do ajuste fiscal que incorpora as alíquotas e regras do Imposto Seletivo de 2027 da MP 1.399."
+  },
+  {
+   "norma": "PEC 26/2026",
+   "data": "2026-12-10",
+   "orgao": "Congresso",
+   "tipo": "Proposta de emenda constitucional",
+   "status": "Aprovada no Senado em 10/12; 1º turno na Câmara em 10/12; 2º turno marcado para 11/12",
+   "resumo": "PEC do ajuste fiscal. Entre outros pontos, mantém o IPI sobre os produtos do Imposto Seletivo até o IS começar a ser cobrado (conteúdo da PEC 22)."
   }
  ],
  "notasTecnicas": [
@@ -1390,6 +1561,11 @@
    "nt": "DeRE v1.4.0",
    "assunto": "Documentação da DeRE: evento D-1122 e Tabela 11 revisada",
    "producao": "Período de nov/2026 entregue até 15/12/2026; novos leiautes a partir do período de jan/2027 (entrega em 15/02/2027)"
+  },
+  {
+   "nt": "NT 009/2026 (NFS-e Nacional)",
+   "assunto": "Evoluções da NFS-e com IBS e CBS (v1.02)",
+   "producao": "Releases 1 a 3 em produção desde 08/12/2026 (um cronograma anterior citava 07/12); release 4 (Simples Nacional) em 24/12/2026"
   }
  ],
  "sap": [
@@ -1398,7 +1574,7 @@
    "data": "",
    "titulo": "Nota mestra: Brazilian Tax Reform, Delivery and Support Guidelines",
    "area": "Guia",
-   "resumo": "Versões mínimas de ECC e S/4HANA, lista das entregas e XML para o Note Analyzer. Atualizada com frequência."
+   "resumo": "Versões mínimas de ECC e S/4HANA, lista das entregas e XML para o Note Analyzer. Versão 83 (10/12) inclui 3846340, 3858258, 3851620 e 3860044."
   },
   {
    "nota": "3563053",
@@ -1413,6 +1589,34 @@
    "titulo": "SAP Note Analyzer",
    "area": "Guia",
    "resumo": "Ferramenta para aplicar o pacote de notas da nota mestra."
+  },
+  {
+   "nota": "3860044",
+   "data": "",
+   "titulo": "Nota líder de FI da reforma",
+   "area": "FI",
+   "resumo": "Chave de acesso, split payment, RAD e apuração assistida. Entrou na versão 83 da nota mestra (10/12, segundo o Reforma Clara)."
+  },
+  {
+   "nota": "3846340",
+   "data": "",
+   "titulo": "NFS-e Nacional: NT 009",
+   "area": "NFS-e",
+   "resumo": "Ajustes da NT 009 da NFS-e Nacional. Entrou na versão 83 da nota mestra (10/12)."
+  },
+  {
+   "nota": "3858258",
+   "data": "",
+   "titulo": "CT-e de entrada: NT 2026.004",
+   "area": "CT-e entrada",
+   "resumo": "Valor líquido no CT-e de entrada. Entrou na versão 83 da nota mestra (10/12)."
+  },
+  {
+   "nota": "3851620",
+   "data": "",
+   "titulo": "vNFTot na NF-e de entrada",
+   "area": "NF-e entrada / DRC",
+   "resumo": "Tratamento do valor total da nota (vNFTot) na entrada. Entrou na versão 83 da nota mestra (10/12)."
   },
   {
    "nota": "3861650",
@@ -1512,21 +1716,21 @@
    "quem": "Receita Federal",
    "prazo": "2027-01-01",
    "status": "Consulta pública até 14/12",
-   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A consulta sobre os produtos da Zona Franca foi prorrogada de 09/12 para 14/12; a Fazenda diz que o decreto com a lista definitiva sai o quanto antes."
+   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A consulta sobre os produtos da Zona Franca foi prorrogada de 09/12 para 14/12; a Fazenda diz que o decreto com a lista definitiva sai o quanto antes. A PEC 26 mantém, além disso, o IPI sobre os produtos do Imposto Seletivo até o IS começar."
   },
   {
    "tema": "Imposto Seletivo de 2027 em lei (PL 6.155/2026)",
-   "quem": "Senado",
-   "prazo": "2026-12-22",
-   "status": "Aprovado na Câmara; falta o Senado",
-   "nota": "A Câmara aprovou em 09/12 o texto-base do PL 6.155 (361 a 122), que incorpora a MP 1.399. Falta o Senado e a sanção antes do recesso de 23/12. A MP continua em vigor, com prazo final em 12/02/2027; cobrança prevista para 02/02/2027."
+   "quem": "Presidência",
+   "prazo": "2027-02-02",
+   "status": "Aprovado no Congresso; aguarda sanção",
+   "nota": "O Senado aprovou o PL 6.155 em 10/12 (47 a 25) e a Câmara concluiu a votação das mudanças em 11/12. Falta a sanção, com possibilidade de vetos. A MP 1.399 continua em vigor até lá (prazo final em 12/02/2027); cobrança prevista para 02/02/2027."
   },
   {
-   "tema": "PEC 22/2026: IPI sobre produtos do Imposto Seletivo em janeiro de 2027",
+   "tema": "IPI sobre produtos do Imposto Seletivo em janeiro de 2027 (PEC 26/2026)",
    "quem": "Câmara / Congresso",
    "prazo": "2026-12-22",
-   "status": "Aguarda despacho",
-   "nota": "Sem despacho da presidência da Câmara desde 05/11. Em 08/12 a Fazenda disse que o conteúdo deve ser incorporado à PEC do ajuste fiscal. Sem isso, o IPI desses produtos vai a zero em janeiro, com perda estimada pela IFI em R$ 4,2 bilhões."
+   "status": "Aprovada no Senado; 1º turno na Câmara",
+   "nota": "O conteúdo da PEC 22 entrou na PEC 26 do ajuste fiscal, aprovada no Senado em 10/12 (68 a 7 e 66 a 8) e em 1º turno na Câmara no mesmo dia (356 a 116). Falta o 2º turno (marcado para 11/12) e a promulgação antes do recesso; se a Câmara mudar o mérito, volta ao Senado. Sem isso, o IPI desses produtos vai a zero em janeiro."
   },
   {
    "tema": "Rejeição de notas sem campos de IBS e CBS",
@@ -1547,7 +1751,7 @@
    "quem": "STF",
    "prazo": "",
    "status": "Fase de informações",
-   "nota": "ADI 8053 (CNA, CNC e CNT), relator Dias Toffoli. A ação pede que a noventena conte a partir da resolução do Senado sobre a alíquota e que o regime de 2026 continue até lá. Em 02/12 Toffoli pediu informações em 5 dias; depois AGU e PGR, 3 dias cada. CNI (junho de 2027), Fiesp, CACB e OAB (2028) também pedem adiamento. A ação pedia que a noventena contasse da resolução do Senado, aprovada em 09/12 e ainda não publicada. Sem decisão até 10/12/2026."
+   "nota": "ADI 8053 (CNA, CNC e CNT), relator Dias Toffoli. Pede que a noventena conte a partir da resolução do Senado sobre a alíquota, promulgada em 10/12 segundo o Valor. A Receita informou ao STF que adiar 12 meses custaria R$ 65,5 bilhões em 2027 (90 dias: R$ 24,1 bilhões). CNI (junho de 2027), Fiesp, CACB e OAB (2028) também pedem adiamento. Sem decisão até 11/12/2026."
   },
   {
    "tema": "Alíquotas do Imposto Seletivo a partir de 2028",
@@ -1561,7 +1765,7 @@
    "quem": "Receita Federal + CGIBS",
    "prazo": "",
    "status": "Ato anunciado",
-   "nota": "Em 07/12 o secretário da Receita disse que o ato sai nos próximos dias: estimativa no mês seguinte à competência e pagamento definitivo, com ajuste de créditos, no segundo mês (ex.: janeiro estimado em fevereiro e pago em março). Valeria em 2027. Nenhum ato publicado até 10/12."
+   "nota": "Em 07/12 o secretário da Receita disse que o ato sai nos próximos dias: estimativa no mês seguinte à competência e pagamento definitivo, com ajuste de créditos, no segundo mês (ex.: janeiro estimado em fevereiro e pago em março). Valeria em 2027. Nenhum ato publicado até 11/12."
   }
  ],
  "orgaos": [
