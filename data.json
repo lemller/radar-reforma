@@ -1,10 +1,49 @@
 {
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-13",
  "marco": {
   "data": "2027-01-01",
   "rotulo": "para a CBS começar a ser cobrada e o PIS/Cofins acabar"
  },
  "boletins": [
+  {
+   "data": "2026-12-13",
+   "manchete": "Fim de semana sem ato novo no DOU, mas com três ajustes para a semana decisiva: a PEC 26 ganhou número (Emenda Constitucional nº 143/2026), o STF registrou a ADI 8071 da Confederação Nacional de Serviços pedindo noventena para a CBS, e a Receita fecha o ambiente Beta da CBS a partir desta segunda, 14/12.",
+   "mudou": [
+    "PEC 26 promulgada como Emenda Constitucional nº 143/2026 (anunciada na sessão de 11/12, segundo Times Brasil e ICL). O IPI continua sobre veículos, embarcações, aeronaves, fumígenos e bebidas alcoólicas e açucaradas até o Imposto Seletivo começar. O texto no DOU ainda não foi localizado.",
+    "STF: a Confederação Nacional de Serviços (CNS) ajuizou a ADI 8071 (protocolada em 09/12, divulgada pelo STF em 12/12), distribuída a Dias Toffoli por prevenção. Pede que a CBS só seja cobrada 90 dias após a Resolução do Senado nº 61. Correção: o JOTA havia identificado a CNS como Confederação Nacional de Saúde.",
+    "Receita (11/12): o ambiente Beta da CBS sai do ar a partir de 14/12 para preparar a produção de janeiro de 2027. Documentos e DeRE continuam sendo recebidos, mas sem atualização visível até a virada. O piloto de produção restrita, o simulador e as APIs seguem no ar.",
+    "Receita (11/12): novas APIs da apuração da CBS emitem DARF como contribuinte e como adquirente (RAD), e o leiaute de entrada da geração do DARF mudou.",
+    "DeRE: desde 10/12 os ambientes aceitam os códigos da Tabela 11 da versão 1.4.0. Na entrega de novembro (até 15/12) valem 1.3.0 e 1.4.0; quem enviou com a 1.3.0 não reenvia. Para a 1.4.0, transmitir antes um novo D-1011.",
+    "SAP (relato de chamado, 11/12): no S/4HANA 1909+ a chave da NF-e só chega ao FI pelo ODN Framework, que a SAP indica implementar antes de 01/01/2027 (notas 3565339, 3641069 e 3847067). A nota líder de FI 3860044 está na versão 3.",
+    "Registro tardio: o TCU homologou em 02/12 a metodologia da CBS de 2028 (TC 016.092/2026-0). O Senado fixa a alíquota de 2028 até 31/10/2027."
+   ],
+   "naoMudou": [
+    "CBS começa em 01/01/2027 com 10,5% de referência (Resolução do Senado nº 61/2026) e 10,4% na nota em 2027 e 2028; PIS e Cofins acabam.",
+    "PL 6.155 (Imposto Seletivo de 2027) segue à espera de sanção; a MP 1.399 continua valendo e a cobrança do IS está prevista para 02/02/2027.",
+    "STF: nenhuma decisão nas ADIs 8053 e 8071.",
+    "Ato da Receita e do Comitê Gestor sobre o vencimento da CBS (estimativa e ajuste) ainda não foi publicado.",
+    "Decreto com a lista definitiva do IPI de 2027 não saiu; a consulta da Zona Franca termina na segunda, 14/12.",
+    "Segunda, 14/12: entram em produção as NTs de valor líquido, Simples e vinculação de pagamento e a 1ª etapa da NT 2025.002 v1.60. Terça, 15/12: DeRE de novembro e opção das cooperativas.",
+    "Split payment continua sem data de obrigatoriedade."
+   ],
+   "falta": [
+    "Sanção (e eventuais vetos) do PL 6.155 com as alíquotas do Imposto Seletivo.",
+    "Publicação da EC 143/2026 no DOU, para conferir o texto final sobre o IPI.",
+    "Decreto com a lista definitiva dos produtos com IPI em 2027.",
+    "Ato da Receita e do Comitê Gestor sobre o prazo de pagamento da CBS.",
+    "Decisão do STF sobre as ADIs 8053 e 8071.",
+    "Demais atos conjuntos anunciados para dezembro, entre eles o da substituição de documentos fiscais.",
+    "Solução padrão da SAP para tirar IBS e CBS só da base do IPI (via RCM) e para a CST 410 (rejeição 1076)."
+   ],
+   "acoes": [
+    "TI e fiscal: a partir de 14/12, fazer os testes da CBS no piloto de produção restrita, porque o Beta sai do ar; não estranhar que dados enviados ao Beta parem de aparecer.",
+    "Quem integra a apuração da CBS: ajustar a chamada de geração de DARF ao novo leiaute e testar as APIs de DARF de contribuinte e de RAD na produção restrita.",
+    "SAP S/4HANA: verificar se o ODN Framework (3565339, 3641069) e a 3847067 estão implementados e configurados antes de 01/01/2027; no ECC, conferir a 3847067.",
+    "Regimes específicos: entregar a DeRE de novembro até 15/12 sem misturar códigos das versões 1.3.0 e 1.4.0 no mesmo plano; cooperativas, registrar a opção até 15/12.",
+    "Jurídico: acompanhar as ADIs 8053 e 8071, mas manter o projeto para 01/01/2027, porque não há decisão que adie a CBS.",
+    "Indústrias de produtos do Imposto Seletivo: manter o IPI parametrizado para janeiro de 2027 (EC 143) e preparar a troca para o IS em 02/02/2027; até 14/12, últimas sugestões na consulta do IPI da Zona Franca."
+   ]
+  },
   {
    "data": "2026-12-12",
    "manchete": "Agora é oficial: a Resolução do Senado nº 61/2026, no DOU de 11/12, fixa a CBS de referência de 2027 em 10,5% e o redutor das compras públicas em 39,7%. No mesmo dia o Congresso promulgou a PEC 26, que mantém o IPI sobre cigarros, bebidas e veículos até o Imposto Seletivo começar.",
@@ -371,7 +410,7 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saem os regulamentos 2.0 da CBS e do IBS, os Atos Conjuntos nº 9 (PNCT), 10 (remessas) e 11 (imóveis) e os Atos Técnicos nº 13, 14 e 15. A Resolução do Senado nº 61 fixa a CBS de referência em 10,5% (DOU de 11/12), o Congresso promulga a PEC 26, que mantém o IPI até o Imposto Seletivo começar, e o PL 6.155, com o IS, vai à sanção. Ainda no mês: NTs em produção em 14/12, DeRE e cooperativas em 15/12, NFS-e do Simples em 24/12 e inventário do estoque de abertura em 31/12."
+   "resumo": "Reta final antes da virada. Saem os regulamentos 2.0 da CBS e do IBS, os Atos Conjuntos nº 9 (PNCT), 10 (remessas) e 11 (imóveis) e os Atos Técnicos nº 13, 14 e 15. A Resolução do Senado nº 61 fixa a CBS de referência em 10,5% (DOU de 11/12), a PEC 26 vira a EC 143/2026 e mantém o IPI até o Imposto Seletivo começar, e o PL 6.155, com o IS, vai à sanção. No STF, a ADI 8053 ganha a companhia da ADI 8071, ambas com Toffoli. Ainda no mês: Beta da CBS fecha e NTs entram em produção em 14/12, DeRE e cooperativas em 15/12, NFS-e do Simples em 24/12 e inventário do estoque de abertura em 31/12."
   },
   {
    "mes": "2027-01",
@@ -423,8 +462,8 @@
    "data": "2026-12-11",
    "orgao": "STF",
    "tipo": "Ação",
-   "titulo": "Confederação Nacional de Saúde pede ao STF adiamento e noventena da CBS",
-   "resumo": "Segundo o JOTA, a CNS pediu ao Supremo que adie a cobrança da CBS e aplique uma noventena. A matéria aberta não traz o número da ação nem o relator. A ADI 8053, das confederações CNA, CNC e CNT, continua sem decisão.",
+   "titulo": "CNS pede ao STF adiamento e noventena da CBS",
+   "resumo": "Segundo o JOTA (11/12), a CNS pediu ao Supremo que adie a cobrança da CBS e aplique uma noventena. O JOTA identificou a autora como Confederação Nacional de Saúde; a notícia do STF de 12/12 fala em Confederação Nacional de Serviços e informa o número da ação: ADI 8071.",
    "impacto": "baixo",
    "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/cns-pede-ao-supremo-adiamento-e-noventena-para-a-cbs-em-2027"
   },
@@ -1048,6 +1087,69 @@
    "resumo": "Acórdão 2933/2026: 11,3468%, arredondado para 11,3%, e redutor de 44,16% nas compras públicas. Cabe ao Senado fixar por resolução.",
    "impacto": "alto",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027"
+  },
+  {
+   "data": "2026-12-12",
+   "orgao": "STF",
+   "tipo": "Ação",
+   "titulo": "ADI 8071: confederação pede noventena para a CBS; relator é Toffoli",
+   "resumo": "O STF divulgou que a Confederação Nacional de Serviços (CNS) ajuizou a ADI 8071, protocolada em 09/12, para que a CBS só seja cobrada 90 dias depois da publicação da norma que fixou a alíquota (Resolução do Senado nº 61, DOU de 11/12). Pede medida cautelar. A ação foi para o ministro Dias Toffoli por prevenção, por ele já relatar a ADI 8053. Matérias anteriores chamavam a CNS de Confederação Nacional de Saúde.",
+   "impacto": "medio",
+   "link": "https://www.pontonacurva.com.br/stjstf/reforma-tributaria-setor-de-servicos-pede-adiamento-da-cobranca-da-cbs/36414"
+  },
+  {
+   "data": "2026-12-11",
+   "orgao": "Congresso",
+   "tipo": "Promulgação",
+   "titulo": "PEC 26 vira a Emenda Constitucional nº 143/2026",
+   "resumo": "Na sessão de promulgação de 11/12, o presidente do Congresso anunciou a PEC 26 como Emenda Constitucional 143 de 2026, segundo Times Brasil e ICL Notícias. É a emenda que mantém o IPI sobre veículos, embarcações, aeronaves, fumígenos e bebidas alcoólicas e açucaradas até o Imposto Seletivo começar. Ainda não localizamos o texto no DOU.",
+   "impacto": "medio",
+   "link": "https://timesbrasil.com.br/brasil/congresso-promulga-pec-do-ajuste-fiscal-apos-acordo-que-reduziu-cortes/"
+  },
+  {
+   "data": "2026-12-11",
+   "orgao": "Receita Federal",
+   "tipo": "Comunicado",
+   "titulo": "Ambiente Beta da CBS fecha a partir de 14/12 para preparar a produção",
+   "resumo": "A Receita vai desligar o ambiente de produção Beta da CBS (aberto em janeiro de 2026) a partir de 14/12, para limpar as bases e montar a operação oficial de janeiro de 2027. Documentos fiscais e DeRE continuam sendo recebidos, mas as empresas não verão as atualizações até a virada. O piloto de produção restrita, o simulador, os pagamentos e as APIs seguem disponíveis para testes.",
+   "impacto": "medio",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao"
+  },
+  {
+   "data": "2026-12-11",
+   "orgao": "Receita Federal",
+   "tipo": "Comunicado",
+   "titulo": "Novas APIs da apuração da CBS emitem DARF de contribuinte e de adquirente",
+   "resumo": "A Receita liberou nas produções restrita e Beta as APIs de consulta de débitos, créditos, pagamentos e recolhimentos como adquirente, e duas novas: emissão de DARF para pagamento como contribuinte e para recolhimento como adquirente (RAD). A documentação técnica mudou o leiaute de entrada da geração do DARF, o que exige ajuste de quem já integrou.",
+   "impacto": "medio",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs"
+  },
+  {
+   "data": "2026-12-10",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Comunicado",
+   "titulo": "DeRE aceita os códigos de tributação da versão 1.4.0 desde 10/12",
+   "resumo": "Os ambientes de produção restrita e de produção da DeRE passaram a aceitar os códigos da Tabela 11 da versão 1.4.0. Na entrega de novembro (até 15/12) valem as versões 1.3.0 e 1.4.0, e quem já enviou com a 1.3.0 não precisa reenviar. Para usar a 1.4.0 é preciso transmitir antes um novo D-1011, e não se deve misturar as duas versões no mesmo plano, porque 15 códigos foram reaproveitados com outro conteúdo.",
+   "impacto": "medio",
+   "link": "https://www.reformatributaria.com/documentos-fiscais/dere-passa-a-aceitar-codigos-de-tributacao-das-versoes-1-3-0-e-1-4-0-da-tabela-11/"
+  },
+  {
+   "data": "2026-12-11",
+   "orgao": "SAP",
+   "tipo": "Orientação",
+   "titulo": "S/4HANA: SAP pede o ODN Framework antes de 01/01/2027",
+   "resumo": "Segundo resposta da SAP a um chamado, relatada no Reforma Clara, no S/4HANA 1909 ou superior a chave de acesso da NF-e só chega ao documento contábil pelo ODN (Official Document Number), base do split payment e da apuração assistida. A indicação é implementar antes de 01/01/2027, com as notas 3565339 (coleção ODN), 3641069 (ODN de FI) e 3847067 (chave no FI); no ECC o caminho é só a 3847067. A nota líder de FI 3860044 está na versão 3. O mesmo site relata SEFAZ de SP e MG autorizando notas de 2027 com CBS de 10,40%. São relatos, não notas publicadas: confirme no SAP for Me.",
+   "impacto": "medio",
+   "link": "https://reformaclara.com.br/sap/chave-de-acesso-nfe-no-fi-split-payment-3847067-3844130/#odn"
+  },
+  {
+   "data": "2026-12-02",
+   "orgao": "TCU",
+   "tipo": "Decisão",
+   "titulo": "TCU homologa a metodologia da CBS de referência de 2028",
+   "resumo": "Por unanimidade, o TCU aprovou a metodologia de cálculo da alíquota de referência e do redutor de compras públicas da CBS para 2028 (processo TC 016.092/2026-0, relator Vital do Rêgo). Ela não fixa a alíquota. Cronograma: a Receita envia o cálculo ao TCU até 31/07/2027, o TCU o manda ao Senado até 15/09/2027 e o Senado fixa a alíquota de 2028 até 31/10/2027. Item registrado com atraso neste radar.",
+   "impacto": "medio",
+   "link": "https://www.reformatributaria.com/iva/tcu-aprova-homologacao-da-metodologia-de-calculo-da-cbs-para-2028/"
   }
  ],
  "eventos": [
@@ -1263,7 +1365,7 @@
   },
   {
    "data": "2026-12-11",
-   "titulo": "Congresso promulga a PEC 26 (IPI até o início do IS)",
+   "titulo": "Congresso promulga a PEC 26 como EC 143/2026 (IPI até o início do IS)",
    "orgao": "Congresso",
    "tipo": "publicacao"
   },
@@ -1421,6 +1523,48 @@
    "data": "2027-05-31",
    "titulo": "Prazo do PL das alíquotas do IS para 2028",
    "orgao": "Presidência",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-02",
+   "titulo": "TCU homologa a metodologia da CBS de 2028",
+   "orgao": "TCU",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-12-10",
+   "titulo": "DeRE passa a aceitar códigos da versão 1.4.0",
+   "orgao": "RFB + CGIBS",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2026-12-12",
+   "titulo": "STF divulga a ADI 8071 (noventena da CBS), relator Toffoli",
+   "orgao": "STF",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-14",
+   "titulo": "Ambiente Beta da CBS sai do ar (produção restrita segue)",
+   "orgao": "Receita Federal",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-07-31",
+   "titulo": "Receita envia ao TCU o cálculo da CBS de 2028",
+   "orgao": "Receita Federal",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2027-09-15",
+   "titulo": "TCU envia ao Senado o cálculo da CBS de 2028",
+   "orgao": "TCU",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2027-10-31",
+   "titulo": "Senado fixa a CBS de referência de 2028",
+   "orgao": "Senado",
    "tipo": "prazo"
   }
  ],
@@ -1582,7 +1726,7 @@
    "data": "2026-11-05",
    "orgao": "Presidência",
    "tipo": "Proposta de emenda constitucional",
-   "status": "Conteúdo incorporado à PEC 26/2026, promulgada em 11/12",
+   "status": "Conteúdo incorporado à EC 143/2026 (PEC 26), promulgada em 11/12",
    "resumo": "Mantém o IPI sobre os produtos sujeitos ao Imposto Seletivo até o IS começar a ser cobrado."
   },
   {
@@ -1610,11 +1754,11 @@
    "resumo": "Projeto do ajuste fiscal que incorpora as alíquotas e regras do Imposto Seletivo de 2027 da MP 1.399."
   },
   {
-   "norma": "PEC 26/2026",
+   "norma": "Emenda Constitucional nº 143/2026 (PEC 26/2026)",
    "data": "2026-12-10",
    "orgao": "Congresso",
    "tipo": "Proposta de emenda constitucional",
-   "status": "Promulgada em 11/12/2026 (número da emenda ainda não confirmado)",
+   "status": "Promulgada em 11/12/2026 (número anunciado na sessão; texto no DOU ainda não localizado)",
    "resumo": "PEC do ajuste fiscal. Entre outros pontos, mantém o IPI sobre os produtos do Imposto Seletivo até o IS começar a ser cobrado (conteúdo da PEC 22)."
   },
   {
@@ -1632,6 +1776,14 @@
    "tipo": "Ato técnico",
    "status": "Em vigor (DOU de 11/12/2026)",
    "resumo": "Aprova a NT 008 v1.03 da NFS-e (DANFSe com IBS e CBS)."
+  },
+  {
+   "norma": "Decisão TCU no TC 016.092/2026-0",
+   "data": "2026-12-02",
+   "orgao": "TCU",
+   "tipo": "Decisão",
+   "status": "Aprovada (homologação da metodologia)",
+   "resumo": "Homologa a metodologia da alíquota de referência e do redutor de compras públicas da CBS de 2028; o Senado fixa a alíquota até 31/10/2027."
   }
  ],
  "notasTecnicas": [
@@ -1719,11 +1871,25 @@
    "resumo": "Ferramenta para aplicar o pacote de notas da nota mestra."
   },
   {
+   "nota": "3565339",
+   "data": "",
+   "titulo": "Coleção do ODN Framework (S/4HANA)",
+   "area": "FI / ODN",
+   "resumo": "Pré-requisito da 3847067 no S/4HANA (S4CORE 104 a 109) para a chave da NF-e chegar ao FI. Segundo relato de chamado à SAP, implementar antes de 01/01/2027."
+  },
+  {
+   "nota": "3641069",
+   "data": "",
+   "titulo": "ODN de FI (S/4HANA 1909+)",
+   "area": "FI / ODN",
+   "resumo": "Leva o número oficial do documento (chave da NF-e) ao documento contábil; base do split payment e da apuração assistida. Implementar junto com a 3565339, antes de configurar o ODN."
+  },
+  {
    "nota": "3860044",
    "data": "",
    "titulo": "Nota líder de FI da reforma",
    "area": "FI",
-   "resumo": "Chave de acesso, split payment, RAD e apuração assistida. Entrou na versão 83 da nota mestra (10/12, segundo o Reforma Clara)."
+   "resumo": "Chave de acesso, split payment, RAD e apuração assistida. Entrou na versão 83 da nota mestra (10/12); está na versão 3 (11/12), segundo o Reforma Clara. No S/4HANA depende do ODN Framework."
   },
   {
    "nota": "3846340",
@@ -1837,20 +2003,20 @@
    "quem": "RFB + CGIBS",
    "prazo": "",
    "status": "Aguardando ato",
-   "nota": "Prevista no regulamento 2.0, a depender de ato conjunto. A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026; até 12/12 saíram os nº 9, 10 e 11."
+   "nota": "Prevista no regulamento 2.0, a depender de ato conjunto. A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026; até 13/12 saíram os nº 9, 10 e 11."
   },
   {
    "tema": "Lista definitiva dos produtos com IPI em 2027",
    "quem": "Receita Federal",
    "prazo": "2027-01-01",
    "status": "Consulta pública até 14/12",
-   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A consulta sobre os produtos da Zona Franca vai até 14/12; a Fazenda diz que o decreto com a lista definitiva sai o quanto antes. Com a PEC 26, promulgada em 11/12, os produtos do Imposto Seletivo também mantêm IPI até o IS começar."
+   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A consulta sobre os produtos da Zona Franca vai até 14/12; a Fazenda diz que o decreto com a lista definitiva sai o quanto antes. Com a EC 143/2026 (PEC 26), os produtos do Imposto Seletivo também mantêm IPI até o IS começar. Nenhum decreto publicado até 13/12."
   },
   {
    "tema": "Imposto Seletivo de 2027 em lei (PL 6.155/2026)",
    "quem": "Presidência",
    "prazo": "2027-02-02",
-   "status": "Aprovado no Congresso; aguarda sanção",
+   "status": "Aprovado no Congresso; aguarda sanção (nada publicado até 13/12)",
    "nota": "O Senado aprovou o PL 6.155 em 10/12 (47 a 25) e a Câmara concluiu a votação das mudanças em 11/12. Falta a sanção, com possibilidade de vetos. A MP 1.399 continua em vigor até lá (prazo final em 12/02/2027); cobrança prevista para 02/02/2027."
   },
   {
@@ -1872,7 +2038,7 @@
    "quem": "STF",
    "prazo": "",
    "status": "Fase de informações",
-   "nota": "ADI 8053 (CNA, CNC e CNT), relator Dias Toffoli, pede que a noventena conte a partir da resolução do Senado (Resolução nº 61/2026, DOU de 11/12). A Receita informou ao STF que adiar 12 meses custaria R$ 65,5 bilhões em 2027. Em 11/12 a Confederação Nacional de Saúde também pediu adiamento e noventena, segundo o JOTA. CNI, Fiesp, CACB e OAB defendem adiar. Sem decisão até 12/12/2026."
+   "nota": "ADI 8053 (CNA, CNC e CNT) e ADI 8071 (Confederação Nacional de Serviços, protocolada em 09/12), ambas com o relator Dias Toffoli. Pedem que a noventena conte a partir da Resolução do Senado nº 61/2026 (DOU de 11/12). A Receita informou ao STF que adiar 12 meses custaria R$ 65,5 bilhões em 2027. CNI, Fiesp, CACB e OAB defendem adiar. Sem decisão até 13/12/2026."
   },
   {
    "tema": "Alíquotas do Imposto Seletivo a partir de 2028",
@@ -1886,7 +2052,14 @@
    "quem": "Receita Federal + CGIBS",
    "prazo": "",
    "status": "Ato anunciado",
-   "nota": "Em 07/12 o secretário da Receita disse que o ato sai nos próximos dias: estimativa no mês seguinte à competência e pagamento definitivo, com ajuste de créditos, no segundo mês (ex.: janeiro estimado em fevereiro e pago em março). Valeria em 2027. Nenhum ato publicado até 12/12."
+   "nota": "Em 07/12 o secretário da Receita disse que o ato sai nos próximos dias: estimativa no mês seguinte à competência e pagamento definitivo, com ajuste de créditos, no segundo mês (ex.: janeiro estimado em fevereiro e pago em março). Valeria em 2027. Nenhum ato publicado até 13/12."
+  },
+  {
+   "tema": "CBS de referência de 2028",
+   "quem": "Senado",
+   "prazo": "2027-10-31",
+   "status": "Metodologia homologada pelo TCU",
+   "nota": "O TCU aprovou em 02/12 a forma de cálculo. A Receita calcula até 31/07/2027, o TCU repassa até 15/09/2027 e o Senado fixa a alíquota até 31/10/2027."
   }
  ],
  "orgaos": [
