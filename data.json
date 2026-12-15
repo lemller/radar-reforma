@@ -1,10 +1,45 @@
 {
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-14",
  "marco": {
   "data": "2027-01-01",
   "rotulo": "para a CBS começar a ser cobrada e o PIS/Cofins acabar"
  },
  "boletins": [
+  {
+   "data": "2026-12-14",
+   "manchete": "A Emenda Constitucional nº 143/2026 saiu no DOU (edição extra de 13/12) e já vale: em 2027 o IPI vai a zero, exceto na Zona Franca e nos produtos do Imposto Seletivo, que mantêm o IPI até as alíquotas do IS produzirem efeitos. Hoje, 14/12, entram em produção as NTs de valor líquido, Simples e vinculação de pagamento, o Beta da CBS fecha e termina a consulta do IPI da Zona Franca.",
+   "mudou": [
+    "EC 143/2026 (de 11/12, DOU de 13/12, edição extra, em vigor desde a publicação): reescreve o art. 126, III, do ADCT. O IPI vai a zero em 2027, com duas exceções: produtos com industrialização incentivada na Zona Franca de Manaus e produtos sujeitos ao Imposto Seletivo.",
+    "EC 143, novo art. 126-A do ADCT: quando as alíquotas do Imposto Seletivo começarem a produzir efeitos, o IS passa a ser cobrado e o IPI deixa de incidir sobre esses produtos. Na prática, a troca IPI → IS acontece na data de efeitos do IS (prevista para 02/02/2027).",
+    "EC 143, art. 166, § 25: mesmo se a trava de compensação da própria emenda for acionada (ela vale a partir do orçamento de 2027 e depende do crescimento da dívida), créditos de PIS e Cofins continuam podendo ser compensados com débitos da CBS.",
+    "EC 143 também cria uma Cide sobre grandes empresas de serviços digitais, com alíquota a ser definida em lei. Não muda IBS nem CBS.",
+    "STF: Fecomércio-AM e três sindicatos patronais do Amazonas (Sincadam, Sindivarejista e Simacom) pediram em 07/12 para entrar na ADI 8053 como amici curiae, o que foi noticiado em 13/12. Reforçam o pedido de suspender a CBS em 01/01/2027 e, se não for possível, que 2027 seja um ano educativo, sem multas e com os créditos garantidos. Citam problemas da Zona Franca, como o emissor nacional da NFS-e sem opção de alíquota zero."
+   ],
+   "naoMudou": [
+    "CBS começa em 01/01/2027 com 10,5% de referência (Resolução do Senado nº 61/2026) e 10,4% na nota em 2027 e 2028; PIS e Cofins acabam.",
+    "PL 6.155 (Imposto Seletivo de 2027) continua à espera de sanção, sem nada publicado até a manhã de 14/12. A MP 1.399 segue valendo, e a cobrança do IS está prevista para 02/02/2027.",
+    "STF: as ADIs 8053 e 8071 continuam sem decisão. O recesso do Judiciário começa em 20/12.",
+    "Portal DF-e: nenhum aviso de adiamento das NTs de hoje. O último aviso, de 04/12, confirmou o dia 14/12 para CT-e, BP-e, NF3e, NFCom, NFAg e NFGas.",
+    "Ato da Receita e do Comitê Gestor sobre o vencimento da CBS (estimativa e ajuste) e decreto com a lista definitiva do IPI de 2027: ainda não publicados.",
+    "Split payment continua sem data de obrigatoriedade."
+   ],
+   "falta": [
+    "Sanção (e eventuais vetos) do PL 6.155 com as alíquotas do Imposto Seletivo, que define a data em que o IPI sai dos produtos do IS.",
+    "Decreto com a lista definitiva dos produtos com IPI em 2027 (a consulta da Zona Franca termina hoje).",
+    "Ato da Receita e do Comitê Gestor sobre o prazo de pagamento da CBS.",
+    "Decisão do STF sobre as ADIs 8053 e 8071 antes ou depois do recesso de 20/12.",
+    "Demais atos conjuntos anunciados para dezembro, entre eles o da substituição de documentos fiscais.",
+    "Solução padrão da SAP para tirar IBS e CBS só da base do IPI (via RCM) e para a CST 410 (rejeição 1076)."
+   ],
+   "acoes": [
+    "TI e fiscal, hoje: acompanhar as primeiras notas emitidas com as NTs de valor líquido, Simples e vinculação de pagamento e com a 1ª etapa da NT 2025.002 v1.60 (rejeição 1289), separando rejeições novas das antigas.",
+    "Testes da CBS: a partir de hoje, só no piloto de produção restrita, porque o Beta sai do ar.",
+    "Indústrias de bebidas, fumo, veículos, aeronaves e embarcações: citar a EC 143/2026 (DOU de 13/12) como base do IPI em janeiro de 2027 e planejar no SAP a troca das condições de IPI pelas do IS na data de efeitos do Imposto Seletivo, sem desligar o IPI em 01/01.",
+    "Tesouraria e fiscal: manter o levantamento dos saldos credores de PIS e Cofins, que a EC 143 preserva para compensar com a CBS.",
+    "Hoje é o último dia para sugestões na consulta do IPI da Zona Franca. Amanhã, 15/12: DeRE de novembro e opção das cooperativas.",
+    "Jurídico: acompanhar as ADIs 8053 e 8071 nesta semana, antes do recesso, mas manter o projeto para 01/01/2027."
+   ]
+  },
   {
    "data": "2026-12-13",
    "manchete": "Fim de semana sem ato novo no DOU, mas com três ajustes para a semana decisiva: a PEC 26 ganhou número (Emenda Constitucional nº 143/2026), o STF registrou a ADI 8071 da Confederação Nacional de Serviços pedindo noventena para a CBS, e a Receita fecha o ambiente Beta da CBS a partir desta segunda, 14/12.",
@@ -410,11 +445,11 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saem os regulamentos 2.0 da CBS e do IBS, os Atos Conjuntos nº 9 (PNCT), 10 (remessas) e 11 (imóveis) e os Atos Técnicos nº 13, 14 e 15. A Resolução do Senado nº 61 fixa a CBS de referência em 10,5% (DOU de 11/12), a PEC 26 vira a EC 143/2026 e mantém o IPI até o Imposto Seletivo começar, e o PL 6.155, com o IS, vai à sanção. No STF, a ADI 8053 ganha a companhia da ADI 8071, ambas com Toffoli. Ainda no mês: Beta da CBS fecha e NTs entram em produção em 14/12, DeRE e cooperativas em 15/12, NFS-e do Simples em 24/12 e inventário do estoque de abertura em 31/12."
+   "resumo": "Reta final antes da virada. Saem os regulamentos 2.0 da CBS e do IBS, os Atos Conjuntos nº 9 (PNCT), 10 (remessas) e 11 (imóveis) e os Atos Técnicos nº 13, 14 e 15. A Resolução do Senado nº 61 fixa a CBS de referência em 10,5% (DOU de 11/12), a EC 143/2026 (DOU de 13/12) mantém o IPI nos produtos do Imposto Seletivo até o IS valer, e o PL 6.155, com o IS, vai à sanção. No STF, as ADIs 8053 e 8071 seguem com Toffoli até o recesso de 20/12. NTs entram em produção em 14/12, DeRE e cooperativas vencem em 15/12, NFS-e do Simples em 24/12 e o inventário do estoque de abertura é em 31/12."
   },
   {
    "mes": "2027-01",
-   "resumo": "CBS passa a ser cobrada com a alíquota de referência de 10,5% da Resolução do Senado nº 61/2026, menos 0,1 ponto em 2027 e 2028. PIS e Cofins acabam e o IPI vai a zero, exceto para a Zona Franca e, pela PEC 26, para os produtos do Imposto Seletivo até o IS começar. NFGas e NFAg ficam obrigatórias, a DeRE entra na 3ª fase e o primeiro grupo de eventos da NT 2026.011 vai a teste em 11/01 e à produção em 18/01."
+   "resumo": "CBS passa a ser cobrada com a alíquota de referência de 10,5% da Resolução do Senado nº 61/2026, menos 0,1 ponto em 2027 e 2028. PIS e Cofins acabam e o IPI vai a zero, exceto para a Zona Franca e, pela EC 143/2026, para os produtos do Imposto Seletivo até o IS começar. NFGas e NFAg ficam obrigatórias, a DeRE entra na 3ª fase e o primeiro grupo de eventos da NT 2026.011 vai a teste em 11/01 e à produção em 18/01."
   },
   {
    "mes": "2027-02",
@@ -422,6 +457,24 @@
   }
  ],
  "atualizacoes": [
+  {
+   "data": "2026-12-13",
+   "orgao": "Congresso",
+   "tipo": "Emenda constitucional",
+   "titulo": "EC 143/2026 publicada no DOU: IPI fica nos produtos do Imposto Seletivo até o IS valer",
+   "resumo": "Publicada na edição extra do DOU de 13/12, em vigor desde a publicação. Reescreve o art. 126, III, do ADCT: IPI zero em 2027, exceto para produtos com industrialização incentivada na Zona Franca e produtos sujeitos ao Imposto Seletivo. O novo art. 126-A diz que, quando as alíquotas do IS produzirem efeitos, o IS passa a ser cobrado e o IPI deixa de incidir sobre esses produtos. O art. 166, § 25, preserva a compensação de créditos de PIS e Cofins com débitos da CBS. A emenda também cria uma Cide sobre grandes empresas de serviços digitais.",
+   "impacto": "alto",
+   "link": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"
+  },
+  {
+   "data": "2026-12-13",
+   "orgao": "STF",
+   "tipo": "Ação",
+   "titulo": "Entidades do Amazonas pedem para entrar na ADI 8053",
+   "resumo": "Fecomércio-AM, Sincadam, Sindivarejista e Simacom pediram em 07/12 ingresso como amici curiae na ação de CNA, CNC e CNT (relator Dias Toffoli), noticiado em 13/12. Defendem suspender a CBS em 01/01/2027 por falta de noventena ou, em alternativa, tratar 2027 como ano educativo, sem multas e com créditos garantidos. Apontam problemas da Zona Franca, como o emissor nacional da NFS-e sem opção de alíquota zero para a região. Também citam um decreto de dezembro sobre inscrição na Suframa, que não localizamos.",
+   "impacto": "baixo",
+   "link": "https://bncamazonas.com.br/poder/entidades-do-amazonas-acionam-stf-sobre-reforma-tributaria-na-zfm/"
+  },
   {
    "data": "2026-12-11",
    "orgao": "Senado",
@@ -1256,6 +1309,12 @@
    "tipo": "publicacao"
   },
   {
+   "data": "2026-12-02",
+   "titulo": "TCU homologa a metodologia da CBS de 2028",
+   "orgao": "TCU",
+   "tipo": "reuniao"
+  },
+  {
    "data": "2026-12-04",
    "titulo": "Ato Técnico Conjunto nº 14: novas versões de NTs",
    "orgao": "RFB + CGIBS",
@@ -1346,6 +1405,12 @@
    "tipo": "reuniao"
   },
   {
+   "data": "2026-12-10",
+   "titulo": "DeRE passa a aceitar códigos da versão 1.4.0",
+   "orgao": "RFB + CGIBS",
+   "tipo": "vigencia"
+  },
+  {
    "data": "2026-12-11",
    "titulo": "Câmara conclui PL 6.155; Imposto Seletivo vai à sanção",
    "orgao": "Câmara",
@@ -1382,6 +1447,18 @@
    "tipo": "publicacao"
   },
   {
+   "data": "2026-12-12",
+   "titulo": "STF divulga a ADI 8071 (noventena da CBS), relator Toffoli",
+   "orgao": "STF",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-13",
+   "titulo": "EC 143/2026 publicada no DOU (edição extra)",
+   "orgao": "Congresso",
+   "tipo": "publicacao"
+  },
+  {
    "data": "2026-12-14",
    "titulo": "NTs de valor líquido, Simples e vinculação de pagamento em produção (todos os DF-e)",
    "orgao": "Portal DF-e",
@@ -1400,6 +1477,12 @@
    "tipo": "prazo"
   },
   {
+   "data": "2026-12-14",
+   "titulo": "Ambiente Beta da CBS sai do ar (produção restrita segue)",
+   "orgao": "Receita Federal",
+   "tipo": "vigencia"
+  },
+  {
    "data": "2026-12-15",
    "titulo": "DeRE: primeira entrega mensal (novembro)",
    "orgao": "RFB + CGIBS",
@@ -1412,9 +1495,21 @@
    "tipo": "prazo"
   },
   {
+   "data": "2026-12-17",
+   "titulo": "STJ: reunião do Observatório da Reforma Tributária sobre o Consumo",
+   "orgao": "STJ",
+   "tipo": "reuniao"
+  },
+  {
    "data": "2026-12-19",
    "titulo": "MP 1.399 entra em regime de urgência",
    "orgao": "Congresso",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-20",
+   "titulo": "Início do recesso do Judiciário (STF)",
+   "orgao": "STF",
    "tipo": "prazo"
   },
   {
@@ -1437,7 +1532,7 @@
   },
   {
    "data": "2027-01-01",
-   "titulo": "CBS cobrada; PIS/Cofins extintos; IPI zero (exceto ZFM)",
+   "titulo": "CBS cobrada; PIS/Cofins extintos; IPI zero (exceto ZFM e produtos do IS, pela EC 143)",
    "orgao": "Lei",
    "tipo": "vigencia"
   },
@@ -1524,30 +1619,6 @@
    "titulo": "Prazo do PL das alíquotas do IS para 2028",
    "orgao": "Presidência",
    "tipo": "prazo"
-  },
-  {
-   "data": "2026-12-02",
-   "titulo": "TCU homologa a metodologia da CBS de 2028",
-   "orgao": "TCU",
-   "tipo": "reuniao"
-  },
-  {
-   "data": "2026-12-10",
-   "titulo": "DeRE passa a aceitar códigos da versão 1.4.0",
-   "orgao": "RFB + CGIBS",
-   "tipo": "vigencia"
-  },
-  {
-   "data": "2026-12-12",
-   "titulo": "STF divulga a ADI 8071 (noventena da CBS), relator Toffoli",
-   "orgao": "STF",
-   "tipo": "publicacao"
-  },
-  {
-   "data": "2026-12-14",
-   "titulo": "Ambiente Beta da CBS sai do ar (produção restrita segue)",
-   "orgao": "Receita Federal",
-   "tipo": "vigencia"
   },
   {
    "data": "2027-07-31",
@@ -1726,7 +1797,7 @@
    "data": "2026-11-05",
    "orgao": "Presidência",
    "tipo": "Proposta de emenda constitucional",
-   "status": "Conteúdo incorporado à EC 143/2026 (PEC 26), promulgada em 11/12",
+   "status": "Conteúdo incorporado à EC 143/2026 (PEC 26), publicada no DOU de 13/12",
    "resumo": "Mantém o IPI sobre os produtos sujeitos ao Imposto Seletivo até o IS começar a ser cobrado."
   },
   {
@@ -1755,11 +1826,11 @@
   },
   {
    "norma": "Emenda Constitucional nº 143/2026 (PEC 26/2026)",
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "orgao": "Congresso",
-   "tipo": "Proposta de emenda constitucional",
-   "status": "Promulgada em 11/12/2026 (número anunciado na sessão; texto no DOU ainda não localizado)",
-   "resumo": "PEC do ajuste fiscal. Entre outros pontos, mantém o IPI sobre os produtos do Imposto Seletivo até o IS começar a ser cobrado (conteúdo da PEC 22)."
+   "tipo": "Emenda constitucional",
+   "status": "Em vigor (DOU de 13/12/2026, edição extra)",
+   "resumo": "Emenda do ajuste fiscal. Mantém o IPI sobre os produtos do Imposto Seletivo até as alíquotas do IS produzirem efeitos (ADCT, arts. 126, III, e 126-A), preserva a compensação de créditos de PIS/Cofins com a CBS (art. 166, § 25) e cria uma Cide sobre grandes empresas de serviços digitais."
   },
   {
    "norma": "Ato Conjunto RFB/CGIBS nº 11/2026",
@@ -2003,20 +2074,20 @@
    "quem": "RFB + CGIBS",
    "prazo": "",
    "status": "Aguardando ato",
-   "nota": "Prevista no regulamento 2.0, a depender de ato conjunto. A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026; até 13/12 saíram os nº 9, 10 e 11."
+   "nota": "Prevista no regulamento 2.0, a depender de ato conjunto. A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026; até 14/12 saíram os nº 9, 10 e 11."
   },
   {
    "tema": "Lista definitiva dos produtos com IPI em 2027",
    "quem": "Receita Federal",
    "prazo": "2027-01-01",
-   "status": "Consulta pública até 14/12",
-   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A consulta sobre os produtos da Zona Franca vai até 14/12; a Fazenda diz que o decreto com a lista definitiva sai o quanto antes. Com a EC 143/2026 (PEC 26), os produtos do Imposto Seletivo também mantêm IPI até o IS começar. Nenhum decreto publicado até 13/12."
+   "status": "Consulta pública termina hoje (14/12)",
+   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A consulta sobre os produtos da Zona Franca termina em 14/12; a Fazenda diz que o decreto com a lista definitiva sai o quanto antes. A EC 143/2026 (DOU de 13/12) confirma que os produtos do Imposto Seletivo também mantêm IPI até o IS produzir efeitos. Nenhum decreto publicado até a manhã de 14/12."
   },
   {
    "tema": "Imposto Seletivo de 2027 em lei (PL 6.155/2026)",
    "quem": "Presidência",
    "prazo": "2027-02-02",
-   "status": "Aprovado no Congresso; aguarda sanção (nada publicado até 13/12)",
+   "status": "Aprovado no Congresso; aguarda sanção (nada publicado até 14/12)",
    "nota": "O Senado aprovou o PL 6.155 em 10/12 (47 a 25) e a Câmara concluiu a votação das mudanças em 11/12. Falta a sanção, com possibilidade de vetos. A MP 1.399 continua em vigor até lá (prazo final em 12/02/2027); cobrança prevista para 02/02/2027."
   },
   {
@@ -2038,7 +2109,7 @@
    "quem": "STF",
    "prazo": "",
    "status": "Fase de informações",
-   "nota": "ADI 8053 (CNA, CNC e CNT) e ADI 8071 (Confederação Nacional de Serviços, protocolada em 09/12), ambas com o relator Dias Toffoli. Pedem que a noventena conte a partir da Resolução do Senado nº 61/2026 (DOU de 11/12). A Receita informou ao STF que adiar 12 meses custaria R$ 65,5 bilhões em 2027. CNI, Fiesp, CACB e OAB defendem adiar. Sem decisão até 13/12/2026."
+   "nota": "ADI 8053 (CNA, CNC e CNT) e ADI 8071 (Confederação Nacional de Serviços, protocolada em 09/12), ambas com o relator Dias Toffoli. Pedem que a noventena conte a partir da Resolução do Senado nº 61/2026 (DOU de 11/12). Fecomércio-AM e sindicatos do Amazonas pediram para entrar na ADI 8053 como amici curiae. A Receita informou ao STF que adiar 12 meses custaria R$ 65,5 bilhões em 2027. CNI, Fiesp, CACB e OAB defendem adiar. Sem decisão até 14/12/2026; o recesso do Judiciário começa em 20/12."
   },
   {
    "tema": "Alíquotas do Imposto Seletivo a partir de 2028",
@@ -2052,7 +2123,7 @@
    "quem": "Receita Federal + CGIBS",
    "prazo": "",
    "status": "Ato anunciado",
-   "nota": "Em 07/12 o secretário da Receita disse que o ato sai nos próximos dias: estimativa no mês seguinte à competência e pagamento definitivo, com ajuste de créditos, no segundo mês (ex.: janeiro estimado em fevereiro e pago em março). Valeria em 2027. Nenhum ato publicado até 13/12."
+   "nota": "Em 07/12 o secretário da Receita disse que o ato sai nos próximos dias: estimativa no mês seguinte à competência e pagamento definitivo, com ajuste de créditos, no segundo mês (ex.: janeiro estimado em fevereiro e pago em março). Valeria em 2027. Nenhum ato publicado até 14/12."
   },
   {
    "tema": "CBS de referência de 2028",
