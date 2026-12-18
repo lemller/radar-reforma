@@ -1,10 +1,49 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "marco": {
   "data": "2027-01-01",
   "rotulo": "para a CBS começar a ser cobrada e o PIS/Cofins acabar"
  },
  "boletins": [
+  {
+   "data": "2026-12-18",
+   "manchete": "O STF formou maioria, por 6 votos a 0, para manter a CBS e o IBS em 1º de janeiro; a votação virtual termina hoje ao meio-dia. Também saíram os Atos Conjuntos nº 16, 17 e 18, com regras de comércio exterior: consignação, drawback e Reporto.",
+   "mudou": [
+    "STF (17/12): Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes e Edson Fachin acompanharam Dias Toffoli e confirmam, por ora, a negativa do adiamento pedido nas ADIs 8053 e 8071. A sessão termina às 12h de hoje; o mérito será julgado depois.",
+    "Ato Conjunto RFB/CGIBS nº 17 (DOU extra de 17/12, em vigor): até 30/06/2027, o drawback na modalidade suspensão suspende CBS e IBS sem a habilitação prevista nos regulamentos. Basta ato concessório válido.",
+    "Ato Conjunto nº 16 (DOU extra de 17/12, em vigor): bem exportado em consignação e não vendido volta sem CBS e IBS se retornar em até 360 dias do desembaraço; 720 dias para pedras preciosas e joias.",
+    "Ato Conjunto nº 18 (DOU extra de 17/12, em vigor): vender bem do Reporto antes de cinco anos obriga a recolher CBS e IBS com multa e juros, salvo venda autorizada a outro beneficiário do regime, que assume os tributos.",
+    "Receita (16/12): o Portal Tributação sobre o Consumo (RTC) fica fora do ar até 31/12. A opção pelo regime regular, o cancelamento e o histórico seguem pelo Portal do Simples Nacional e pelo Portal de Serviços da Receita.",
+    "Registro tardio (16/12): na Câmara, o secretário Robinson Barreirinhas disse que a Receita vai considerar a boa-fé e apoiar quem não estiver pronto, e alertou para possível lentidão dos sistemas em janeiro e no início de fevereiro. Segundo o Agronews, ele também prometeu um ato conjunto sem multa para erro de boa-fé em 2027, ainda não publicado."
+   ],
+   "naoMudou": [
+    "CBS começa em 01/01/2027, com 10,5% de referência e 10,4% na nota em 2027 e 2028. PIS e Cofins acabam na mesma data.",
+    "Calendário de pagamento do Ato nº 15 continua igual: estimativa no último dia útil do mês seguinte e saldo depois. A primeira estimativa da CBS vence em 26/02/2027.",
+    "Lista definitiva do IPI: nenhum decreto localizado. Segue valendo só a lista prévia (64 produtos e 224 ex-tarifários).",
+    "PLP 321 (recicláveis e aviação) ainda aguarda sanção. Os PLPs 342 (produtor rural) e 45 (filantrópicas) seguem na Câmara, sem votação localizada.",
+    "Documentos fiscais: nenhuma nota técnica nova e nenhum adiamento localizados. A release 4 da NFS-e (Simples) segue prevista para 24/12.",
+    "SAP: nenhuma nota nova localizada desde as correções da rejeição 1279 (3865217 e 3864417). A última versão que localizamos da nota mestra 3561376 continua sendo a 83.",
+    "Split payment continua sem data de obrigatoriedade."
+   ],
+   "falta": [
+    "Resultado oficial do referendo no STF (12h de hoje) e julgamento do mérito das ADIs 8053 e 8071.",
+    "Decreto com a lista definitiva dos produtos com IPI em 2027. Faltam 14 dias para a virada.",
+    "Ato conjunto prometido sem multa para erro de boa-fé em 2027, e regra sobre multa e juros quando a estimativa for paga a menor.",
+    "Sanção, com possíveis vetos, do PLP 321/2026, e votação dos PLPs 342 e 45 na Câmara antes do recesso de 23/12.",
+    "Ato definitivo do cashback desconto e a volta dos totalizadores da DeRE.",
+    "Demais atos conjuntos anunciados para dezembro, como o do crédito presumido do produtor rural."
+   ],
+   "acoes": [
+    "Até domingo, 20/12: empresas do Simples que querem desistir do regime regular de IBS e CBS no 1º semestre de 2027 devem usar o Portal do Simples (card \"Opção pelo Regime Regular de IBS e CBS\") ou o Portal de Serviços da Receita, porque o Portal RTC está fora do ar.",
+    "Comércio exterior e SAP: conferir se os atos concessórios de drawback estão válidos e configurar a suspensão de CBS e IBS no drawback a partir de 01/01/2027. A dispensa de habilitação vale até 30/06/2027.",
+    "Exportadores que usam consignação: controlar o prazo de 360 dias (720 para joias e pedras) a partir do desembaraço, para que o retorno não pague CBS e IBS.",
+    "Empresas com bens do Reporto: antes de vender um bem com menos de cinco anos, pedir a autorização ou provisionar CBS e IBS com multa e juros.",
+    "TI e fiscal: preparar contingência para lentidão de emissão e consulta em janeiro e no início de fevereiro (filas, reprocessamento e monitoramento das rejeições).",
+    "Varejo e atendimento: orientar o cliente de que o cashback do CadÚnico depende do CPF na nota.",
+    "Estoque: fechar o plano do inventário de 31/12/2026.",
+    "SAP NF-e: quem aplicou a 3839777 deve manter a sequência 3865217 e depois 3864417 antes da virada."
+   ]
+  },
   {
    "data": "2026-12-17",
    "manchete": "O calendário de 2027 está de pé: em 16/12 o ministro Dias Toffoli negou o adiamento da CBS e do IBS, e o Imposto Seletivo virou lei (Lei nº 15.588). O Ato Conjunto RFB/CGIBS nº 15 criou o pagamento em duas etapas de janeiro a outubro de 2027: uma estimativa no mês seguinte e o acerto final depois.",
@@ -576,7 +615,7 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5% (Resolução do Senado nº 61), a EC 143/2026 (IPI) e a Lei nº 15.588, com o Imposto Seletivo de 2027. O Ato Conjunto nº 15 dividiu o pagamento de CBS e IBS em estimativa e saldo até outubro de 2027, e o STF negou em 16/12 o adiamento, decisão que o Plenário virtual vota até 18/12. Próximos prazos: desistência do regime regular no Simples em 20/12, NFS-e do Simples em 24/12 e inventário do estoque em 31/12."
+   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5% (Resolução do Senado nº 61), a EC 143/2026 (IPI) e a Lei nº 15.588, com o Imposto Seletivo de 2027. O Ato Conjunto nº 15 dividiu o pagamento de CBS e IBS em estimativa e saldo até outubro de 2027, e o STF formou maioria em 17/12 para manter o início da CBS e do IBS em 1º de janeiro. Próximos prazos: desistência do regime regular no Simples em 20/12, NFS-e do Simples em 24/12 e inventário do estoque em 31/12."
   },
   {
    "mes": "2027-01",
@@ -596,6 +635,60 @@
   }
  ],
  "atualizacoes": [
+  {
+   "data": "2026-12-17",
+   "orgao": "STF",
+   "tipo": "Julgamento",
+   "titulo": "STF forma maioria para manter CBS e IBS em 1º de janeiro de 2027",
+   "resumo": "No Plenário virtual, seis ministros confirmaram a decisão de Dias Toffoli que negou adiar a cobrança: o próprio relator, Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes e Edson Fachin. Não houve divergência até a noite de 17/12. A sessão termina às 12h de 18/12. É o referendo da liminar das ADIs 8053 (CNA, CNC e CNT) e 8071 (CNS); o mérito será julgado depois, sem data.",
+   "impacto": "alto",
+   "link": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
+  },
+  {
+   "data": "2026-12-17",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 17: drawback-suspensão sem habilitação até 30/06/2027",
+   "resumo": "Assinado em 15/12 e publicado na edição extra do DOU de 17/12, em vigor. Até 30/06/2027, a empresa no drawback na modalidade suspensão não precisa da habilitação prevista no regulamento da CBS (art. 161, § 4º, do Decreto 12.955) e no do IBS para suspender CBS e IBS. Basta ter ato concessório de drawback válido e dentro do prazo. Aprovado na 23ª Reunião Extraordinária do Conselho Superior do CGIBS (15/12).",
+   "impacto": "medio",
+   "link": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-dispensam-habilitacao-no-112519"
+  },
+  {
+   "data": "2026-12-17",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 16: prazo para retorno de bens exportados em consignação",
+   "resumo": "Assinado em 15/12 e publicado na edição extra do DOU de 17/12, em vigor. Para não haver CBS e IBS no retorno de bem exportado em consignação e não vendido, ele deve voltar em até 360 dias do desembaraço da exportação. Para pedras preciosas, semipreciosas e joias (posições 71.02, 71.03, 71.13, 71.14 e 71.16 da NCM), o prazo é de 720 dias, prorrogável. A declaração de importação do retorno precisa trazer os documentos que comprovem a hipótese.",
+   "impacto": "baixo",
+   "link": "https://atlaspublico.com.br/noticias/receita-federal-e-comite-gestor-do-ibs-fixam-prazo-de-360-112521"
+  },
+  {
+   "data": "2026-12-17",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 18: venda de bens do Reporto antes de cinco anos",
+   "resumo": "Assinado em 15/12 e publicado na edição extra do DOU de 17/12, em vigor. Quem transfere um bem comprado com o Reporto antes de cinco anos recolhe a CBS e o IBS suspensos, com multa e juros. A exceção é a venda a outro beneficiário do Reporto: com autorização prévia da Receita e do CGIBS, a suspensão continua e o comprador assume os tributos. Até 31/12/2027, se o CGIBS não responder, a autorização do IBS vale 10 dias úteis depois da decisão favorável sobre a CBS.",
+   "impacto": "baixo",
+   "link": "https://atlaspublico.com.br/noticias/receita-e-cgibs-definem-regras-para-transferir-bens-do-112520"
+  },
+  {
+   "data": "2026-12-16",
+   "orgao": "Receita Federal",
+   "tipo": "Comunicado",
+   "titulo": "Portal Tributação sobre o Consumo (RTC) fora do ar até 31/12",
+   "resumo": "O portal está indisponível enquanto a Receita prepara os sistemas para 2027. A opção pelo regime regular de IBS e CBS, o cancelamento de opções e a consulta ao histórico continuam pelo Portal do Simples Nacional (card \"Opção pelo Regime Regular de IBS e CBS\") e pelo Portal de Serviços da Receita (Negócios > Regimes de Tributação > Outros Regimes > Escolher Regime de Apuração IBS/CBS).",
+   "impacto": "medio",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel"
+  },
+  {
+   "data": "2026-12-16",
+   "orgao": "Receita Federal",
+   "tipo": "Declaração",
+   "titulo": "Barreirinhas na Câmara: boa-fé, apoio a quem atrasar e risco de lentidão em janeiro",
+   "resumo": "Em audiência na Comissão de Finanças e Tributação, o secretário disse que a Receita vai considerar a boa-fé e apoiar quem não se preparar a tempo. Alertou para possível lentidão nos sistemas em janeiro e no início de fevereiro; hoje são cerca de 40 bilhões de documentos por ano, e a estrutura foi preparada para cerca de 100 bilhões. Lembrou que quem não conseguir conferir o imposto dos fornecedores de janeiro pode acertar o saldo em março (Ato nº 15). Sobre o cashback do CadÚnico: 100% da CBS em água e luz, 20% no botijão e demais bens, com a primeira devolução em abril para compras de janeiro a março e CPF na nota. Segundo o Agronews, ele também prometeu ato conjunto sem multa para erro de boa-fé em 2027; a Agência Câmara não cita esse ponto.",
+   "impacto": "medio",
+   "link": "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria"
+  },
   {
    "data": "2026-12-16",
    "orgao": "Presidência",
@@ -1970,6 +2063,12 @@
    "tipo": "reuniao"
   },
   {
+   "data": "2026-12-16",
+   "titulo": "Portal RTC fora do ar até 31/12 (opção pelo regime regular segue por outros canais)",
+   "orgao": "Receita Federal",
+   "tipo": "publicacao"
+  },
+  {
    "data": "2026-12-17",
    "titulo": "STJ: reunião do Observatório da Reforma Tributária sobre o Consumo",
    "orgao": "STJ",
@@ -1982,8 +2081,20 @@
    "tipo": "reuniao"
   },
   {
+   "data": "2026-12-17",
+   "titulo": "STF forma maioria (6 votos) para manter a CBS e o IBS em 2027",
+   "orgao": "STF",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2026-12-17",
+   "titulo": "Atos Conjuntos nº 16, 17 e 18 no DOU (consignação, drawback e Reporto)",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
    "data": "2026-12-18",
-   "titulo": "STF: fim da votação virtual sobre o adiamento da CBS",
+   "titulo": "STF: fim da votação virtual sobre o adiamento da CBS (12h); maioria já formada",
    "orgao": "STF",
    "tipo": "reuniao"
   },
@@ -2176,6 +2287,12 @@
   {
    "data": "2027-06-30",
    "titulo": "CBS e IBS: saldo de abril e estimativa de maio",
+   "orgao": "RFB + CGIBS",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2027-06-30",
+   "titulo": "Fim da dispensa de habilitação no drawback-suspensão (Ato Conjunto nº 17)",
    "orgao": "RFB + CGIBS",
    "tipo": "prazo"
   },
@@ -2598,6 +2715,30 @@
    "tipo": "Acórdão",
    "status": "Em vigor (orientação provisória)",
    "resumo": "Como rever preços de contratos administrativos federais por causa da reforma. Não alcança concessões e PPPs."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 16/2026",
+   "data": "2026-12-15",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 17/12/2026)",
+   "resumo": "Prazo de 360 dias (720 para pedras preciosas e joias) para o retorno de bens exportados em consignação e não vendidos sem CBS e IBS."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 17/2026",
+   "data": "2026-12-15",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 17/12/2026); dispensa até 30/06/2027",
+   "resumo": "Dispensa a habilitação para suspender CBS e IBS no drawback-suspensão; basta ato concessório válido."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 18/2026",
+   "data": "2026-12-15",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 17/12/2026)",
+   "resumo": "Regras para transferir bens do Reporto antes de cinco anos: recolher CBS e IBS com acréscimos ou manter a suspensão na venda a outro beneficiário autorizado."
   }
  ],
  "notasTecnicas": [
@@ -2845,7 +2986,7 @@
    "quem": "Receita Federal",
    "prazo": "2027-01-01",
    "status": "Consulta pública encerrada em 14/12; aguarda decreto",
-   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A Fazenda diz que o decreto com a lista definitiva sai o quanto antes. Pela EC 143/2026, os produtos do Imposto Seletivo também mantêm o IPI até o IS produzir efeitos. Nenhum decreto localizado até a manhã de 17/12."
+   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A Fazenda diz que o decreto com a lista definitiva sai o quanto antes. Pela EC 143/2026, os produtos do Imposto Seletivo também mantêm o IPI até o IS produzir efeitos. Nenhum decreto localizado até a manhã de 18/12, a 14 dias da virada."
   },
   {
    "tema": "Rejeição de notas sem campos de IBS e CBS",
@@ -2865,8 +3006,8 @@
    "tema": "Referendo do STF sobre o adiamento da CBS",
    "quem": "STF",
    "prazo": "2026-12-18",
-   "status": "Liminares negadas em 16/12; Plenário virtual vota em 17 e 18/12",
-   "nota": "ADI 8053 (CNA, CNC e CNT) e ADI 8071 (Confederação Nacional de Serviços). O relator, Dias Toffoli, manteve o início em 01/01/2027. Os demais ministros votam das 11h de 17/12 até o fim de 18/12, segundo o JOTA. O mérito fica para depois, sem data. OAB e Fiesp defendem 2028, e a CNI, junho de 2027. O recesso do Judiciário começa em 20/12."
+   "status": "Maioria formada em 17/12 (6 votos a 0); sessão termina às 12h de 18/12",
+   "nota": "ADI 8053 (CNA, CNC e CNT) e ADI 8071 (Confederação Nacional de Serviços). Acompanharam o relator, Dias Toffoli, os ministros Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes e Edson Fachin. O resultado só fica oficial no fim da sessão. O mérito fica para depois, sem data. O recesso do Judiciário começa em 20/12."
   },
   {
    "tema": "Alíquotas do Imposto Seletivo a partir de 2028",
@@ -2887,7 +3028,7 @@
    "quem": "RFB + CGIBS",
    "prazo": "",
    "status": "Em andamento",
-   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026, entre eles o do crédito presumido do produtor rural. Os mais recentes são o nº 14 (serviços financeiros importados) e o nº 15 (prazo de pagamento), ambos na edição extra do DOU de 15/12."
+   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026, entre eles o do crédito presumido do produtor rural. Os mais recentes são os nº 16 (consignação), 17 (drawback) e 18 (Reporto), na edição extra do DOU de 17/12."
   },
   {
    "tema": "Limite para compensar tributos federais (LC 239/2026)",
@@ -2930,6 +3071,13 @@
    "prazo": "",
    "status": "Vale o comunicado de 14/12",
    "nota": "As regras para contas de luz, água, gás e telecom, com limite de R$ 37,00 por documento, valem de 01/01/2027 até a Receita publicar o ato normativo definitivo."
+  },
+  {
+   "tema": "Ato conjunto sem multa para erro de boa-fé em 2027",
+   "quem": "RFB + CGIBS",
+   "prazo": "",
+   "status": "Anunciado, sem ato publicado",
+   "nota": "Segundo o Agronews (16/12), o secretário Robinson Barreirinhas disse que não haverá multa para quem errar de boa-fé em 2027 e que o texto, já discutido com o Comitê Gestor, será um ato nacional. Hoje vale o PNCT (Ato Conjunto nº 9), que afasta penalidade em obrigações acessórias quando há interpretação de boa-fé com fundamento técnico."
   }
  ],
  "orgaos": [
