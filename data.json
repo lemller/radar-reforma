@@ -1,45 +1,42 @@
 {
  "atualizado": "2026-12-21",
  "marco": {
-  "data": "2027-01-01",
-  "rotulo": "para a CBS começar a ser cobrada e o PIS/Cofins acabar (data oficial; acordo levado ao STF propõe 01/03/2027)"
+  "data": "2027-03-01",
+  "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12; falta o referendo do Plenário do STF)"
  },
  "boletins": [
   {
    "data": "2026-12-21",
-   "manchete": "O acordo que leva a cobrança de CBS, IBS e Imposto Seletivo para 01/03/2027 já está no STF: a AGU protocolou o pedido na noite de 19/12 e quer decisão até 31/12. Nenhuma homologação foi localizada até a manhã de hoje; a data oficial continua 01/01/2027.",
+   "manchete": "O ministro Dias Toffoli homologou hoje (21/12) o acordo que adia para 01/03/2027 a cobrança da CBS, do IBS e do Imposto Seletivo. A decisão vale desde já para todos, mas ainda passa por referendo do Plenário do STF em sessão virtual extraordinária.",
    "mudou": [
-    "Protocolo confirmado: a AGU apresentou o acordo nas ADIs 8053 e 8071 no sábado (19/12), e o processo foi para decisão no domingo (20/12). Ontem as fontes ainda divergiam sobre isso.",
-    "O que a AGU pede: decisão individual, ainda no recesso e antes de 01/01, com análise dos demais ministros depois. As fontes divergem sobre quem decide: Dias Toffoli (relator) ou Edson Fachin (presidente, no plantão).",
-    "Contas do acordo: jan–fev renderiam de R$ 14,4 bi a R$ 16,9 bi a mais. Com repasses menores a dois fundos de compensação (R$ 5,6 bi no do IPI/Imposto Seletivo e R$ 4,6 bi no do ICMS), a perda cai. A Revista Fórum fala em R$ 8,8 bi a R$ 11,3 bi líquidos. São números preliminares.",
-    "Justiça Federal de SP: liminar de 16/12 suspende a CBS por 90 dias, contados de 11/12, para uma única empresa de confecções. É decisão provisória, anterior ao resultado final do STF, e não vale para outras empresas.",
-    "CFC e Fenacon defenderam o início em 01/03/2027, depois de analisar mais de 750 dúvidas de contadores.",
-    "Registro tardio: o ADI RFB nº 10 (DOU de 16/12) confirma que empresa do Simples que apura a CBS pelo regime regular tem direito ao crédito presumido do art. 381 da LC 214 (estoque de abertura).",
-    "Registro tardio: o Ato Técnico Conjunto nº 16 (edição extra do DOU de 17/12) aprovou a NT 2025.002 v1.61 da NF-e e da NFC-e, que já estava no portal desde 09/12."
+    "STF: Toffoli, relator das ADIs 8053 e 8071, homologou o acordo da AGU, Fazenda, CGIBS e confederações. A decisão tem efeito imediato e alcance geral, mas foi tomada 'ad referendum' do Plenário.",
+    "Nova data: CBS, alíquotas novas do IBS (0,1%) e Imposto Seletivo passam a ser cobrados em 01/03/2027. O adiamento é descrito como excepcional, único e improrrogável.",
+    "Janeiro e fevereiro de 2027: seguem as regras de 31/12/2026. PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam como hoje até 28/02/2027.",
+    "Imposto Seletivo: deixa de começar em 02/02/2027 (Lei nº 15.588) e passa para 01/03/2027.",
+    "Toffoli mandou ajustar o Orçamento de 2027 (LOA) ao adiamento. A imprensa fala em perda de até R$ 16,9 bi, número que não aparece na decisão.",
+    "Receita Federal e Comitê Gestor devem publicar orientações e normas complementares para aplicar o acordo. Nenhum ato desse tipo foi localizado até a tarde de hoje."
    ],
    "naoMudou": [
-    "A CBS começa em 01/01/2027 e o Imposto Seletivo em 02/02/2027 enquanto o STF não homologar o acordo. Há manchetes que tratam o adiamento como certo; ele ainda não vale.",
-    "Alíquotas: CBS de referência de 10,5% (10,4% na nota em 2027 e 2028) e IBS de 0,1%.",
-    "Calendário do Ato Conjunto nº 15: estimativa da CBS de janeiro em 26/02 e saldo em 31/03.",
-    "A minuta do acordo divulgada pela imprensa não trata de documentos fiscais nem de créditos. Sem novo ato, seguem as regras atuais de emissão.",
-    "Lista definitiva do IPI: nenhum decreto localizado. PLPs 342 (produtor rural) e 45 (filantrópicas): nenhuma votação na Câmara localizada.",
+    "Alíquotas: CBS de referência de 10,5% (Resolução do Senado nº 61) e IBS de 0,1%. O acordo só muda a data.",
+    "As ADIs 8053 e 8071 continuam no STF: a homologação não decide o mérito.",
+    "A cobrança não fica suspensa: em jan–fev pagam-se os tributos de hoje. 2027 segue como ano de orientação e regularização, sem dispensar o pagamento.",
+    "Os atos de documentos fiscais (Atos Conjuntos nº 4, 7 e 12) não foram alterados até agora. Ficam valendo as datas de emissão já publicadas até sair ato novo.",
+    "Lista definitiva do IPI: nenhum decreto localizado. PLPs 342 e 45: sem votação na Câmara.",
     "NFS-e do Simples (release 4 da NT 009) segue prevista para 24/12."
    ],
    "falta": [
-    "Decisão do STF, a 11 dias da virada. Parte dos especialistas acha que mudar prazo da Constituição exigiria o Congresso; outra parte considera a homologação possível.",
-    "Se homologado: orientação sobre DeRE, campos das notas em jan–fev, cashback, data-base do estoque, pedido de uso de créditos de PIS/Cofins (PUC) e calendário do Ato nº 15.",
-    "Decreto com a lista definitiva do IPI de 2027.",
-    "Cronograma de homologação e produção da NT 2026.013 (Imposto Seletivo): o portal da NF-e não abriu nesta leitura.",
-    "Ato sem multa para erro de boa-fé, ato definitivo do cashback e lista das empresas de aviação regional."
+    "Referendo do Plenário: a imprensa informa sessão virtual extraordinária de 21/12 (18h) a 22/12 (18h). Tributaristas dizem que o adiamento ainda pode ser questionado.",
+    "Ato da Receita e do CGIBS com as regras de jan–fev: DeRE, campos de IBS e CBS nas notas, cashback das contas de consumo, data-base do estoque de abertura e novo calendário de estimativa e saldo da CBS (o Ato nº 15 ainda fala em 26/02 e 31/03).",
+    "Ajuste da LOA de 2027 e dos repasses aos fundos de compensação.",
+    "Decreto da lista definitiva do IPI, ato sem multa para erro de boa-fé e ato definitivo do cashback."
    ],
    "acoes": [
-    "Projeto: mantenha o go-live de 01/01 e o plano B de 01/03 prontos. Marque um ponto de decisão diário até 31/12, com responsável definido, e combine o que fazer se a decisão sair na véspera.",
-    "SAP: não transporte para produção mudança de data com base em notícia. Deixe validades de CBS/IBS, desativação de PIS/Cofins e IPI zero (TAXBRA/TAXBRJ, J1BTAX, FV11) testadas nos dois cenários.",
-    "Fiscal: teste a emissão de notas em janeiro nos dois cenários, com CBS cheia e com PIS/Cofins ativos.",
-    "Simples: o prazo para desistir do regime regular no 1º semestre terminou ontem (20/12). Quem ficou nele deve levantar o estoque de abertura para o crédito presumido (ADI nº 10).",
-    "Prestadores do Simples: prepare o teste da NFS-e nacional para 24/12, véspera de feriado. Produção e testes estão previstos para o mesmo dia.",
-    "Jurídico: quem pensa em ação própria sobre a noventena deve pesar o 7 a 3 do STF, ainda provisório, e o acordo pendente.",
-    "Estoque: mantenha o inventário de 31/12/2026 com memória de cálculo por item."
+    "Projeto: ative o plano B. A virada de CBS/IBS/IS passa a ser 01/03/2027; em 01/01 o sistema deve continuar calculando PIS, Cofins e IPI. Acompanhe o referendo até 22/12 antes de congelar o transporte.",
+    "SAP: ajuste as datas de início de validade de CBS/IBS/IS e da desativação de PIS/Cofins e IPI zero (TAXBRA/TAXBRJ, J1BTAX, FV11) para 01/03/2027. Faça a mudança por parâmetro, não por notícia: confirme o referendo e o ato da Receita antes de transportar para produção.",
+    "Fiscal: mantenha a emissão de notas com os campos de IBS e CBS conforme os atos vigentes e aguarde a orientação da Receita e do CGIBS para jan–fev. Revise preços e contratos que previam a troca em janeiro.",
+    "Tesouraria: refaça o fluxo de caixa de jan–fev com PIS, Cofins e IPI e tire a estimativa da CBS de 26/02 até sair novo calendário.",
+    "Estoque: mantenha o inventário de 31/12/2026 com memória de cálculo; a data-base do estoque de abertura ainda não foi revista.",
+    "Prestadores do Simples: o teste da NFS-e nacional segue para 24/12."
    ]
   },
   {
@@ -725,19 +722,19 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5% (Resolução do Senado nº 61), a Lei nº 15.588 (Imposto Seletivo), o Ato Conjunto nº 15 e a LC 242/2026. Em 18/12, o STF manteve por 7 a 3 o início em 1º de janeiro; em 19/12, a AGU protocolou o acordo que leva a cobrança a 01/03/2027 e pediu decisão até 31/12. Próximos prazos: NFS-e do Simples em 24/12 e inventário do estoque em 31/12."
+   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), o Ato Conjunto nº 15 e a LC 242/2026. Em 18/12 o STF manteve 1º de janeiro, mas em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027, com referendo do Plenário até 22/12. Faltam as orientações da Receita e do CGIBS para jan–fev."
   },
   {
    "mes": "2027-01",
-   "resumo": "Pela data oficial, a CBS passa a ser cobrada com 10,5% de referência (10,4% em 2027 e 2028), PIS e Cofins acabam e o IPI vai a zero, exceto na Zona Franca e nos produtos do Imposto Seletivo. Se o STF homologar o acordo, janeiro vira mês de teste e PIS, Cofins, IPI e IOF-Seguros seguem até 28/02. Também estão marcados o cashback nas contas de consumo, o CNPJ técnico, NFGas e NFAg, a DeRE de dezembro em 15/01 e o 1º grupo de eventos da NT 2026.011 em 18/01."
+   "resumo": "Com o acordo homologado no STF, janeiro segue as regras de 2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam e a CBS ainda não é cobrada. Estão marcados NFGas e NFAg, o CNPJ técnico, a DeRE de dezembro em 15/01 e o 1º grupo de eventos da NT 2026.011 em 18/01. O cashback e outras datas ligadas à CBS dependem de orientação da Receita."
   },
   {
    "mes": "2027-02",
-   "resumo": "O Imposto Seletivo começa a ser cobrado em 02/02, pela Lei nº 15.588. A primeira estimativa da CBS, referente a janeiro, vence em 26/02. Em 01/02 entram a nova API do PGDAS-D e a homologação da regra NB01-30 do valor líquido. A DeRE de janeiro, com os novos leiautes, vence em 15/02."
+   "resumo": "Último mês de PIS, Cofins, IPI e IOF-Seguros nas regras atuais (até 28/02). O Imposto Seletivo não começa mais em 02/02. A estimativa da CBS de 26/02 prevista no Ato nº 15 deve ser revista. Em 01/02 entram a nova API do PGDAS-D e a homologação da regra NB01-30, e a DeRE de janeiro vence em 15/02."
   },
   {
    "mes": "2027-03",
-   "resumo": "Se o STF homologar o acordo, 01/03 passa a ser o início da cobrança de CBS, IBS e Imposto Seletivo. Pelo calendário oficial, em 31/03 vencem o saldo da CBS de janeiro e a estimativa de fevereiro. Em 01/03 passam a valer a NFS-e de plataformas e do subitem 16.01, o BP-e, a NF-e ABI e as regras do Simples, e a regra NB01-30 entra em produção. Em 20/03 vence a primeira Dirbi com os 38 novos benefícios."
+   "resumo": "Em 01/03 começa a cobrança de CBS, IBS (0,1%) e Imposto Seletivo, pelo acordo homologado no STF. No mesmo dia passam a valer a NFS-e de plataformas e do subitem 16.01, o BP-e, a NF-e ABI e as regras do Simples, e a regra NB01-30 entra em produção. O calendário de pagamento da CBS do Ato nº 15 (31/03) deve ser revisto. Em 20/03 vence a primeira Dirbi com os 38 novos benefícios."
   },
   {
    "mes": "2027-04",
@@ -1977,6 +1974,33 @@
    "resumo": "Registro tardio. A IN troca o anexo da IN 2.198/2024 e inclui os itens 174 a 211 na Dirbi, obrigatórios a partir do período de janeiro de 2027. Cada item passa a ter período inicial e final de preenchimento. A primeira entrega com os novos itens vence em 20/03/2027.",
    "impacto": "medio",
    "link": "https://mrsadvogados.com/dirbi-in-rfb-no-2-353-2026-inclui-38-novos-beneficios-a-declarar-a-partir-de-2027/"
+  },
+  {
+   "data": "2026-12-21",
+   "orgao": "STF",
+   "tipo": "Decisão",
+   "titulo": "Toffoli homologa o acordo e adia CBS, IBS e Imposto Seletivo para 01/03/2027",
+   "resumo": "Nas ADIs 8053 e 8071, o relator Dias Toffoli homologou o acordo apresentado pela AGU em 19/12. A cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo passa a 01/03/2027, e em jan–fev seguem as regras de 31/12/2026 (PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS). O adiamento é excepcional, único e improrrogável. A decisão tem efeito imediato e geral, mas depende de referendo do Plenário. Toffoli também mandou ajustar a LOA de 2027. Uma das fontes fala em homologação parcial; as demais descrevem homologação integral.",
+   "impacto": "alto",
+   "link": "https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/"
+  },
+  {
+   "data": "2026-12-21",
+   "orgao": "STF",
+   "tipo": "Julgamento",
+   "titulo": "Plenário analisa a homologação em sessão virtual extraordinária até 22/12",
+   "resumo": "Segundo a imprensa, a sessão virtual para referendar a decisão de Toffoli vai de 18h de 21/12 a 18h de 22/12. Até o referendo, a homologação já produz efeitos. Tributaristas apontam que o adiamento ainda pode ser contestado, porque a data de 2027 está na Constituição.",
+   "impacto": "alto",
+   "link": "https://bpmoney.com.br/economia/toffoli-adia-cobranca-cbs-ibs-reforma-tributaria-marco-2027/"
+  },
+  {
+   "data": "2026-12-21",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Pendência",
+   "titulo": "Receita e Comitê Gestor ainda precisam orientar sobre jan–fev de 2027",
+   "resumo": "A decisão do STF prevê que a Receita Federal e o CGIBS ajustem sistemas e publiquem normas complementares para aplicar o acordo. Até a tarde de 21/12 não foi localizado ato novo sobre DeRE, campos das notas, cashback ou o calendário do Ato Conjunto nº 15.",
+   "impacto": "alto",
+   "link": "https://www.canalrural.com.br/economia/stf-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-1o-de-marco-de-2027/"
   }
  ],
  "eventos": [
@@ -2461,6 +2485,12 @@
    "tipo": "prazo"
   },
   {
+   "data": "2026-12-22",
+   "titulo": "Fim da sessão virtual do STF que referenda a homologação do acordo (18h)",
+   "orgao": "STF",
+   "tipo": "reuniao"
+  },
+  {
    "data": "2026-12-23",
    "titulo": "Início do recesso parlamentar",
    "orgao": "Congresso",
@@ -2485,18 +2515,6 @@
    "tipo": "prazo"
   },
   {
-   "data": "2026-12-31",
-   "titulo": "Data-limite pedida pela AGU para o STF decidir sobre o acordo",
-   "orgao": "STF",
-   "tipo": "prazo"
-  },
-  {
-   "data": "2027-01-01",
-   "titulo": "CBS cobrada; PIS/Cofins extintos; IPI zero (exceto ZFM e produtos do IS) — data oficial; acordo no STF propõe 01/03",
-   "orgao": "Lei",
-   "tipo": "vigencia"
-  },
-  {
    "data": "2027-01-01",
    "titulo": "NFGas e NFAg obrigatórias; DeRE 3ª fase",
    "orgao": "RFB + CGIBS",
@@ -2504,7 +2522,7 @@
   },
   {
    "data": "2027-01-01",
-   "titulo": "Cashback desconto da CBS nas contas de luz, água, gás e telecom",
+   "titulo": "Cashback desconto da CBS nas contas de consumo (data do comunicado de 14/12; a CBS agora começa em 01/03)",
    "orgao": "Receita Federal",
    "tipo": "vigencia"
   },
@@ -2563,12 +2581,6 @@
    "tipo": "vigencia"
   },
   {
-   "data": "2027-02-02",
-   "titulo": "Imposto Seletivo começa a ser cobrado (Lei nº 15.588) — data oficial; acordo no STF propõe 01/03",
-   "orgao": "Presidência",
-   "tipo": "vigencia"
-  },
-  {
    "data": "2027-02-12",
    "titulo": "Fim do prazo da MP 1.399 (conteúdo já está na Lei nº 15.588)",
    "orgao": "Congresso",
@@ -2582,8 +2594,14 @@
   },
   {
    "data": "2027-02-26",
-   "titulo": "CBS de janeiro: estimativa (primeiro pagamento da CBS)",
+   "titulo": "CBS de janeiro: estimativa pelo Ato nº 15 (deve ser revista com o adiamento para 01/03)",
    "orgao": "RFB + CGIBS",
+   "tipo": "prazo"
+  },
+  {
+   "data": "2027-02-28",
+   "titulo": "Último dia de PIS, Cofins, IPI e IOF-Seguros nas regras de 2026",
+   "orgao": "STF",
    "tipo": "prazo"
   },
   {
@@ -2600,7 +2618,7 @@
   },
   {
    "data": "2027-03-01",
-   "titulo": "Se o STF homologar o acordo: início da cobrança de CBS, IBS (0,1%) e Imposto Seletivo; PIS, Cofins, IPI e IOF-Seguros até 28/02",
+   "titulo": "Início da cobrança de CBS, IBS (0,1%) e Imposto Seletivo; fim de PIS/Cofins e IPI zero (acordo homologado no STF; falta referendo)",
    "orgao": "STF",
    "tipo": "vigencia"
   },
@@ -2624,7 +2642,7 @@
   },
   {
    "data": "2027-03-31",
-   "titulo": "CBS: saldo de janeiro e estimativa de fevereiro",
+   "titulo": "CBS: saldo de janeiro e estimativa de fevereiro pelo Ato nº 15 (deve ser revisto com o adiamento)",
    "orgao": "RFB + CGIBS",
    "tipo": "prazo"
   },
@@ -3047,7 +3065,7 @@
    "data": "2026-12-15",
    "orgao": "Presidência",
    "tipo": "Lei",
-   "status": "Em vigor (DOU de 16/12/2026); Imposto Seletivo a partir de 02/02/2027, ou 01/03/2027 se o STF homologar o acordo",
+   "status": "Em vigor (DOU de 16/12/2026); Imposto Seletivo passa a ser cobrado em 01/03/2027 pela homologação do acordo no STF",
    "resumo": "Fixa as alíquotas e regras do Imposto Seletivo de 2027. Também cria a Cide-Digital e muda outros tributos federais."
   },
   {
@@ -3151,7 +3169,7 @@
    "data": "2026-12-19",
    "orgao": "Presidência / MF",
    "tipo": "Acordo judicial",
-   "status": "Protocolado no STF em 19/12; aguarda homologação (cláusula 10.1)",
+   "status": "Homologado por Dias Toffoli em 21/12/2026, com efeito imediato; aguarda referendo do Plenário",
    "resumo": "Adia para 01/03/2027 o início da cobrança de CBS, IBS e Imposto Seletivo e mantém PIS, Cofins, IPI e IOF-Seguros até 28/02/2027. Assinado por CNI, CNA, CNC e CNT, União (AGU) e CGIBS."
   },
   {
@@ -3424,18 +3442,25 @@
  ],
  "pendencias": [
   {
-   "tema": "Homologação do acordo que adia a cobrança para 01/03/2027",
+   "tema": "Referendo do Plenário à homologação do acordo (cobrança em 01/03/2027)",
    "quem": "STF",
-   "prazo": "2026-12-31",
-   "status": "Protocolado em 19/12; aguarda decisão",
-   "nota": "A AGU pede decisão individual antes de 01/01/2027. As fontes divergem se decide Dias Toffoli (relator) ou Edson Fachin (presidente, no plantão de 20/12 a 06/01). Nenhuma homologação localizada até a manhã de 21/12. Sem ela, a CBS começa em 01/01/2027. A minuta divulgada não trata de documentos fiscais nem de créditos; faltaria orientação sobre DeRE, campos das notas, cashback e Ato nº 15 em janeiro e fevereiro."
+   "prazo": "2026-12-22",
+   "status": "Homologado por Toffoli em 21/12; aguarda referendo",
+   "nota": "A homologação já vale para todos. A imprensa informa sessão virtual extraordinária de 21/12 (18h) a 22/12 (18h). Tributaristas dizem que o adiamento ainda pode ser questionado."
+  },
+  {
+   "tema": "Orientações de Receita e CGIBS para jan–fev de 2027",
+   "quem": "RFB + CGIBS",
+   "prazo": "2027-01-01",
+   "status": "Aguardando ato",
+   "nota": "Com o adiamento, falta dizer como ficam a DeRE, os campos de IBS e CBS nas notas, o cashback das contas de consumo, a data-base do estoque de abertura e o calendário de estimativa e saldo da CBS do Ato Conjunto nº 15."
   },
   {
    "tema": "Lista definitiva dos produtos com IPI em 2027",
    "quem": "Receita Federal",
-   "prazo": "2027-01-01",
+   "prazo": "2027-03-01",
    "status": "Consulta pública encerrada em 14/12; aguarda decreto",
-   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. A Fazenda diz que o decreto com a lista definitiva sai o quanto antes. Pela EC 143/2026, os produtos do Imposto Seletivo também mantêm o IPI até o IS produzir efeitos. Nenhum decreto localizado até a manhã de 21/12. Se o acordo for homologado, o IPI segue como hoje até 28/02/2027."
+   "nota": "Lista prévia com 64 produtos e 224 ex-tarifários. Pela EC 143/2026, os produtos do Imposto Seletivo mantêm o IPI até o IS produzir efeitos. Com a homologação do acordo, o IPI segue como hoje até 28/02/2027. Nenhum decreto localizado até 21/12."
   },
   {
    "tema": "Rejeição de notas sem campos de IBS e CBS",
@@ -3518,8 +3543,8 @@
    "tema": "Mérito das ADIs 8053 e 8071 (adiamento da CBS e do IBS)",
    "quem": "STF",
    "prazo": "",
-   "status": "Liminares negadas (7 a 3); acordo protocolado em 19/12",
-   "nota": "Em 18/12 o Plenário manteve o cronograma. Em 19/12, Fazenda, AGU, CGIBS e confederações anunciaram acordo para levar a cobrança a 01/03/2027, que depende de homologação. Pelo acordo, as signatárias não reiteram o pedido de suspensão geral enquanto ele for cumprido. O mérito segue sem data."
+   "status": "Acordo homologado em 21/12; mérito sem data",
+   "nota": "Em 18/12 o Plenário negou as liminares (7 a 3). Em 21/12, Toffoli homologou o acordo que leva a cobrança a 01/03/2027. Pelo acordo, as signatárias não reiteram o pedido de suspensão enquanto ele for cumprido. O mérito das ações segue sem data."
   },
   {
    "tema": "Teto do Simples Nacional (PLP 108/2021)",
@@ -3527,6 +3552,13 @@
    "prazo": "",
    "status": "Votação adiada para 2027",
    "nota": "O substitutivo levaria o teto a R$ 7 milhões até 2029. Governo, estados e municípios são contra mudar os limites agora. Em 2027, valem os limites atuais."
+  },
+  {
+   "tema": "Ajuste do Orçamento de 2027 ao adiamento",
+   "quem": "Presidência / MF",
+   "prazo": "",
+   "status": "Determinado pelo STF",
+   "nota": "Toffoli mandou adequar a LOA de 2027. A imprensa estima perda de até R$ 16,9 bi, com repasses menores aos fundos de compensação; os números são preliminares."
   }
  ],
  "orgaos": [
