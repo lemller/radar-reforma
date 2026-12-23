@@ -1,10 +1,40 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
  },
  "boletins": [
+  {
+   "data": "2026-12-23",
+   "manchete": "Dia sem ato novo. O adiamento da cobrança de CBS, IBS e Imposto Seletivo para 01/03/2027 continua valendo enquanto o STF não marca o julgamento presencial. O Congresso entrou em recesso sem votar os PLPs 342 e 45, que ficam para fevereiro.",
+   "mudou": [
+    "Câmara: com o recesso parlamentar a partir de hoje (23/12), o PLP 342/2026 (adiamento de IBS e CBS na venda de produtos agropecuários in natura) só deve ser votado a partir de fevereiro de 2027, segundo reportagem de 22/12. O PLP 45/2026 (créditos das filantrópicas) também segue parado na Câmara.",
+    "STF: a imprensa detalhou os motivos do destaque de Flávio Dino. Ele aponta insegurança jurídica, porque o Plenário mudou de posição três dias depois de manter 01/01 (7 a 3), e o fato de o Congresso não ter participado do acordo. Com o destaque, o placar volta a zero no plenário físico.",
+    "Impacto fiscal do adiamento: o Jornal de Brasília fala em R$ 8,8 bi a R$ 11,3 bi em 2027; reportagens anteriores citavam até R$ 16,9 bi. As estimativas divergem e não são oficiais."
+   ],
+   "naoMudou": [
+    "A decisão de Toffoli segue em vigor: CBS, IBS (0,1%) e Imposto Seletivo começam a ser cobrados em 01/03/2027. Em jan–fev continuam PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS.",
+    "O julgamento presencial não tem data. Cabe a Edson Fachin marcar; a expectativa é depois do recesso do Judiciário (fevereiro), mas não há pauta.",
+    "Nenhum ato novo da Receita ou do CGIBS para jan–fev foi localizado. Os Atos Conjuntos nº 4, 7, 12 e 15 seguem sem alteração.",
+    "Lista definitiva do IPI: nenhum decreto localizado. NT 2025.002 segue na v1.61.",
+    "NFS-e do Simples (release 4 da NT 009) segue prevista para amanhã, 24/12, sem aviso de adiamento."
+   ],
+   "falta": [
+    "Data do julgamento no plenário físico do STF e o resultado: o Plenário pode confirmar ou derrubar a homologação.",
+    "Ato da Receita e do CGIBS com as regras de jan–fev: DeRE, campos de IBS e CBS nas notas, cashback, data-base do estoque de abertura e novo calendário de estimativa e saldo da CBS (o Ato nº 15 ainda fala em 26/02 e 31/03).",
+    "Votação dos PLPs 342 e 45 na Câmara (fevereiro, no mínimo).",
+    "Decreto da lista definitiva do IPI, ato sem multa para erro de boa-fé, ato definitivo do cashback e ajuste da LOA de 2027."
+   ],
+   "acoes": [
+    "Projeto: mantenha o plano de virada em 01/03/2027 e o plano B de 01/01 documentado e reversível. Faltam 8 dias para a virada do ano: congele o que for possível e defina quem decide se surgir ato novo no recesso.",
+    "SAP: deixe pronta a mudança de datas de validade (CBS/IBS/IS, PIS/Cofins, IPI) em TAXBRA/TAXBRJ, J1BTAX e FV11, parametrizada para voltar atrás sem desenvolvimento.",
+    "Fiscal: em janeiro, apure PIS, Cofins e IPI normalmente e continue informando IBS e CBS nas notas. Registre a decisão e a fonte legal usada.",
+    "Agro: não conte com o diferimento do PLP 342 em 01/01 nem em 01/03; ele ainda depende da Câmara e de sanção.",
+    "Estoque: prepare o inventário de 31/12/2026 com memória de cálculo.",
+    "Prestadores do Simples: acompanhe a release 4 da NFS-e nacional em 24/12 e teste a emissão logo depois."
+   ]
+  },
   {
    "data": "2026-12-22",
    "manchete": "O ministro Flávio Dino pediu destaque e tirou do plenário virtual o referendo do acordo que adia a cobrança de CBS, IBS e Imposto Seletivo para 01/03/2027. O placar estava 3 a 0 a favor. O adiamento continua valendo: a decisão de Toffoli segue em vigor até o julgamento no plenário físico, ainda sem data.",
@@ -754,7 +784,7 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), o Ato Conjunto nº 15 e a LC 242/2026. Em 18/12 o STF manteve 1º de janeiro, mas em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; no mesmo dia, Dino pediu destaque e o referendo foi para o plenário físico, sem suspender o adiamento. Faltam as orientações da Receita e do CGIBS para jan–fev."
+   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), o Ato Conjunto nº 15 e a LC 242/2026. Em 18/12 o STF manteve 1º de janeiro, mas em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; Dino pediu destaque e o referendo foi para o plenário físico, sem suspender o adiamento. O Congresso entrou em recesso em 23/12 sem votar os PLPs 342 e 45, e faltam as orientações da Receita e do CGIBS para jan–fev."
   },
   {
    "mes": "2027-01",
@@ -774,6 +804,24 @@
   }
  ],
  "atualizacoes": [
+  {
+   "data": "2026-12-22",
+   "orgao": "Câmara",
+   "tipo": "Tramitação",
+   "titulo": "PLP 342 (diferimento no agro) fica para depois do recesso",
+   "resumo": "Aprovado no Senado em 16/12 (48 a 8), o PLP 342/2026 permite adiar o IBS e a CBS na venda de produtos agropecuários in natura para etapa seguinte da cadeia. Não é isenção nem redução de alíquota. Com o recesso a partir de 23/12, a votação na Câmara só deve ocorrer a partir de fevereiro de 2027. O PLP 45/2026 (filantrópicas) também aguarda a Câmara.",
+   "impacto": "medio",
+   "link": "https://www.campograndenews.com.br/economia/projeto-pode-evitar-que-produtor-pague-imposto-antes-de-receber-pela-safra"
+  },
+  {
+   "data": "2026-12-22",
+   "orgao": "STF",
+   "tipo": "Análise",
+   "titulo": "Destaque de Dino: motivos e efeito sobre o adiamento",
+   "resumo": "Reportagens de 22/12 explicam que Dino questiona a insegurança jurídica de mudar a posição do Plenário três dias depois do 7 a 3 de 18/12 e a falta de participação do Congresso no acordo. O placar de 3 a 0 é zerado e o caso recomeça no plenário físico, sem data. Até lá, vale a homologação de Toffoli e a cobrança em 01/03/2027. O Jornal de Brasília estima impacto fiscal de R$ 8,8 bi a R$ 11,3 bi em 2027; outras fontes falavam em até R$ 16,9 bi.",
+   "impacto": "medio",
+   "link": "https://www.congressoemfoco.com.br/noticia/132712/dino-leva-adiamento-da-reforma-tributaria-ao-plenario-fisico-do-stf"
+  },
   {
    "data": "2026-12-21",
    "orgao": "STF",
@@ -3490,7 +3538,7 @@
    "quem": "STF",
    "prazo": "",
    "status": "Homologado por Toffoli; destaque de Dino levou o caso ao plenário físico",
-   "nota": "Em 21/12, com placar de 3 a 0 pela confirmação, Flávio Dino pediu destaque. A homologação segue valendo até o julgamento presencial, cuja data será marcada por Edson Fachin (parte da imprensa fala em fevereiro)."
+   "nota": "Em 21/12, com placar de 3 a 0 pela confirmação, Flávio Dino pediu destaque, citando insegurança jurídica e a ausência do Congresso no acordo. O placar volta a zero. A homologação segue valendo até o julgamento presencial, que Edson Fachin ainda não pautou (expectativa de fevereiro)."
   },
   {
    "tema": "Orientações de Receita e CGIBS para jan–fev de 2027",
@@ -3552,8 +3600,8 @@
    "tema": "Mudanças na LC 214 para produtor rural e filantrópicas (PLPs 342 e 45)",
    "quem": "Câmara",
    "prazo": "",
-   "status": "Aprovados no Senado em 16/12",
-   "nota": "O PLP 342 permite adiar IBS e CBS na venda de produtos in natura. O PLP 45 mantém os créditos das entidades filantrópicas. Nenhuma votação na Câmara localizada até a manhã de 21/12; o recesso parlamentar começa em 23/12. O ministro da Fazenda é contra e fala em alíquota até 0,5 ponto maior."
+   "status": "Aprovados no Senado em 16/12; Câmara só em 2027",
+   "nota": "O PLP 342 permite adiar IBS e CBS na venda de produtos in natura. O PLP 45 mantém os créditos das entidades filantrópicas. A Câmara não votou antes do recesso (23/12); a votação deve ficar para fevereiro de 2027. O ministro da Fazenda é contra e fala em alíquota até 0,5 ponto maior."
   },
   {
    "tema": "Multa e juros sobre a estimativa paga a menor",
@@ -3602,7 +3650,7 @@
    "quem": "Presidência / MF",
    "prazo": "",
    "status": "Determinado pelo STF",
-   "nota": "Toffoli mandou adequar a LOA de 2027. A imprensa estima perda de até R$ 16,9 bi, com repasses menores aos fundos de compensação; os números são preliminares."
+   "nota": "Toffoli mandou adequar a LOA de 2027, aprovada pelo Congresso em 17/12 e enviada à sanção. As estimativas de perda variam: R$ 8,8 bi a R$ 11,3 bi (Jornal de Brasília) ou até R$ 16,9 bi (reportagens anteriores), com repasses menores aos fundos de compensação. Nenhum número oficial."
   }
  ],
  "orgaos": [
