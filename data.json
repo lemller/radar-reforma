@@ -1,10 +1,43 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
  },
  "boletins": [
+  {
+   "data": "2026-12-24",
+   "manchete": "Sem ato novo na véspera de Natal. O radar passa a registrar os Atos Conjuntos RFB/CGIBS nº 19 a 23, publicados em edição extra do DOU de 21/12, com regras para importação, imóveis, carro para PcD e seguros. O adiamento da cobrança para 01/03/2027 segue valendo.",
+   "mudou": [
+    "Ato Conjunto nº 19 (registro tardio): taxas de fiscalização e de serviços cobradas até a liberação da mercadoria, como defesa agropecuária, conformidade e metrologia, entram na base da CBS e do IBS na importação. Informar em campo próprio da Duimp ou da DIR. Vale desde a publicação.",
+    "Ato Conjunto nº 20: na incorporação e no loteamento, cada empreendimento é um centro de custo (CIB-Obra); a alocação de créditos vai na NF-e ABI (modelo 77). Sem crédito sobre as contrapartidas do redutor de ajuste.",
+    "Ato Conjunto nº 21: regras para recalcular CBS e IBS na venda de imóveis quando o redutor de ajuste inicial foi estimado.",
+    "Ato Conjunto nº 22: laudo e autorização eletrônica (válida por 270 dias) para a alíquota zero de CBS e IBS no carro de PcD e TEA.",
+    "Ato Conjunto nº 23: base da CBS e do IBS em seguros de ramos elementares e de pessoas sem cobertura por sobrevivência, incluindo receitas dos ativos garantidores.",
+    "Os cinco atos foram assinados em 18/12 e publicados em 21/12 (uma fonte cita 22/12)."
+   ],
+   "naoMudou": [
+    "A decisão de Toffoli segue em vigor: CBS, IBS (0,1%) e Imposto Seletivo começam a ser cobrados em 01/03/2027. Em jan–fev continuam PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS.",
+    "O julgamento presencial no STF segue sem data; não houve notícia nova depois de 22/12.",
+    "Nenhum ato da Receita ou do CGIBS sobre jan–fev foi localizado. Os Atos Conjuntos nº 4, 7, 12 e 15 seguem sem alteração.",
+    "Lista definitiva do IPI: nenhum decreto localizado. NT 2025.002 segue na v1.61.",
+    "NFS-e do Simples (release 4 da NT 009): prevista para hoje, 24/12. Não foi localizado aviso de adiamento nem confirmação de que entrou em produção."
+   ],
+   "falta": [
+    "Data do julgamento no plenário físico do STF e o resultado.",
+    "Ato da Receita e do CGIBS para jan–fev: DeRE, campos de IBS e CBS nas notas, cashback, data-base do estoque de abertura e novo calendário de estimativa e saldo da CBS (o Ato nº 15 ainda fala em 26/02 e 31/03).",
+    "Ato de alocação de créditos para a construção civil fora da incorporação (o Ato nº 20 vale até ele sair).",
+    "Decreto da lista definitiva do IPI, ato sem multa para erro de boa-fé, ato definitivo do cashback e votação dos PLPs 342 e 45 (fevereiro, no mínimo)."
+   ],
+   "acoes": [
+    "Comex: inclua as taxas do Ato nº 19 na base da CBS e do IBS da Duimp/DIR e revise o rateio por item. SAP: verifique se as condições de despesas aduaneiras alimentam a base de IBS/CBS na importação.",
+    "Imobiliário: cadastre um centro de custo por empreendimento com o CIB-Obra e prepare a emissão da NF-e ABI de alocação de créditos (Ato nº 20). Revise os redutores estimados para o recálculo do Ato nº 21.",
+    "Seguradoras: compare a base de cálculo atual com a do Ato nº 23, inclusive as receitas dos ativos garantidores.",
+    "Projeto: mantenha o plano de virada em 01/03/2027 e o plano B de 01/01, reversível. Faltam 7 dias para a virada do ano: defina quem decide se sair ato novo no recesso.",
+    "SAP: deixe pronta a mudança de datas de validade (CBS/IBS/IS, PIS/Cofins, IPI) em TAXBRA/TAXBRJ, J1BTAX e FV11.",
+    "Estoque: prepare o inventário de 31/12/2026 com memória de cálculo. Prestadores do Simples: teste a emissão na NFS-e nacional assim que a release 4 estiver disponível."
+   ]
+  },
   {
    "data": "2026-12-23",
    "manchete": "Dia sem ato novo. O adiamento da cobrança de CBS, IBS e Imposto Seletivo para 01/03/2027 continua valendo enquanto o STF não marca o julgamento presencial. O Congresso entrou em recesso sem votar os PLPs 342 e 45, que ficam para fevereiro.",
@@ -784,7 +817,7 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), o Ato Conjunto nº 15 e a LC 242/2026. Em 18/12 o STF manteve 1º de janeiro, mas em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; Dino pediu destaque e o referendo foi para o plenário físico, sem suspender o adiamento. O Congresso entrou em recesso em 23/12 sem votar os PLPs 342 e 45, e faltam as orientações da Receita e do CGIBS para jan–fev."
+   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 23 e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; Dino pediu destaque e o referendo foi para o plenário físico, sem suspender o adiamento. O Congresso entrou em recesso em 23/12 sem votar os PLPs 342 e 45, e faltam as orientações da Receita e do CGIBS para jan–fev."
   },
   {
    "mes": "2027-01",
@@ -804,6 +837,51 @@
   }
  ],
  "atualizacoes": [
+  {
+   "data": "2026-12-21",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 19: taxas que entram na base da CBS e do IBS na importação",
+   "resumo": "Registro tardio (DOU extra de 21/12; uma fonte cita 22/12). Assinado em 18/12, o ato lista taxas de fiscalização e de serviços, como as de defesa agropecuária, avaliação de conformidade e metrologia, que entram na base da CBS e do IBS na importação de bens quando cobradas até a liberação da mercadoria. Os valores vão em campo próprio da Duimp ou da DIR; sem como separar por item, o valor todo entra na primeira operação do documento. Vale desde a publicação.",
+   "impacto": "medio",
+   "link": "https://www.reformatributaria.com/iva/taxas-base-de-calculo-ibs-cbs-importacao/"
+  },
+  {
+   "data": "2026-12-21",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 20: créditos de CBS e IBS em incorporação e loteamento",
+   "resumo": "Registro tardio. Cada empreendimento de incorporação ou loteamento é tratado como um centro de custo, identificado pelo CIB-Obra, até sair ato próprio para a construção civil. A alocação dos créditos é feita na NF-e ABI (modelo 77), tipo Alocação de Créditos. Não há crédito sobre bens e serviços usados nas contrapartidas que entram no redutor de ajuste. Vale desde a publicação (21/12).",
+   "impacto": "medio",
+   "link": "https://www.reformatributaria.com/iva/creditos-ibs-cbs-empreendimentos-imobiliarios/"
+  },
+  {
+   "data": "2026-12-21",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 21: recálculo da CBS e do IBS na venda de imóveis com redutor estimado",
+   "resumo": "Registro tardio. Define como o contribuinte recalcula a CBS e o IBS na venda de unidades de incorporação quando usou valores estimados para montar o redutor de ajuste inicial. As ocasiões do recálculo estão no art. 2º do ato: conferir o texto oficial.",
+   "impacto": "baixo",
+   "link": "https://www.reformatributaria.com/iva/recalculo-ibs-cbs-venda-imoveis/"
+  },
+  {
+   "data": "2026-12-21",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 22: alíquota zero de CBS e IBS no carro para PcD e TEA",
+   "resumo": "Registro tardio. Regula o pedido de alíquota zero de CBS e IBS na compra de automóvel por pessoa com deficiência ou com TEA. Fixa os requisitos do laudo (permanente com validade indeterminada; temporário com data de validade). Reconhecido o direito, Receita e fisco estadual emitem autorização eletrônica válida por 270 dias.",
+   "impacto": "baixo",
+   "link": "https://www.reformatributaria.com/iva/ibs-cbs-zero-veiculos-pessoas-com-deficiencia/"
+  },
+  {
+   "data": "2026-12-21",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 23: base da CBS e do IBS em seguros",
+   "resumo": "Registro tardio. Define a base de cálculo da CBS e do IBS nos seguros de ramos elementares e de pessoas sem cobertura por sobrevivência, e como as receitas financeiras dos ativos garantidores de provisões técnicas entram na base, proporcionalmente ao tempo em que o ativo cumpriu essa função.",
+   "impacto": "baixo",
+   "link": "https://netcpa.com.br/colunas/ato-conjunto-rfbcgibs-no-232026-dispoe-sobre-os-criterios-para-determinacao-da-base-de-calculo-da-cbs-e-ibs-operacoes-de-seguros-de-ramos-elementares-e-de-pessoas-sem-cobertura/28888"
+  },
   {
    "data": "2026-12-22",
    "orgao": "Câmara",
@@ -2869,6 +2947,12 @@
    "titulo": "Fim das dispensas de emissão para produtor rural e condomínios (Ato Conjunto nº 12)",
    "orgao": "RFB + CGIBS",
    "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-21",
+   "titulo": "Atos Conjuntos nº 19 a 23 publicados (importação, imóveis, PcD e seguros)",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
   }
  ],
  "normas": [
@@ -3279,6 +3363,46 @@
    "tipo": "Ato técnico",
    "status": "Em vigor (edição extra do DOU de 17/12/2026)",
    "resumo": "Aprova a NT 2025.002 v1.61 da NF-e e da NFC-e."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 19/2026",
+   "data": "2026-12-18",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 21/12/2026)",
+   "resumo": "Itens adicionais da base de cálculo da CBS e do IBS na importação de bens materiais (Duimp/DIR)."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 20/2026",
+   "data": "2026-12-18",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 21/12/2026)",
+   "resumo": "Alocação de créditos de CBS e IBS na incorporação imobiliária e no parcelamento do solo (centro de custo por CIB-Obra, NF-e ABI)."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 21/2026",
+   "data": "2026-12-18",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 21/12/2026)",
+   "resumo": "Recálculo da CBS e do IBS na venda de unidades imobiliárias com redutor de ajuste inicial estimado."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 22/2026",
+   "data": "2026-12-18",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 21/12/2026)",
+   "resumo": "Laudo e autorização eletrônica (270 dias) para alíquota zero de CBS e IBS na compra de automóvel por PcD e TEA."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 23/2026",
+   "data": "2026-12-18",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 21/12/2026)",
+   "resumo": "Base de cálculo da CBS e do IBS em seguros de ramos elementares e de pessoas sem cobertura por sobrevivência."
   }
  ],
  "notasTecnicas": [
@@ -3587,7 +3711,7 @@
    "quem": "RFB + CGIBS",
    "prazo": "",
    "status": "Em andamento",
-   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. O crédito presumido do produtor rural saiu na Portaria Conjunta MF/CGIBS nº 17 (17/12). Ainda faltam, por exemplo, o percentual do transportador autônomo e a lista das empresas de aviação regional prevista na LC 242."
+   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. Já saíram, entre outros, a Portaria Conjunta MF/CGIBS nº 17 (crédito presumido rural) e os Atos Conjuntos nº 19 a 23 (DOU extra de 21/12: importação, imóveis, carro para PcD e seguros). Ainda faltam, por exemplo, o percentual do transportador autônomo, a lista das empresas de aviação regional prevista na LC 242 e o ato de alocação de créditos na construção civil fora da incorporação."
   },
   {
    "tema": "Limite para compensar tributos federais (LC 239/2026)",
