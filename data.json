@@ -1,10 +1,44 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
  },
  "boletins": [
+  {
+   "data": "2026-12-25",
+   "manchete": "Natal sem ato novo, mas o radar passa a registrar o comunicado conjunto de Receita e CGIBS de 23/12, que explica o que vale em janeiro e fevereiro, e os Atos Conjuntos nº 24 a 27. A NFS-e de condomínios, locações e do Simples foi para 01/03/2027.",
+   "mudou": [
+    "Comunicado conjunto RFB/CGIBS (23/12): cobrança de CBS, IBS e Imposto Seletivo só a partir de 01/03/2027. Até 28/02, CBS e IBS continuam informados nas notas, sem recolhimento.",
+    "Proteção contra penalidades da transição estendida até 28/02/2027, para quem mostrar evolução na emissão correta.",
+    "Crédito de PIS e Cofins de jan–fev poderá ser usado contra a CBS a partir de março; a Receita vai ajustar a instrução normativa.",
+    "Cashback: compras de jan–fev ficam fora; o direito começa em março de 2027.",
+    "Ambiente beta reabre para testes em 04/01/2027 e sai do ar em meados de fevereiro. Exportadoras devem se habilitar à suspensão até 28/02.",
+    "Ato Conjunto nº 27 (DOU extra de 23/12): NFS-e com CBS e IBS de condomínios, locações de bens, certos bens imateriais e do Simples Nacional passa para 01/03/2027.",
+    "Ato Conjunto nº 24: habilitação para comprar com suspensão de CBS e IBS bens destinados à exportação e certos produtos agropecuários.",
+    "Ato Conjunto nº 25: percentuais para o valor de mercado de imóveis em operações sem pagamento ou abaixo do mercado. Ato Conjunto nº 26: suspensão de CBS e IBS na nafta para centrais petroquímicas habilitadas, a partir de 01/01/2027."
+   ],
+   "naoMudou": [
+    "A decisão de Toffoli segue em vigor; o julgamento no plenário físico do STF continua sem data (expectativa de fevereiro).",
+    "Alíquotas: CBS de referência de 10,5% (Resolução do Senado nº 61) e IBS de 0,1%. Uma consultoria cita destaque de CBS a 10,4% (0,1 ponto a menos por causa do IBS); conferir no texto oficial.",
+    "O calendário do Ato nº 15 (estimativa da CBS em 26/02 e saldo em 31/03) ainda não foi alterado; o comunicado diz que os atos serão ajustados nos próximos dias.",
+    "Lista definitiva do IPI: nenhum decreto localizado. NT 2025.002 segue na v1.61. PLPs 342 e 45 seguem parados na Câmara até fevereiro."
+   ],
+   "falta": [
+    "Atos que ajustam o calendário de pagamento da CBS, a DeRE de jan–fev, a data-base do estoque de abertura e a instrução normativa dos créditos de PIS/Cofins.",
+    "Data e resultado do julgamento do acordo no plenário físico do STF.",
+    "Decreto da lista definitiva do IPI, ato definitivo do cashback e ato de alocação de créditos na construção civil fora da incorporação.",
+    "Texto oficial dos Atos nº 24 a 27 para conferir percentuais e detalhes (o radar usou resumos de terceiros e a lista do CGIBS)."
+   ],
+   "acoes": [
+    "Fiscal e SAP: mantenha CBS e IBS nas notas em jan–fev, sem gerar guia nem lançamento de recolhimento. Confira no texto oficial se o destaque deve usar 10,4% ou 10,5% de CBS.",
+    "Serviços: tire de 01/01 e passe para 01/03/2027 a virada da NFS-e de condomínios, locações, bens imateriais e Simples (Ato nº 27).",
+    "Comex e agro: protocole a habilitação para a suspensão de CBS e IBS na exportação até 28/02/2027 (Ato nº 24). Petroquímicas: peça a habilitação do Ato nº 26 por estabelecimento.",
+    "Crédito: controle separadamente o crédito de PIS/Cofins de jan–fev, que poderá abater a CBS a partir de março.",
+    "Testes: reserve equipe para usar o ambiente beta entre 04/01 e meados de fevereiro.",
+    "Projeto: faltam 6 dias para a virada do ano. Mantenha o plano de 01/03/2027 e o estoque de 31/12/2026 com memória de cálculo."
+   ]
+  },
   {
    "data": "2026-12-24",
    "manchete": "Sem ato novo na véspera de Natal. O radar passa a registrar os Atos Conjuntos RFB/CGIBS nº 19 a 23, publicados em edição extra do DOU de 21/12, com regras para importação, imóveis, carro para PcD e seguros. O adiamento da cobrança para 01/03/2027 segue valendo.",
@@ -817,19 +851,19 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 23 e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; Dino pediu destaque e o referendo foi para o plenário físico, sem suspender o adiamento. O Congresso entrou em recesso em 23/12 sem votar os PLPs 342 e 45, e faltam as orientações da Receita e do CGIBS para jan–fev."
+   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 27 e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; o referendo foi para o plenário físico, sem suspender o adiamento. Em 23/12 Receita e CGIBS explicaram as regras de jan–fev em comunicado conjunto, e o Congresso entrou em recesso sem votar os PLPs 342 e 45."
   },
   {
    "mes": "2027-01",
-   "resumo": "Com o acordo homologado no STF, janeiro segue as regras de 2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam e a CBS ainda não é cobrada. Estão marcados NFGas e NFAg, o CNPJ técnico, a DeRE de dezembro em 15/01 e o 1º grupo de eventos da NT 2026.011 em 18/01. O cashback e outras datas ligadas à CBS dependem de orientação da Receita."
+   "resumo": "Com o acordo homologado no STF, janeiro segue as regras de 2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam e a CBS ainda não é cobrada, mas CBS e IBS continuam informados nas notas. O ambiente beta reabre em 04/01. Estão marcados NFGas e NFAg, o CNPJ técnico, a DeRE de dezembro em 15/01 e o 1º grupo de eventos da NT 2026.011 em 18/01."
   },
   {
    "mes": "2027-02",
-   "resumo": "Último mês de PIS, Cofins, IPI e IOF-Seguros nas regras atuais (até 28/02). O Imposto Seletivo não começa mais em 02/02. A estimativa da CBS de 26/02 prevista no Ato nº 15 deve ser revista. Em 01/02 entram a nova API do PGDAS-D e a homologação da regra NB01-30, e a DeRE de janeiro vence em 15/02."
+   "resumo": "Último mês de PIS, Cofins, IPI e IOF-Seguros nas regras atuais e da proteção contra penalidades da transição (até 28/02), que é também o prazo para exportadoras se habilitarem à suspensão. A estimativa da CBS de 26/02 prevista no Ato nº 15 deve ser revista. Em 01/02 entram a nova API do PGDAS-D e a homologação da regra NB01-30; a DeRE de janeiro vence em 15/02 e o beta sai do ar em meados do mês."
   },
   {
    "mes": "2027-03",
-   "resumo": "Em 01/03 começa a cobrança de CBS, IBS (0,1%) e Imposto Seletivo, pelo acordo homologado no STF. No mesmo dia passam a valer a NFS-e de plataformas e do subitem 16.01, o BP-e, a NF-e ABI e as regras do Simples, e a regra NB01-30 entra em produção. O calendário de pagamento da CBS do Ato nº 15 (31/03) deve ser revisto. Em 20/03 vence a primeira Dirbi com os 38 novos benefícios."
+   "resumo": "Em 01/03 começa a cobrança de CBS, IBS (0,1%) e Imposto Seletivo, pelo acordo homologado no STF, e o cashback passa a valer. No mesmo dia entram a NFS-e de plataformas, do subitem 16.01, de condomínios, locações e do Simples, o BP-e e a NF-e ABI, e a regra NB01-30 entra em produção. O calendário de pagamento da CBS do Ato nº 15 (31/03) deve ser revisto."
   },
   {
    "mes": "2027-04",
@@ -837,6 +871,51 @@
   }
  ],
  "atualizacoes": [
+  {
+   "data": "2026-12-23",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Comunicado",
+   "titulo": "Comunicado conjunto RFB/CGIBS explica o que vale em janeiro e fevereiro de 2027",
+   "resumo": "Registro tardio. Receita e Comitê Gestor confirmam 01/03/2027 como início definitivo da cobrança de CBS, IBS e Imposto Seletivo, cumprindo o acordo homologado no STF. Até 28/02 continua obrigatório informar CBS e IBS nos documentos, no calendário do Ato Conjunto nº 4 com as mudanças dos Atos nº 7 e 27, sem recolhimento. A proteção contra penalidades do programa de conformidade foi estendida até 28/02/2027. O crédito de PIS e Cofins de jan–fev poderá ser usado contra a CBS a partir de março (a Receita vai ajustar a instrução normativa). Compras de jan–fev ficam fora do cashback, que começa em março. O ambiente beta reabre para testes em 04/01/2027 e sai do ar em meados de fevereiro. Exportadoras que quiserem a suspensão de CBS e IBS devem se habilitar até 28/02. Os atos já publicados serão ajustados nos próximos dias. Uma consultoria afirma que o destaque deve usar as alíquotas reais (CBS 10,4% e IBS 0,1%) desde 01/01; conferir no texto oficial.",
+   "impacto": "alto",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+  },
+  {
+   "data": "2026-12-23",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 27: NFS-e de condomínios, locações, bens imateriais e Simples só em 01/03/2027",
+   "resumo": "Registro tardio. Assinado em 22/12 e publicado em edição extra do DOU de 23/12, altera o Ato Conjunto nº 4 e leva para 01/03/2027 a obrigação de emitir NFS-e com CBS e IBS em condomínios, locação e cessão de bens imóveis e móveis, certos bens imateriais e para empresas do Simples Nacional que não optaram pelo regime regular. Os demais serviços e documentos seguem as datas do Ato nº 4 alterado. Vale desde a publicação.",
+   "impacto": "medio",
+   "link": "https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-1-de-marco-de-2027-para-emissao-de-114797"
+  },
+  {
+   "data": "2026-12-23",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 24: habilitação para a suspensão de CBS e IBS na compra para exportação",
+   "resumo": "Registro tardio (assinado em 22/12, publicado em 23/12). Define como pedir e cancelar a habilitação para comprar com suspensão de CBS e IBS bens destinados à exportação, como no caso das comerciais exportadoras, e certos produtos agropecuários. Pelo comunicado conjunto, a habilitação deve estar pronta até 28/02/2027 para quem quiser a suspensão desde o início da cobrança.",
+   "impacto": "medio",
+   "link": "https://atlaspublico.com.br/noticias/receita-e-cgibs-definem-como-empresas-obtem-habilitacao-114798"
+  },
+  {
+   "data": "2026-12-23",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 25: percentuais para o valor de mercado de imóveis",
+   "resumo": "Registro tardio (DOU extra de 23/12). Fixa percentuais para determinar o valor de mercado de imóveis, usado como base da CBS e do IBS em operações sem pagamento ou abaixo do valor de mercado. Receita e CGIBS vão rever os percentuais todo ano. Os percentuais em si não foram confirmados no texto oficial.",
+   "impacto": "baixo",
+   "link": "https://www.legisweb.com.br/noticia/?id=35377"
+  },
+  {
+   "data": "2026-12-23",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto nº 26: suspensão de CBS e IBS na compra de nafta por centrais petroquímicas",
+   "resumo": "Registro tardio (assinado em 22/12, DOU extra de 23/12). Regula a suspensão de CBS e IBS na compra de nafta e outros insumos petroquímicos por centrais petroquímicas habilitadas, estabelecimento por estabelecimento, por ato declaratório conjunto publicado no DOU e no site do CGIBS. Efeitos a partir de 01/01/2027. Uma fonte numera o ato como 24 em um trecho; a lista do CGIBS confirma o nº 26.",
+   "impacto": "baixo",
+   "link": "https://atlaspublico.com.br/noticias/receita-e-cgibs-regulamentam-suspensao-de-cbs-e-ibs-na-114800"
+  },
   {
    "data": "2026-12-21",
    "orgao": "RFB + CGIBS",
@@ -2661,14 +2740,26 @@
    "tipo": "prazo"
   },
   {
+   "data": "2026-12-21",
+   "titulo": "Atos Conjuntos nº 19 a 23 publicados (importação, imóveis, PcD e seguros)",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
    "data": "2026-12-23",
    "titulo": "Início do recesso parlamentar",
    "orgao": "Congresso",
    "tipo": "prazo"
   },
   {
+   "data": "2026-12-23",
+   "titulo": "Comunicado conjunto sobre jan–fev e Atos Conjuntos nº 24 a 27 publicados",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
    "data": "2026-12-24",
-   "titulo": "NFS-e Nacional: release 4 da NT 009 (Simples Nacional)",
+   "titulo": "NFS-e Nacional: release 4 da NT 009 (Simples Nacional); obrigação do Simples foi para 01/03/2027 (Ato nº 27)",
    "orgao": "Portal DF-e",
    "tipo": "vigencia"
   },
@@ -2692,12 +2783,6 @@
   },
   {
    "data": "2027-01-01",
-   "titulo": "Cashback desconto da CBS nas contas de consumo (data do comunicado de 14/12; a CBS agora começa em 01/03)",
-   "orgao": "Receita Federal",
-   "tipo": "vigencia"
-  },
-  {
-   "data": "2027-01-01",
    "titulo": "CNPJ técnico obrigatório para pessoas físicas nas hipóteses da lei",
    "orgao": "Receita Federal",
    "tipo": "vigencia"
@@ -2712,6 +2797,12 @@
    "data": "2027-01-01",
    "titulo": "LC 242/2026 e crédito presumido rural de 2027 passam a valer",
    "orgao": "Presidência / MF",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-01-04",
+   "titulo": "Ambiente beta da Receita e do CGIBS reabre para testes (fica fora do ar em meados de fevereiro)",
+   "orgao": "RFB + CGIBS",
    "tipo": "vigencia"
   },
   {
@@ -2775,8 +2866,14 @@
    "tipo": "prazo"
   },
   {
+   "data": "2027-02-28",
+   "titulo": "Fim da proteção contra penalidades da transição e prazo para exportadoras se habilitarem à suspensão (comunicado de 23/12)",
+   "orgao": "RFB + CGIBS",
+   "tipo": "prazo"
+  },
+  {
    "data": "2027-03-01",
-   "titulo": "NFS-e de plataformas e 16.01, BP-e, NF-e ABI, Simples",
+   "titulo": "NFS-e de plataformas e 16.01, de condomínios, locações e bens imateriais (Ato nº 27), BP-e, NF-e ABI, Simples",
    "orgao": "RFB + CGIBS",
    "tipo": "vigencia"
   },
@@ -2790,6 +2887,12 @@
    "data": "2027-03-01",
    "titulo": "Início da cobrança de CBS, IBS (0,1%) e Imposto Seletivo; fim de PIS/Cofins e IPI zero (acordo homologado no STF; falta referendo)",
    "orgao": "STF",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-03-01",
+   "titulo": "Cashback da CBS começa a valer (compras de jan–fev ficam fora, pelo comunicado de 23/12)",
+   "orgao": "Receita Federal",
    "tipo": "vigencia"
   },
   {
@@ -2947,12 +3050,6 @@
    "titulo": "Fim das dispensas de emissão para produtor rural e condomínios (Ato Conjunto nº 12)",
    "orgao": "RFB + CGIBS",
    "tipo": "prazo"
-  },
-  {
-   "data": "2026-12-21",
-   "titulo": "Atos Conjuntos nº 19 a 23 publicados (importação, imóveis, PcD e seguros)",
-   "orgao": "RFB + CGIBS",
-   "tipo": "publicacao"
   }
  ],
  "normas": [
@@ -3025,7 +3122,7 @@
    "data": "2026-07-30",
    "orgao": "RFB + CGIBS",
    "tipo": "Ato conjunto",
-   "status": "Alterado (nº 7)",
+   "status": "Alterado (nº 7 e nº 27)",
    "resumo": "Calendário de obrigatoriedade dos documentos fiscais eletrônicos com IBS e CBS."
   },
   {
@@ -3065,7 +3162,7 @@
    "data": "2026-12-01",
    "orgao": "RFB + CGIBS",
    "tipo": "Ato conjunto",
-   "status": "Em vigor (efeitos até 31/12/2027)",
+   "status": "Em vigor (efeitos até 31/12/2027); proteção da transição estendida até 28/02/2027 pelo comunicado de 23/12",
    "resumo": "Regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para 2027."
   },
   {
@@ -3403,6 +3500,46 @@
    "tipo": "Ato conjunto",
    "status": "Em vigor (edição extra do DOU de 21/12/2026)",
    "resumo": "Base de cálculo da CBS e do IBS em seguros de ramos elementares e de pessoas sem cobertura por sobrevivência."
+  },
+  {
+   "norma": "Comunicado Conjunto RFB/CGIBS de 23/12/2026",
+   "data": "2026-12-23",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Comunicado",
+   "status": "Publicado; atos serão ajustados",
+   "resumo": "Regras de jan–fev de 2027 após o adiamento: destaque sem recolhimento, proteção contra penalidades até 28/02, crédito de PIS/Cofins usável na CBS, cashback a partir de março e beta reaberto em 04/01."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 24/2026",
+   "data": "2026-12-22",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 23/12/2026)",
+   "resumo": "Habilitação e cancelamento da suspensão de CBS e IBS em compras para exportação e de certos produtos agropecuários."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 25/2026",
+   "data": "2026-12-22",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra C do DOU de 23/12/2026)",
+   "resumo": "Percentuais para o valor de mercado de imóveis em operações sem pagamento ou abaixo do mercado; revisão anual."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 26/2026",
+   "data": "2026-12-22",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Publicado (edição extra do DOU de 23/12/2026); efeitos a partir de 01/01/2027",
+   "resumo": "Suspensão de CBS e IBS na compra de nafta e insumos petroquímicos por centrais petroquímicas habilitadas."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 27/2026",
+   "data": "2026-12-22",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (edição extra do DOU de 23/12/2026)",
+   "resumo": "Altera o Ato nº 4: NFS-e de condomínios, locações, bens imateriais e Simples Nacional passa para 01/03/2027."
   }
  ],
  "notasTecnicas": [
@@ -3667,9 +3804,9 @@
   {
    "tema": "Orientações de Receita e CGIBS para jan–fev de 2027",
    "quem": "RFB + CGIBS",
-   "prazo": "2027-01-01",
-   "status": "Aguardando ato",
-   "nota": "Com o adiamento, falta dizer como ficam a DeRE, os campos de IBS e CBS nas notas, o cashback das contas de consumo, a data-base do estoque de abertura e o calendário de estimativa e saldo da CBS do Ato Conjunto nº 15."
+   "prazo": "2027-02-28",
+   "status": "Comunicado de 23/12 respondeu parte; atos serão ajustados",
+   "nota": "O comunicado conjunto de 23/12 definiu: destaque de CBS e IBS sem recolhimento até 28/02, proteção contra penalidades até 28/02, crédito de PIS/Cofins de jan–fev usável na CBS e cashback só a partir de março. Ainda faltam os atos que ajustam o calendário de estimativa e saldo da CBS do Ato nº 15 (26/02 e 31/03), a DeRE de jan–fev, a data-base do estoque de abertura e a nova instrução normativa sobre os créditos."
   },
   {
    "tema": "Lista definitiva dos produtos com IPI em 2027",
@@ -3711,7 +3848,7 @@
    "quem": "RFB + CGIBS",
    "prazo": "",
    "status": "Em andamento",
-   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. Já saíram, entre outros, a Portaria Conjunta MF/CGIBS nº 17 (crédito presumido rural) e os Atos Conjuntos nº 19 a 23 (DOU extra de 21/12: importação, imóveis, carro para PcD e seguros). Ainda faltam, por exemplo, o percentual do transportador autônomo, a lista das empresas de aviação regional prevista na LC 242 e o ato de alocação de créditos na construção civil fora da incorporação."
+   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. Saíram, entre outros, os Atos Conjuntos nº 19 a 23 (21/12) e nº 24 a 27 (DOU extra de 23/12: habilitação para exportação, valor de mercado de imóveis, nafta e NFS-e de locações e Simples). Ainda faltam, por exemplo, o percentual do transportador autônomo, a lista das empresas de aviação regional da LC 242, o ato de alocação de créditos na construção civil fora da incorporação e os ajustes prometidos no comunicado de 23/12."
   },
   {
    "tema": "Limite para compensar tributos federais (LC 239/2026)",
@@ -3745,15 +3882,15 @@
    "tema": "Ato definitivo do cashback desconto da CBS",
    "quem": "Receita Federal",
    "prazo": "",
-   "status": "Vale o comunicado de 14/12",
-   "nota": "As regras para contas de luz, água, gás e telecom, com limite de R$ 37,00 por documento, valem de 01/01/2027 até a Receita publicar o ato normativo definitivo."
+   "status": "Comunicado de 23/12: começa em março",
+   "nota": "O comunicado conjunto de 23/12 diz que compras de janeiro e fevereiro ficam fora do cashback, que passa a valer em março de 2027. O ato normativo definitivo, com o limite de R$ 37,00 por documento nas contas de consumo, ainda não saiu."
   },
   {
    "tema": "Ato conjunto sem multa para erro de boa-fé em 2027",
    "quem": "RFB + CGIBS",
    "prazo": "",
-   "status": "Anunciado, sem ato publicado",
-   "nota": "Segundo o Agronews (16/12), o secretário Robinson Barreirinhas disse que não haverá multa para quem errar de boa-fé em 2027 e que o texto, já discutido com o Comitê Gestor, será um ato nacional. Hoje vale o PNCT (Ato Conjunto nº 9), que afasta penalidade em obrigações acessórias quando há interpretação de boa-fé com fundamento técnico."
+   "status": "Proteção estendida até 28/02; ato para 2027 não publicado",
+   "nota": "Segundo o Agronews (16/12), o secretário Robinson Barreirinhas disse que não haverá multa para quem errar de boa-fé em 2027 e que o texto, já discutido com o Comitê Gestor, será um ato nacional. Hoje vale o PNCT (Ato Conjunto nº 9), que afasta penalidade em obrigações acessórias quando há interpretação de boa-fé com fundamento técnico. O comunicado de 23/12 estendeu até 28/02/2027 a proteção contra penalidades da transição, desde que a empresa mostre evolução na emissão correta."
   },
   {
    "tema": "Mérito das ADIs 8053 e 8071 (adiamento da CBS e do IBS)",
