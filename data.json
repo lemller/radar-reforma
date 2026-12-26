@@ -1,10 +1,35 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
  },
  "boletins": [
+  {
+   "data": "2026-12-26",
+   "manchete": "Dia seguinte ao Natal sem ato, nota técnica ou nota SAP nova sobre a reforma. Valem as regras do comunicado conjunto de 23/12: CBS e IBS informados nas notas em janeiro e fevereiro, sem recolhimento, e cobrança a partir de 01/03/2027.",
+   "mudou": [
+    "Nenhuma norma, ato conjunto, nota técnica ou nota SAP nova foi localizada entre 24 e 26/12. O último ato conjunto publicado continua sendo o nº 27 (DOU extra de 23/12)."
+   ],
+   "naoMudou": [
+    "A homologação do acordo por Toffoli (21/12) segue valendo: cobrança de CBS, IBS e Imposto Seletivo só a partir de 01/03/2027. O julgamento no plenário físico do STF continua sem data; a expectativa é fevereiro, depois do recesso.",
+    "Em janeiro e fevereiro, CBS e IBS continuam obrigatórios nos documentos fiscais, sem recolhimento, e a proteção contra penalidades vale até 28/02/2027.",
+    "Alíquotas: CBS de referência de 10,5% (Resolução do Senado nº 61) e IBS de 0,1%. Algumas consultorias citam destaque de CBS a 10,4%; o radar ainda não confirmou no texto oficial.",
+    "Calendário de pagamento do Ato nº 15 (estimativa da CBS em 26/02 e saldo em 31/03) ainda sem alteração publicada. Lista definitiva do IPI sem decreto. PLPs 342 e 45 parados na Câmara até fevereiro."
+   ],
+   "falta": [
+    "Atos prometidos no comunicado de 23/12: ajuste do calendário de pagamento da CBS, DeRE de jan–fev, data-base do estoque de abertura e instrução normativa sobre o crédito de PIS/Cofins de jan–fev.",
+    "Decreto da lista definitiva de produtos com IPI em 2027 e ato definitivo do cashback.",
+    "Data do julgamento do acordo no plenário físico do STF."
+   ],
+   "acoes": [
+    "Projeto: faltam 6 dias para a virada. Congele as mudanças de sistema e garanta que, em 01/01, as notas saiam com CBS e IBS informados, mas sem guia, lançamento de recolhimento ou cobrança ao cliente.",
+    "Estoque: prepare o inventário de 31/12/2026 com memória de cálculo, mesmo sem o ato que confirma a data-base.",
+    "Documentos: confirme que NFGas e NFAg (01/01) estão prontas e que a NFS-e de condomínios, locações e Simples foi reprogramada para 01/03/2027.",
+    "Testes: reserve equipe para o ambiente beta, que reabre em 04/01/2027, e para a DeRE de dezembro, que vence em 15/01/2027.",
+    "Acompanhe o DOU nos dias 28 a 31/12: os ajustes prometidos por Receita e CGIBS podem sair em edição extra antes do Ano-Novo."
+   ]
+  },
   {
    "data": "2026-12-25",
    "manchete": "Natal sem ato novo, mas o radar passa a registrar o comunicado conjunto de Receita e CGIBS de 23/12, que explica o que vale em janeiro e fevereiro, e os Atos Conjuntos nº 24 a 27. A NFS-e de condomínios, locações e do Simples foi para 01/03/2027.",
