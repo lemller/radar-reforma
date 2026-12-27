@@ -1,10 +1,35 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
  },
  "boletins": [
+  {
+   "data": "2026-12-27",
+   "manchete": "Domingo sem ato, nota técnica ou nota SAP nova sobre a reforma. Seguem valendo o acordo homologado no STF (cobrança de CBS, IBS e Imposto Seletivo em 01/03/2027) e o comunicado conjunto de 23/12 para janeiro e fevereiro.",
+   "mudou": [
+    "Nenhuma norma, ato conjunto, resolução do CGIBS, nota técnica dos portais DF-e ou nota SAP nova foi localizada entre 26 e 27/12. O último ato conjunto publicado continua sendo o nº 27 (DOU extra de 23/12)."
+   ],
+   "naoMudou": [
+    "Cobrança de CBS, IBS e Imposto Seletivo só a partir de 01/03/2027, pela homologação de Toffoli (21/12). O julgamento no plenário físico do STF, pedido por Flávio Dino, segue sem data; a expectativa é fevereiro, depois do recesso.",
+    "Em janeiro e fevereiro, CBS e IBS continuam informados nos documentos fiscais, sem recolhimento. PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS seguem como hoje, e a proteção contra penalidades vale até 28/02/2027.",
+    "Alíquotas: CBS de referência de 10,5% (Resolução do Senado nº 61) e IBS de 0,1%. A menção de consultorias a destaque de CBS a 10,4% continua sem confirmação no texto oficial.",
+    "Calendário de pagamento do Ato nº 15 (estimativa da CBS em 26/02 e saldo em 31/03) sem alteração publicada. PLPs 342 e 45 parados na Câmara até fevereiro."
+   ],
+   "falta": [
+    "Atos prometidos no comunicado de 23/12: ajuste do calendário de pagamento da CBS, DeRE de jan–fev, data-base do estoque de abertura e instrução normativa sobre o crédito de PIS/Cofins de jan–fev.",
+    "Decreto da lista definitiva de produtos com IPI em 2027 e ato definitivo do cashback.",
+    "Data do julgamento do acordo no plenário físico do STF e ajuste da LOA de 2027 determinado por Toffoli."
+   ],
+   "acoes": [
+    "Projeto: faltam 5 dias para a virada. Mantenha o congelamento e confirme que, em 01/01, as notas saem com CBS e IBS informados, sem guia, lançamento de recolhimento ou cobrança ao cliente.",
+    "SAP: valide no ambiente de qualidade que os códigos de CST/cClassTrib e os valores de CBS e IBS chegam ao XML pelo DRC sem afetar o valor total da nota nem gerar lançamento a pagar.",
+    "Estoque: feche o inventário de 31/12/2026 com memória de cálculo, mesmo sem o ato que confirma a data-base.",
+    "Testes: reserve equipe para o ambiente beta, que reabre em 04/01/2027, e para a DeRE de dezembro, que vence em 15/01/2027.",
+    "Acompanhe o DOU de 28 a 31/12: os ajustes prometidos por Receita e CGIBS podem sair em edição extra antes do Ano-Novo."
+   ]
+  },
   {
    "data": "2026-12-26",
    "manchete": "Dia seguinte ao Natal sem ato, nota técnica ou nota SAP nova sobre a reforma. Valem as regras do comunicado conjunto de 23/12: CBS e IBS informados nas notas em janeiro e fevereiro, sem recolhimento, e cobrança a partir de 01/03/2027.",
