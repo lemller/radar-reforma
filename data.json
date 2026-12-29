@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
@@ -913,6 +913,33 @@
     "Prazos próximos: ambiente beta reabre em 04/01/2027; DeRE de dezembro vence em 15/01/2027; eventos da NT 2026.011 entram em teste em 11/01 e em produção em 18/01.",
     "Acompanhe o DOU de 29 a 31/12: os ajustes prometidos por Receita e CGIBS podem sair em edição extra antes do Ano-Novo."
    ]
+  },
+  {
+   "data": "2026-12-29",
+   "manchete": "Terça-feira sem ato conjunto, instrução normativa, resolução do CGIBS, nota técnica ou nota SAP nova. A revisão achou um ato de 17/12 que faltava no radar: a Portaria Conjunta MF/CGIBS nº 16, que fixa o crédito presumido de quem contrata transportador autônomo em 2027.",
+   "mudou": [
+    "Portaria Conjunta MF/CGIBS nº 16 (assinada em 16/12, DOU extra de 17/12), incluída agora no radar: quem contrata frete de transportador autônomo pessoa física não contribuinte ou MEI tem crédito presumido de 4,48% de CBS e 0,054% de IBS em 2027. Vale o percentual da data da contratação. Algumas fontes a chamam de RFB/CGIBS nº 16.",
+    "Nenhuma norma nova publicada entre 28 e 29/12 foi localizada. O último ato conjunto segue sendo o nº 27 (DOU extra de 23/12) e a última resolução do CGIBS, a nº 24 (02/12)."
+   ],
+   "naoMudou": [
+    "Cobrança de CBS, IBS e Imposto Seletivo só a partir de 01/03/2027, pelo acordo homologado por Toffoli em 21/12, que segue valendo. O referendo no plenário físico do STF continua sem data; Fachin só deve pautar depois do recesso, em fevereiro.",
+    "Em janeiro e fevereiro, CBS e IBS seguem informados nos documentos fiscais, sem recolhimento. PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam como hoje, e a proteção contra penalidades da transição vale até 28/02/2027.",
+    "Alíquotas: CBS de referência de 10,5% (Resolução do Senado nº 61) e IBS de 0,1%. Crédito presumido rural de 2027 pela Portaria Conjunta nº 17, sem mudança.",
+    "Calendário do Ato nº 15 (estimativa da CBS de janeiro em 26/02 e saldo em 31/03) sem alteração publicada. PLPs 342 e 45 parados na Câmara até fevereiro."
+   ],
+   "falta": [
+    "Atos prometidos no comunicado de 23/12: ajuste do calendário de pagamento da CBS, DeRE de jan–fev, data-base do estoque de abertura e instrução normativa sobre o crédito de PIS/Cofins de jan–fev.",
+    "Decreto com a lista definitiva de produtos com IPI em 2027 (ZFM) e ato definitivo do cashback.",
+    "Lista das empresas de aviação regional da LC 242 e ato de alocação de créditos na construção civil fora da incorporação.",
+    "Data do julgamento do acordo no plenário físico do STF e ajuste da LOA de 2027 determinado por Toffoli."
+   ],
+   "acoes": [
+    "Fiscal/SAP: se a empresa contrata frete de autônomo, cadastre os percentuais de 2027 da Portaria nº 16 (4,48% CBS e 0,054% IBS) na determinação do crédito presumido, ao lado dos percentuais rurais da nº 17, e teste com data de contratação em 2027.",
+    "Projeto: mantenha o congelamento e o plano de virada; confirme quem acompanha as primeiras notas em 01 e 02/01 e o canal para corrigir rejeições.",
+    "Fiscal: feche o inventário de 31/12/2026 com memória de cálculo, mesmo sem o ato que confirma a data-base do estoque de abertura.",
+    "Prazos próximos: ambiente beta reabre em 04/01/2027; eventos da NT 2026.011 em teste em 11/01 e em produção em 18/01; DeRE de dezembro vence em 15/01/2027.",
+    "Acompanhe o DOU de 30 e 31/12: ajustes prometidos por Receita e CGIBS ainda podem sair em edição extra antes do Ano-Novo."
+   ]
   }
  ],
  "meses": [
@@ -926,7 +953,7 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 27 e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; o referendo foi para o plenário físico, sem suspender o adiamento. Em 23/12 Receita e CGIBS explicaram as regras de jan–fev em comunicado conjunto, e o Congresso entrou em recesso sem votar os PLPs 342 e 45."
+   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 27, as Portarias Conjuntas nº 16 e 17 (créditos presumidos de transportador autônomo e produtor rural) e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; o referendo foi para o plenário físico, sem suspender o adiamento. Em 23/12 Receita e CGIBS explicaram as regras de jan–fev em comunicado conjunto, e o Congresso entrou em recesso sem votar os PLPs 342 e 45."
   },
   {
    "mes": "2027-01",
@@ -2331,6 +2358,15 @@
    "resumo": "A decisão do STF prevê que a Receita Federal e o CGIBS ajustem sistemas e publiquem normas complementares para aplicar o acordo. Até a tarde de 21/12 não foi localizado ato novo sobre DeRE, campos das notas, cashback ou o calendário do Ato Conjunto nº 15.",
    "impacto": "alto",
    "link": "https://www.canalrural.com.br/economia/stf-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-1o-de-marco-de-2027/"
+  },
+  {
+   "data": "2026-12-17",
+   "orgao": "Presidência / MF",
+   "tipo": "Portaria conjunta",
+   "titulo": "Portaria Conjunta MF/CGIBS nº 16: crédito presumido na contratação de transportador autônomo em 2027",
+   "resumo": "Localizada nesta revisão (assinada em 16/12 e publicada na edição extra do DOU de 17/12, junto com a nº 17). Fixa para 2027 o crédito presumido de quem contrata frete de transportador autônomo de carga pessoa física não contribuinte ou MEI: 4,48% para a CBS e 0,054% para o IBS. Vale o percentual da data da contratação do serviço, mesmo que o pagamento ao transportador ocorra em outro ano. Algumas fontes chamam o ato de Portaria Conjunta RFB/CGIBS nº 16; o texto oficial no DOU não foi conferido.",
+   "impacto": "medio",
+   "link": "https://www.contadores.cnt.br/legislacoes/portaria-conjunta-mf-cgibs-no-16-de-16-12-2026.html"
   }
  ],
  "eventos": [
@@ -2764,6 +2800,12 @@
    "data": "2026-12-17",
    "titulo": "Ato Técnico Conjunto nº 16 (NT 2025.002 v1.61) no DOU",
    "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-17",
+   "titulo": "Portaria Conjunta MF/CGIBS nº 16: crédito presumido do transportador autônomo em 2027",
+   "orgao": "Presidência / MF",
    "tipo": "publicacao"
   },
   {
@@ -3615,6 +3657,14 @@
    "tipo": "Ato conjunto",
    "status": "Em vigor (edição extra do DOU de 23/12/2026)",
    "resumo": "Altera o Ato nº 4: NFS-e de condomínios, locações, bens imateriais e Simples Nacional passa para 01/03/2027."
+  },
+  {
+   "norma": "Portaria Conjunta MF/CGIBS nº 16/2026",
+   "data": "2026-12-17",
+   "orgao": "MF + CGIBS",
+   "tipo": "Portaria",
+   "status": "Em vigor; percentuais para 2027",
+   "resumo": "Crédito presumido de CBS (4,48%) e IBS (0,054%) na contratação de transporte de carga de transportador autônomo pessoa física não contribuinte ou MEI."
   }
  ],
  "notasTecnicas": [
@@ -3923,7 +3973,7 @@
    "quem": "RFB + CGIBS",
    "prazo": "",
    "status": "Em andamento",
-   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. Saíram, entre outros, os Atos Conjuntos nº 19 a 23 (21/12) e nº 24 a 27 (DOU extra de 23/12: habilitação para exportação, valor de mercado de imóveis, nafta e NFS-e de locações e Simples). Ainda faltam, por exemplo, o percentual do transportador autônomo, a lista das empresas de aviação regional da LC 242, o ato de alocação de créditos na construção civil fora da incorporação e os ajustes prometidos no comunicado de 23/12."
+   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. Saíram, entre outros, os Atos Conjuntos nº 19 a 23 (21/12) e nº 24 a 27 (DOU extra de 23/12: habilitação para exportação, valor de mercado de imóveis, nafta e NFS-e de locações e Simples). O percentual do transportador autônomo saiu na Portaria Conjunta MF/CGIBS nº 16 (DOU extra de 17/12). Ainda faltam, por exemplo, a lista das empresas de aviação regional da LC 242, o ato de alocação de créditos na construção civil fora da incorporação e os ajustes prometidos no comunicado de 23/12."
   },
   {
    "tema": "Limite para compensar tributos federais (LC 239/2026)",
