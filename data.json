@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
@@ -940,6 +940,35 @@
     "Prazos próximos: ambiente beta reabre em 04/01/2027; eventos da NT 2026.011 em teste em 11/01 e em produção em 18/01; DeRE de dezembro vence em 15/01/2027.",
     "Acompanhe o DOU de 30 e 31/12: ajustes prometidos por Receita e CGIBS ainda podem sair em edição extra antes do Ano-Novo."
    ]
+  },
+  {
+   "data": "2026-12-30",
+   "manchete": "Quarta-feira sem ato conjunto, instrução normativa, resolução do CGIBS ou nota SAP nova. A revisão incluiu duas notas técnicas de DF-e de dezembro que faltavam no radar, entre elas a NT 2027.001, que cria o valor final do serviço no CT-e, BP-e, NF3e, NFCom, NFAg e NFGás.",
+   "mudou": [
+    "NT 2027.001 v1.00 (registro tardio, divulgada em 24/12): cria campos de valor final do serviço (valor bruto mais a CBS e o IBS da prestação) nos documentos de transporte, energia, telecom, água e gás. Até 28/02/2027 o autorizador aceita alíquotas de 2026 ou 2027. Testes a partir de 08/02 e produção em 01/03/2027, segundo consultoria.",
+    "NT 2026.011 v1.01 (registro tardio): ajusta as regras 2P21-70 e P23-10 dos eventos da NF-e, com efeito imediato. Calendário dos eventos mantido (produção do 1º grupo em 18/01/2027).",
+    "Painel da Receita (reportagem de 28/12): 80,3% dos 6,03 bilhões de documentos dos 30 dias até 27/12 destacaram a CBS, acima dos 75,2% de 04/12.",
+    "Nenhuma norma nova publicada entre 29 e 30/12 foi localizada. O último ato conjunto segue sendo o nº 27 e a última resolução do CGIBS, a nº 24."
+   ],
+   "naoMudou": [
+    "Cobrança de CBS, IBS e Imposto Seletivo só a partir de 01/03/2027, pelo acordo homologado por Toffoli em 21/12. O referendo no plenário físico do STF segue sem data (expectativa de fevereiro).",
+    "Em janeiro e fevereiro, CBS (10,4%) e IBS (0,1%) seguem informados nos documentos, sem recolhimento; NF-e e NFC-e também aceitam as alíquotas de 2026 até 28/02. PIS, Cofins, IPI, ICMS e ISS continuam como hoje.",
+    "Proteção contra penalidades da transição até 28/02/2027. Créditos presumidos de 2027 das Portarias Conjuntas nº 16 (transportador autônomo) e nº 17 (rural) sem mudança.",
+    "PLPs 342 e 45 e o teto do Simples parados na Câmara até fevereiro."
+   ],
+   "falta": [
+    "Atos prometidos no comunicado de 23/12: ajuste do calendário de pagamento da CBS (Ato nº 15), DeRE de jan–fev, data-base do estoque de abertura e a instrução normativa sobre o crédito de PIS/Cofins de jan–fev.",
+    "Decreto com a lista definitiva de produtos com IPI em 2027 (ZFM) e ato definitivo do cashback.",
+    "Confirmação oficial das datas da NT 2027.001 e da existência de uma NT 2025.002 v1.62.",
+    "Data do julgamento do acordo no plenário físico do STF e ajuste da LOA de 2027, ainda sem sanção localizada."
+   ],
+   "acoes": [
+    "SAP/DF-e: transporte, energia, telecom e utilidades devem incluir os campos de valor final da NT 2027.001 no backlog, com testes a partir de 08/02 e produção em 01/03/2027; peçam ao fornecedor de mensageria (DRC ou outro) o prazo de entrega.",
+    "SAP/NF-e: aplique os ajustes da NT 2026.011 v1.01 e teste os eventos do 1º grupo antes de 18/01.",
+    "Fiscal: feche o inventário de 31/12/2026 com memória de cálculo amanhã, mesmo sem o ato da data-base do estoque.",
+    "Projeto: confirme o plantão das primeiras notas de 01 e 02/01 e quem acompanha o DOU de 31/12 (edição extra possível).",
+    "Prazos próximos: beta reabre em 04/01; eventos da NT 2026.011 em teste em 11/01 e em produção em 18/01; DeRE de dezembro vence em 15/01/2027."
+   ]
   }
  ],
  "meses": [
@@ -953,7 +982,7 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 27, as Portarias Conjuntas nº 16 e 17 (créditos presumidos de transportador autônomo e produtor rural) e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; o referendo foi para o plenário físico, sem suspender o adiamento. Em 23/12 Receita e CGIBS explicaram as regras de jan–fev em comunicado conjunto, e o Congresso entrou em recesso sem votar os PLPs 342 e 45."
+   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 27, as Portarias Conjuntas nº 16 e 17 (créditos presumidos de transportador autônomo e produtor rural) e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; o referendo foi para o plenário físico, sem suspender o adiamento. Em 23/12 Receita e CGIBS explicaram as regras de jan–fev em comunicado conjunto, e o Congresso entrou em recesso sem votar os PLPs 342 e 45. No fim do mês saíram a NT 2027.001 (valor final nos DF-e de serviços) e a NT 2026.011 v1.01."
   },
   {
    "mes": "2027-01",
@@ -961,7 +990,7 @@
   },
   {
    "mes": "2027-02",
-   "resumo": "Último mês de PIS, Cofins, IPI e IOF-Seguros nas regras atuais e da proteção contra penalidades da transição (até 28/02), que é também o prazo para exportadoras se habilitarem à suspensão. A estimativa da CBS de 26/02 prevista no Ato nº 15 deve ser revista. Em 01/02 entram a nova API do PGDAS-D e a homologação da regra NB01-30; a DeRE de janeiro vence em 15/02 e o beta sai do ar em meados do mês."
+   "resumo": "Último mês de PIS, Cofins, IPI e IOF-Seguros nas regras atuais e da proteção contra penalidades da transição (até 28/02), que é também o prazo para exportadoras se habilitarem à suspensão. A estimativa da CBS de 26/02 prevista no Ato nº 15 deve ser revista. Em 01/02 entram a nova API do PGDAS-D e a homologação da regra NB01-30; a DeRE de janeiro vence em 15/02 e o beta sai do ar em meados do mês. Em 08/02 começam os testes dos campos de valor final da NT 2027.001 nos DF-e de serviços."
   },
   {
    "mes": "2027-03",
@@ -2367,6 +2396,33 @@
    "resumo": "Localizada nesta revisão (assinada em 16/12 e publicada na edição extra do DOU de 17/12, junto com a nº 17). Fixa para 2027 o crédito presumido de quem contrata frete de transportador autônomo de carga pessoa física não contribuinte ou MEI: 4,48% para a CBS e 0,054% para o IBS. Vale o percentual da data da contratação do serviço, mesmo que o pagamento ao transportador ocorra em outro ano. Algumas fontes chamam o ato de Portaria Conjunta RFB/CGIBS nº 16; o texto oficial no DOU não foi conferido.",
    "impacto": "medio",
    "link": "https://www.contadores.cnt.br/legislacoes/portaria-conjunta-mf-cgibs-no-16-de-16-12-2026.html"
+  },
+  {
+   "data": "2026-12-24",
+   "orgao": "Portal DF-e",
+   "tipo": "Nota técnica",
+   "titulo": "NT 2027.001 v1.00: campos de valor final nos DF-e de serviços (CT-e, BP-e, NF3e, NFCom, NFAg e NFGás)",
+   "resumo": "Registro tardio. Publicada em dezembro (divulgada por consultorias em 24/12), cria campos de valor final do serviço, isto é, o valor bruto acrescido da CBS e do IBS da própria prestação, ao lado do valor líquido e do bruto. Até 28/02/2027 às 23h59 o autorizador aceita alíquotas de 2026 e de 2027. Segundo a consultoria Inventti, os novos campos ficam em teste a partir de 08/02/2027 e entram em produção em 01/03/2027; confirmar as datas no portal oficial de cada documento.",
+   "impacto": "medio",
+   "link": "https://www.reformatributaria.com/wp-content/uploads/2026/12/CTe_Nota_Tecnica_2027.001_Preco_Final_v1.00.pdf"
+  },
+  {
+   "data": "2026-12-24",
+   "orgao": "Portal DF-e",
+   "tipo": "Nota técnica",
+   "titulo": "NT 2026.011 v1.01: ajustes nas regras dos eventos da NF-e e NFC-e",
+   "resumo": "Registro tardio (dezembro, data exata a confirmar). A versão 1.01 da NT dos eventos da reforma ajusta as regras de validação 2P21-70 e P23-10, com efeito imediato. O cronograma dos eventos não mudou: 1º grupo em teste em 11/01 e em produção em 18/01/2027. Uma consultoria cita também uma versão 1.62 da NT 2025.002 ligada ao comunicado de 23/12, que não foi confirmada em fonte oficial.",
+   "impacto": "baixo",
+   "link": "https://www.reformatributaria.com/wp-content/uploads/2026/12/NFe_Nota_Tecnica_2026.011_Eventos_RTC_v1.01.pdf"
+  },
+  {
+   "data": "2026-12-28",
+   "orgao": "Receita Federal",
+   "tipo": "Indicador",
+   "titulo": "Painel da Receita: 80,3% dos documentos fiscais já destacam a CBS",
+   "resumo": "Segundo reportagem da Agência Brasil com dados do painel da reforma, 80,3% de 6,03 bilhões de documentos emitidos nos 30 dias até 27/12 traziam a CBS, contra 75,2% em 04/12 e 79,9% em 17/12. O adiamento da cobrança não reduziu o destaque. Em outubro a Receita falava em 86%, mas aquele número considerava só empresas obrigadas, então as séries não são comparáveis.",
+   "impacto": "baixo",
+   "link": "https://www.opovo.com.br/noticias/economia/2026/12/28/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria.html"
   }
  ],
  "eventos": [
@@ -3167,6 +3223,18 @@
    "titulo": "Fim das dispensas de emissão para produtor rural e condomínios (Ato Conjunto nº 12)",
    "orgao": "RFB + CGIBS",
    "tipo": "prazo"
+  },
+  {
+   "data": "2027-02-08",
+   "titulo": "NT 2027.001 (valor final nos DF-e de serviços): início dos testes",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
+  },
+  {
+   "data": "2027-03-01",
+   "titulo": "NT 2027.001: campos de valor final em produção (CT-e, BP-e, NF3e, NFCom, NFAg, NFGás)",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
   }
  ],
  "normas": [
@@ -3706,7 +3774,7 @@
   {
    "nt": "NT 2026.011",
    "assunto": "Eventos da NF-e e NFC-e (v1.00)",
-   "producao": "1º grupo: teste 11/01/2027, produção 18/01/2027; 2º grupo: teste 08/03/2027, produção 05/04/2027"
+   "producao": "1º grupo: teste 11/01/2027, produção 18/01/2027; 2º grupo: teste 08/03/2027, produção 05/04/2027; v1.01 ajusta as regras 2P21-70 e P23-10 com efeito imediato"
   },
   {
    "nt": "NT 2026.006 (BP-e)",
@@ -3732,6 +3800,11 @@
    "nt": "NT 2026.013 (NF-e/NFC-e) e IT 2026.004",
    "assunto": "Campos e regras do Imposto Seletivo; tabelas cClassTribIS e de NCM do IS (v1.00)",
    "producao": "Publicadas em 18/12/2026; cronograma a conferir no documento oficial (IS cobrado a partir de 02/02/2027)"
+  },
+  {
+   "nt": "NT 2027.001 v1.00 (CT-e, BP-e, NF3e, NFCom, NFAg, NFGás)",
+   "assunto": "Valor final do serviço (bruto + CBS e IBS da prestação) e aceitação de alíquotas de 2026 ou 2027 até 28/02/2027",
+   "producao": "Teste em 08/02/2027 e produção em 01/03/2027, segundo consultoria; conferir no portal oficial"
   }
  ],
  "sap": [
