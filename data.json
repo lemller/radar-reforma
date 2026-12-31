@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
@@ -969,6 +969,33 @@
     "Projeto: confirme o plantão das primeiras notas de 01 e 02/01 e quem acompanha o DOU de 31/12 (edição extra possível).",
     "Prazos próximos: beta reabre em 04/01; eventos da NT 2026.011 em teste em 11/01 e em produção em 18/01; DeRE de dezembro vence em 15/01/2027."
    ]
+  },
+  {
+   "data": "2026-12-31",
+   "manchete": "Último dia de 2026 sem ato conjunto, instrução normativa, resolução do CGIBS ou nota SAP nova até a manhã. A revisão trouxe a NT 2026.007 v1.12, sobre a NF-e sem inscrição estadual, e os ofícios do CFC e da Fenacon que pedem para estender as regras de transição até 28/02/2027.",
+   "mudou": [
+    "NT 2026.007 v1.12 (NF-e e NFC-e de contribuinte só do IBS e da CBS, sem inscrição estadual), divulgada perto de 28/12: quem fica no RS deve apontar para os web services da SEFAZ-RS; os demais seguem na SVRS. Cria uma exceção na regra NA01-30 (rejeição 695) para notas de devolução. Testes até 11/01 e produção em 18/01/2027, segundo consultoria; o texto oficial não foi conferido.",
+    "CFC e Fenacon (Ofícios nº 2170 e 2171, de 23/12, registro tardio): pedem à Receita e ao CGIBS que ajustem as normas ao adiamento e levem até 28/02/2027 as regras de transição que hoje param em 31/12/2026, como o redutor de ajuste do Ato Conjunto nº 11 e as regras de imóveis em estoque ou em construção.",
+    "Nenhuma norma nova publicada entre 30 e 31/12 foi localizada até a manhã de hoje. O último ato conjunto segue sendo o nº 27 e a última resolução do CGIBS, a nº 24. Uma edição extra do DOU ainda é possível hoje."
+   ],
+   "naoMudou": [
+    "A partir de amanhã (01/01/2027) nada é cobrado: CBS, IBS e Imposto Seletivo só a partir de 01/03/2027, pelo acordo homologado por Toffoli em 21/12. O referendo no plenário físico do STF segue sem data.",
+    "Em janeiro e fevereiro, CBS (10,4%) e IBS (0,1%) seguem informados nas notas, sem recolhimento. PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam como hoje.",
+    "Proteção contra penalidades da transição até 28/02/2027. NF-e e NFC-e aceitam alíquotas de 2026 ou 2027 até 28/02.",
+    "PLPs 342 e 45 e o teto do Simples parados na Câmara até fevereiro."
+   ],
+   "falta": [
+    "Atos prometidos no comunicado de 23/12: novo calendário de pagamento da CBS (Ato nº 15), DeRE de jan–fev, data-base do estoque de abertura e instrução normativa sobre o crédito de PIS/Cofins de jan–fev.",
+    "Resposta da Receita e do CGIBS aos pedidos do CFC e da Fenacon sobre regras de transição que vencem hoje (imóveis, redutor de ajuste).",
+    "Decreto com a lista definitiva de produtos com IPI em 2027 (ZFM) e ato definitivo do cashback.",
+    "Data do julgamento do acordo no plenário físico do STF e sanção da LOA de 2027."
+   ],
+   "acoes": [
+    "Fiscal: feche hoje o inventário de 31/12/2026 com memória de cálculo, mesmo sem o ato da data-base do estoque. Para imóveis, guarde a posição de 31/12 (em estoque e em obra), já que a extensão para 28/02 pedida pelo CFC e pela Fenacon não foi concedida.",
+    "SAP/NF-e: quem emite NF-e como contribuinte só do IBS e da CBS deve conferir na mensageria (DRC ou outra) o endereço de autorização (SEFAZ-RS ou SVRS) e a exceção da rejeição 695 da NT 2026.007 v1.12 antes de 18/01.",
+    "Projeto: mantenha o plantão das primeiras notas de 01 e 02/01, confirme que os documentos saem com CBS 10,4% e IBS 0,1% de 2027 (ou 2026, aceitas até 28/02) e acompanhe o DOU de hoje e de 02/01.",
+    "Prazos próximos: beta reabre em 04/01; eventos da NT 2026.011 e ajustes da NT 2026.007 em teste em 11/01 e em produção em 18/01; DeRE de dezembro vence em 15/01/2027."
+   ]
   }
  ],
  "meses": [
@@ -982,11 +1009,11 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 27, as Portarias Conjuntas nº 16 e 17 (créditos presumidos de transportador autônomo e produtor rural) e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; o referendo foi para o plenário físico, sem suspender o adiamento. Em 23/12 Receita e CGIBS explicaram as regras de jan–fev em comunicado conjunto, e o Congresso entrou em recesso sem votar os PLPs 342 e 45. No fim do mês saíram a NT 2027.001 (valor final nos DF-e de serviços) e a NT 2026.011 v1.01."
+   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 27, as Portarias Conjuntas nº 16 e 17 e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; o referendo foi para o plenário físico, sem suspender o adiamento. Em 23/12 Receita e CGIBS explicaram as regras de jan–fev, e CFC e Fenacon pediram para estender as regras de transição até 28/02. No fim do mês saíram a NT 2027.001 e novas versões das NTs 2026.011 e 2026.007."
   },
   {
    "mes": "2027-01",
-   "resumo": "Com o acordo homologado no STF, janeiro segue as regras de 2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam e a CBS ainda não é cobrada, mas CBS e IBS continuam informados nas notas. O ambiente beta reabre em 04/01. Estão marcados NFGas e NFAg, o CNPJ técnico, a DeRE de dezembro em 15/01 e o 1º grupo de eventos da NT 2026.011 em 18/01."
+   "resumo": "Com o acordo homologado no STF, janeiro segue as regras de 2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam e a CBS ainda não é cobrada, mas CBS e IBS continuam informados nas notas. O ambiente beta reabre em 04/01. Estão marcados NFGas e NFAg, o CNPJ técnico, a DeRE de dezembro em 15/01 e, em 18/01, o 1º grupo de eventos da NT 2026.011 e os ajustes da NT 2026.007 v1.12."
   },
   {
    "mes": "2027-02",
@@ -2423,6 +2450,24 @@
    "resumo": "Segundo reportagem da Agência Brasil com dados do painel da reforma, 80,3% de 6,03 bilhões de documentos emitidos nos 30 dias até 27/12 traziam a CBS, contra 75,2% em 04/12 e 79,9% em 17/12. O adiamento da cobrança não reduziu o destaque. Em outubro a Receita falava em 86%, mas aquele número considerava só empresas obrigadas, então as séries não são comparáveis.",
    "impacto": "baixo",
    "link": "https://www.opovo.com.br/noticias/economia/2026/12/28/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria.html"
+  },
+  {
+   "data": "2026-12-28",
+   "orgao": "Portal DF-e",
+   "tipo": "Nota técnica",
+   "titulo": "NT 2026.007 v1.12: autorização da NF-e sem inscrição estadual e exceção da rejeição 695",
+   "resumo": "Nova versão da nota técnica da NF-e e NFC-e emitidas por contribuinte só do IBS e da CBS, sem inscrição estadual. A autorização fica na SVRS, exceto para quem é do RS, que usa os web services da SEFAZ-RS. Uma nova exceção afasta a regra NA01-30 (rejeição 695) em notas de devolução desses contribuintes. Testes até 11/01 e produção em 18/01/2027, segundo consultoria; não foi possível conferir o texto oficial no portal.",
+   "impacto": "medio",
+   "link": "https://inventti.com.br/reforma-tributaria-nt-2026-007-v1-12-ajusta-a-nf-e-sem-ie-e-as-validacoes-da-lcc-rfb/"
+  },
+  {
+   "data": "2026-12-23",
+   "orgao": "CFC + Fenacon",
+   "tipo": "Ofício",
+   "titulo": "CFC e Fenacon pedem que regras de transição sigam até 28/02/2027",
+   "resumo": "Nos Ofícios nº 2170 e 2171, enviados à Receita e ao Comitê Gestor depois do adiamento, as entidades pedem que normas presas a 31/12/2026 passem a valer até 28/02/2027. Entre os pontos estão a revisão do redutor de ajuste do Ato Conjunto nº 11 e as regras de imóveis em estoque ou em construção e dos custos de obra. Até hoje não houve resposta publicada.",
+   "impacto": "medio",
+   "link": "https://fenacon.org.br/wp-content/uploads/2026/12/fenacon_cfc_reforma_tributaria_Oficio_N__2171.pdf"
   }
  ],
  "eventos": [
@@ -3235,6 +3280,12 @@
    "titulo": "NT 2027.001: campos de valor final em produção (CT-e, BP-e, NF3e, NFCom, NFAg, NFGás)",
    "orgao": "Portal DF-e",
    "tipo": "vigencia"
+  },
+  {
+   "data": "2027-01-18",
+   "titulo": "NT 2026.007 v1.12: ajustes da NF-e sem inscrição estadual em produção (segundo consultoria)",
+   "orgao": "Portal DF-e",
+   "tipo": "vigencia"
   }
  ],
  "normas": [
@@ -3805,6 +3856,11 @@
    "nt": "NT 2027.001 v1.00 (CT-e, BP-e, NF3e, NFCom, NFAg, NFGás)",
    "assunto": "Valor final do serviço (bruto + CBS e IBS da prestação) e aceitação de alíquotas de 2026 ou 2027 até 28/02/2027",
    "producao": "Teste em 08/02/2027 e produção em 01/03/2027, segundo consultoria; conferir no portal oficial"
+  },
+  {
+   "nt": "NT 2026.007 v1.12 (NF-e/NFC-e)",
+   "assunto": "NF-e sem inscrição estadual de contribuinte só do IBS e da CBS: autorização na SVRS (SEFAZ-RS para quem é do RS) e exceção da rejeição 695 na devolução",
+   "producao": "Testes até 11/01/2027 e produção em 18/01/2027, segundo consultoria; conferir no portal oficial"
   }
  ],
  "sap": [
@@ -4004,7 +4060,7 @@
    "quem": "RFB + CGIBS",
    "prazo": "2027-02-28",
    "status": "Comunicado de 23/12 respondeu parte; atos serão ajustados",
-   "nota": "O comunicado conjunto de 23/12 definiu: destaque de CBS e IBS sem recolhimento até 28/02, proteção contra penalidades até 28/02, crédito de PIS/Cofins de jan–fev usável na CBS e cashback só a partir de março. Ainda faltam os atos que ajustam o calendário de estimativa e saldo da CBS do Ato nº 15 (26/02 e 31/03), a DeRE de jan–fev, a data-base do estoque de abertura e a nova instrução normativa sobre os créditos."
+   "nota": "O comunicado conjunto de 23/12 definiu: destaque de CBS e IBS sem recolhimento até 28/02, proteção contra penalidades até 28/02, crédito de PIS/Cofins de jan–fev usável na CBS e cashback só a partir de março. Ainda faltam os atos que ajustam o calendário de estimativa e saldo da CBS do Ato nº 15 (26/02 e 31/03), a DeRE de jan–fev, a data-base do estoque de abertura e a nova instrução normativa sobre os créditos. Em 23/12, CFC e Fenacon (Ofícios nº 2170 e 2171) pediram também que regras de transição presas a 31/12/2026, como as de imóveis e o redutor de ajuste, sigam até 28/02/2027."
   },
   {
    "tema": "Lista definitiva dos produtos com IPI em 2027",
