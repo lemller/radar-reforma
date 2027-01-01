@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
@@ -996,6 +996,32 @@
     "Projeto: mantenha o plantão das primeiras notas de 01 e 02/01, confirme que os documentos saem com CBS 10,4% e IBS 0,1% de 2027 (ou 2026, aceitas até 28/02) e acompanhe o DOU de hoje e de 02/01.",
     "Prazos próximos: beta reabre em 04/01; eventos da NT 2026.011 e ajustes da NT 2026.007 em teste em 11/01 e em produção em 18/01; DeRE de dezembro vence em 15/01/2027."
    ]
+  },
+  {
+   "data": "2027-01-01",
+   "manchete": "Primeiro dia de 2027 sem cobrança de CBS, IBS e Imposto Seletivo, que só começa em 01/03. A revisão localizou o Ato Conjunto RFB/CGIBS nº 28 (DOU extra de 29/12), que formaliza até 28/02/2027 a proteção do programa de conformidade de 2026.",
+   "mudou": [
+    "Ato Conjunto RFB/CGIBS nº 28, de 29/12/2026 (registro tardio, DOU extra): aplica de 01/01 a 28/02/2027 as regras do programa de conformidade de 2026 (Ato Conjunto nº 5) enquanto valer o acordo homologado no STF, e dá até 28/02/2027 para corrigir as inconsistências apontadas pelo fisco. Foi aprovado no mesmo dia na 26ª reunião extraordinária do Conselho Superior do CGIBS e vale desde a publicação.",
+    "Nenhum outro ato conjunto, instrução normativa, resolução do CGIBS, nota técnica ou nota SAP novo foi localizado entre 30/12 e a manhã de 01/01."
+   ],
+   "naoMudou": [
+    "Nada é cobrado em janeiro e fevereiro: CBS, IBS e Imposto Seletivo começam em 01/03/2027, pelo acordo homologado por Toffoli em 21/12. O referendo no plenário físico do STF segue sem data.",
+    "CBS (10,4%) e IBS (0,1%) continuam informados nas notas, sem recolhimento. PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS seguem como em 2026. NF-e e NFC-e aceitam alíquotas de 2026 ou 2027 até 28/02.",
+    "O programa de conformidade de 2027 (Ato Conjunto nº 9) continua valendo até 31/12/2027; o Ato nº 28 só acrescenta as regras de 2026 para jan–fev.",
+    "PLPs 342 e 45 e o teto do Simples parados na Câmara até fevereiro."
+   ],
+   "falta": [
+    "Atos prometidos no comunicado de 23/12: novo calendário de pagamento da CBS (Ato nº 15), DeRE de jan–fev, data-base do estoque de abertura e ajuste da instrução normativa sobre o crédito de PIS/Cofins de jan–fev.",
+    "Resposta da Receita e do CGIBS ao pedido do CFC e da Fenacon para levar até 28/02 as regras de transição que venceram em 31/12 (imóveis, redutor de ajuste). O Ato nº 28 não trata disso.",
+    "Decreto com a lista definitiva de produtos com IPI em 2027 (ZFM) e ato definitivo do cashback.",
+    "Data do julgamento do acordo no plenário físico do STF e sanção da LOA de 2027."
+   ],
+   "acoes": [
+    "Fiscal: registre o Ato Conjunto nº 28 na matriz de riscos. Se o fisco apontou inconsistências em documentos ou na DeRE, o prazo para corrigir é 28/02/2027; monte a lista de pendências agora.",
+    "Projeto: confira as primeiras notas de 2027 (CBS 10,4% e IBS 0,1%, ou alíquotas de 2026, aceitas até 28/02) e as rejeições dos primeiros dias no monitor da mensageria.",
+    "SAP/NF-e: prepare os testes de 04/01 no beta e, para quem emite sem inscrição estadual, a troca de endereço (SEFAZ-RS ou SVRS) e a exceção da rejeição 695 da NT 2026.007 v1.12 antes de 18/01.",
+    "Prazos próximos: beta reabre em 04/01; eventos da NT 2026.011 em teste em 11/01 e em produção em 18/01; DeRE de dezembro vence em 15/01/2027."
+   ]
   }
  ],
  "meses": [
@@ -1009,11 +1035,11 @@
   },
   {
    "mes": "2026-12",
-   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 27, as Portarias Conjuntas nº 16 e 17 e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; o referendo foi para o plenário físico, sem suspender o adiamento. Em 23/12 Receita e CGIBS explicaram as regras de jan–fev, e CFC e Fenacon pediram para estender as regras de transição até 28/02. No fim do mês saíram a NT 2027.001 e novas versões das NTs 2026.011 e 2026.007."
+   "resumo": "Reta final antes da virada. Saíram os regulamentos 2.0, a CBS de referência de 10,5%, a Lei nº 15.588 (Imposto Seletivo), os Atos Conjuntos nº 12 a 28 (o nº 28, de 29/12, estende as regras de conformidade de 2026 até 28/02/2027), as Portarias Conjuntas nº 16 e 17 e a LC 242/2026. Em 21/12 Toffoli homologou o acordo que leva a cobrança de CBS, IBS e IS a 01/03/2027; o referendo foi para o plenário físico, sem suspender o adiamento. Em 23/12 Receita e CGIBS explicaram as regras de jan–fev, e CFC e Fenacon pediram para estender as regras de transição até 28/02. No fim do mês saíram a NT 2027.001 e novas versões das NTs 2026.011 e 2026.007."
   },
   {
    "mes": "2027-01",
-   "resumo": "Com o acordo homologado no STF, janeiro segue as regras de 2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam e a CBS ainda não é cobrada, mas CBS e IBS continuam informados nas notas. O ambiente beta reabre em 04/01. Estão marcados NFGas e NFAg, o CNPJ técnico, a DeRE de dezembro em 15/01 e, em 18/01, o 1º grupo de eventos da NT 2026.011 e os ajustes da NT 2026.007 v1.12."
+   "resumo": "Com o acordo homologado no STF, janeiro segue as regras de 2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam e a CBS ainda não é cobrada, mas CBS e IBS continuam informados nas notas, com a proteção do Ato Conjunto nº 28 até 28/02. O ambiente beta reabre em 04/01. Estão marcados NFGas e NFAg, o CNPJ técnico, a DeRE de dezembro em 15/01 e, em 18/01, o 1º grupo de eventos da NT 2026.011 e os ajustes da NT 2026.007 v1.12."
   },
   {
    "mes": "2027-02",
@@ -2468,6 +2494,15 @@
    "resumo": "Nos Ofícios nº 2170 e 2171, enviados à Receita e ao Comitê Gestor depois do adiamento, as entidades pedem que normas presas a 31/12/2026 passem a valer até 28/02/2027. Entre os pontos estão a revisão do redutor de ajuste do Ato Conjunto nº 11 e as regras de imóveis em estoque ou em construção e dos custos de obra. Até hoje não houve resposta publicada.",
    "impacto": "medio",
    "link": "https://fenacon.org.br/wp-content/uploads/2026/12/fenacon_cfc_reforma_tributaria_Oficio_N__2171.pdf"
+  },
+  {
+   "data": "2026-12-29",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 28 leva as regras de conformidade de 2026 até 28/02/2027",
+   "resumo": "Registro tardio. Publicado em edição extra do DOU de 29/12 e aprovado na 26ª reunião extraordinária do Conselho Superior do CGIBS, no mesmo dia. Manda aplicar o Ato Conjunto nº 5 (programa de conformidade de 2026) de 01/01 a 28/02/2027, enquanto valer o acordo homologado no STF nas ADIs 8053 e 8071, e fixa 28/02/2027 como prazo para corrigir as inconsistências apontadas pelo fisco. Vale desde a publicação. É o ato que formaliza a extensão da proteção contra penalidades anunciada no comunicado de 23/12. O Ato Conjunto nº 9 (programa de 2027) continua valendo até 31/12/2027.",
+   "impacto": "alto",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf"
   }
  ],
  "eventos": [
@@ -3286,6 +3321,24 @@
    "titulo": "NT 2026.007 v1.12: ajustes da NF-e sem inscrição estadual em produção (segundo consultoria)",
    "orgao": "Portal DF-e",
    "tipo": "vigencia"
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "Ato Conjunto nº 28 (conformidade de 2026 estendida até 28/02/2027) no DOU extra",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "26ª reunião extraordinária do Conselho Superior do CGIBS aprova o Ato Conjunto nº 28",
+   "orgao": "CGIBS",
+   "tipo": "reuniao"
+  },
+  {
+   "data": "2027-02-28",
+   "titulo": "Prazo para corrigir inconsistências apontadas pelo fisco (Ato Conjunto nº 28)",
+   "orgao": "RFB + CGIBS",
+   "tipo": "prazo"
   }
  ],
  "normas": [
@@ -3398,7 +3451,7 @@
    "data": "2026-12-01",
    "orgao": "RFB + CGIBS",
    "tipo": "Ato conjunto",
-   "status": "Em vigor (efeitos até 31/12/2027); proteção da transição estendida até 28/02/2027 pelo comunicado de 23/12",
+   "status": "Em vigor (efeitos até 31/12/2027); em jan–fev de 2027 valem também as regras de 2026, pelo Ato Conjunto nº 28",
    "resumo": "Regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para 2027."
   },
   {
@@ -3784,6 +3837,14 @@
    "tipo": "Portaria",
    "status": "Em vigor; percentuais para 2027",
    "resumo": "Crédito presumido de CBS (4,48%) e IBS (0,054%) na contratação de transporte de carga de transportador autônomo pessoa física não contribuinte ou MEI."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 28/2026",
+   "data": "2026-12-29",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (DOU extra de 29/12/2026); efeitos de 01/01 a 28/02/2027",
+   "resumo": "Aplica a jan–fev de 2027 as regras do programa de conformidade de 2026 (Ato Conjunto nº 5) e fixa 28/02/2027 como prazo para corrigir inconsistências apontadas pelo fisco."
   }
  ],
  "notasTecnicas": [
@@ -4059,8 +4120,8 @@
    "tema": "Orientações de Receita e CGIBS para jan–fev de 2027",
    "quem": "RFB + CGIBS",
    "prazo": "2027-02-28",
-   "status": "Comunicado de 23/12 respondeu parte; atos serão ajustados",
-   "nota": "O comunicado conjunto de 23/12 definiu: destaque de CBS e IBS sem recolhimento até 28/02, proteção contra penalidades até 28/02, crédito de PIS/Cofins de jan–fev usável na CBS e cashback só a partir de março. Ainda faltam os atos que ajustam o calendário de estimativa e saldo da CBS do Ato nº 15 (26/02 e 31/03), a DeRE de jan–fev, a data-base do estoque de abertura e a nova instrução normativa sobre os créditos. Em 23/12, CFC e Fenacon (Ofícios nº 2170 e 2171) pediram também que regras de transição presas a 31/12/2026, como as de imóveis e o redutor de ajuste, sigam até 28/02/2027."
+   "status": "Comunicado de 23/12 e Ato Conjunto nº 28 responderam parte; demais atos pendentes",
+   "nota": "O comunicado conjunto de 23/12 definiu: destaque de CBS e IBS sem recolhimento até 28/02, proteção contra penalidades até 28/02, crédito de PIS/Cofins de jan–fev usável na CBS e cashback só a partir de março. Ainda faltam os atos que ajustam o calendário de estimativa e saldo da CBS do Ato nº 15 (26/02 e 31/03), a DeRE de jan–fev, a data-base do estoque de abertura e a nova instrução normativa sobre os créditos. Em 23/12, CFC e Fenacon (Ofícios nº 2170 e 2171) pediram também que regras de transição presas a 31/12/2026, como as de imóveis e o redutor de ajuste, sigam até 28/02/2027. Em 29/12 saiu o Ato Conjunto nº 28, que formaliza a proteção contra penalidades até 28/02."
   },
   {
    "tema": "Lista definitiva dos produtos com IPI em 2027",
@@ -4102,7 +4163,7 @@
    "quem": "RFB + CGIBS",
    "prazo": "",
    "status": "Em andamento",
-   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. Saíram, entre outros, os Atos Conjuntos nº 19 a 23 (21/12) e nº 24 a 27 (DOU extra de 23/12: habilitação para exportação, valor de mercado de imóveis, nafta e NFS-e de locações e Simples). O percentual do transportador autônomo saiu na Portaria Conjunta MF/CGIBS nº 16 (DOU extra de 17/12). Ainda faltam, por exemplo, a lista das empresas de aviação regional da LC 242, o ato de alocação de créditos na construção civil fora da incorporação e os ajustes prometidos no comunicado de 23/12."
+   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. Saíram, entre outros, os Atos Conjuntos nº 19 a 23 (21/12) nº 24 a 27 (DOU extra de 23/12: habilitação para exportação, valor de mercado de imóveis, nafta e NFS-e de locações e Simples) e nº 28 (DOU extra de 29/12: conformidade de 2026 estendida até 28/02/2027). O percentual do transportador autônomo saiu na Portaria Conjunta MF/CGIBS nº 16 (DOU extra de 17/12). Ainda faltam, por exemplo, a lista das empresas de aviação regional da LC 242, o ato de alocação de créditos na construção civil fora da incorporação e os ajustes prometidos no comunicado de 23/12."
   },
   {
    "tema": "Limite para compensar tributos federais (LC 239/2026)",
@@ -4143,8 +4204,8 @@
    "tema": "Ato conjunto sem multa para erro de boa-fé em 2027",
    "quem": "RFB + CGIBS",
    "prazo": "",
-   "status": "Proteção estendida até 28/02; ato para 2027 não publicado",
-   "nota": "Segundo o Agronews (16/12), o secretário Robinson Barreirinhas disse que não haverá multa para quem errar de boa-fé em 2027 e que o texto, já discutido com o Comitê Gestor, será um ato nacional. Hoje vale o PNCT (Ato Conjunto nº 9), que afasta penalidade em obrigações acessórias quando há interpretação de boa-fé com fundamento técnico. O comunicado de 23/12 estendeu até 28/02/2027 a proteção contra penalidades da transição, desde que a empresa mostre evolução na emissão correta."
+   "status": "Ato Conjunto nº 28 cobre jan–fev; ato para o resto de 2027 não publicado",
+   "nota": "Segundo o Agronews (16/12), o secretário Robinson Barreirinhas disse que não haverá multa para quem errar de boa-fé em 2027 e que o texto, já discutido com o Comitê Gestor, será um ato nacional. Hoje vale o PNCT (Ato Conjunto nº 9), que afasta penalidade em obrigações acessórias quando há interpretação de boa-fé com fundamento técnico. O comunicado de 23/12 estendeu até 28/02/2027 a proteção contra penalidades da transição, desde que a empresa mostre evolução na emissão correta. Em 29/12, o Ato Conjunto nº 28 formalizou a extensão: de 01/01 a 28/02/2027 valem as regras do programa de conformidade de 2026 (Ato Conjunto nº 5), com prazo até 28/02 para corrigir inconsistências. Para março em diante, segue o Ato Conjunto nº 9."
   },
   {
    "tema": "Mérito das ADIs 8053 e 8071 (adiamento da CBS e do IBS)",
