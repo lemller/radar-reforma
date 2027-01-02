@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01",
+ "atualizado": "2027-01-02",
  "marco": {
   "data": "2027-03-01",
   "rotulo": "para a CBS, o IBS e o Imposto Seletivo começarem a ser cobrados e o PIS/Cofins acabar (acordo homologado por Toffoli em 21/12 e em vigor; o referendo foi para o plenário físico do STF, sem data)"
@@ -1022,6 +1022,35 @@
     "SAP/NF-e: prepare os testes de 04/01 no beta e, para quem emite sem inscrição estadual, a troca de endereço (SEFAZ-RS ou SVRS) e a exceção da rejeição 695 da NT 2026.007 v1.12 antes de 18/01.",
     "Prazos próximos: beta reabre em 04/01; eventos da NT 2026.011 em teste em 11/01 e em produção em 18/01; DeRE de dezembro vence em 15/01/2027."
    ]
+  },
+  {
+   "data": "2027-01-02",
+   "manchete": "Revisão do fim de ano achou três atos conjuntos que faltavam no radar: o nº 29 fixa as alíquotas de 2027 (CBS 10,4%, IBS 0,05% estadual e 0,05% municipal) e o nº 30 troca as datas de 31/12/2026 e 01/01/2027 de atos anteriores por 28/02 e 01/03/2027, inclusive o CNPJ obrigatório da pessoa física.",
+   "mudou": [
+    "Ato Conjunto RFB/CGIBS nº 29, de 29/12/2026 (registro tardio, DOU extra): alíquotas para fatos geradores de 2027. CBS de 10,4% (referência de 10,5% menos 0,1 ponto), IBS de 0,05% estadual e 0,05% municipal, serviços financeiros com alíquota agregada de 10,85% e redutor de 39,7% nas compras públicas. A cobrança só começa em 01/03/2027.",
+    "Ato Conjunto RFB/CGIBS nº 30, de 30/12/2026 (registro tardio, DOU extra): onde atos conjuntos anteriores diziam 31/12/2026 e 01/01/2027, passa a valer 28/02/2027 e 01/03/2027. No Ato nº 11 (valor de mercado de imóveis para o redutor de ajuste), as transações de referência vão até 28/02/2027. O CNPJ obrigatório da pessoa física contribuinte passa a valer em 01/03/2027. Vale desde a publicação.",
+    "Ato Conjunto RFB/CGIBS nº 31, de 30/12/2026: IBS e CBS dos combustíveis líquidos vendidos por litro são calculados sobre o volume convertido a 20 °C, com fator de correção por estado.",
+    "Ato Conjunto RFB/CGIBS nº 33, de 30/12/2026: nas remessas internacionais com DIR, o destinatário paga CBS e IBS aos Correios ou ao courier, que entrega comprovante com os tributos separados.",
+    "Nenhuma instrução normativa, nota técnica, nota SAP ou decisão do STF nova foi localizada em 01 e 02/01."
+   ],
+   "naoMudou": [
+    "Nada é cobrado em janeiro e fevereiro: CBS, IBS e Imposto Seletivo começam em 01/03/2027 pelo acordo homologado por Toffoli. O referendo no plenário físico do STF segue sem data (expectativa de fevereiro).",
+    "As alíquotas do Ato nº 29 (CBS 10,4% e IBS 0,1%) são as mesmas que já estavam sendo destacadas nas notas; o ato só as formaliza. NF-e e NFC-e aceitam alíquotas de 2026 ou 2027 até 28/02.",
+    "Os demais marcos das obrigações acessórias (DeRE, documentos fiscais, cronograma das notas técnicas) não mudaram com o Ato nº 30, segundo resumo do Atlas Público.",
+    "O calendário de pagamento da CBS do Ato nº 15 (estimativa em 26/02) continua no texto; nenhum ato o alterou até agora."
+   ],
+   "falta": [
+    "Novo calendário de pagamento da CBS (Ato nº 15), DeRE de jan–fev e data-base do estoque de abertura, prometidos no comunicado de 23/12.",
+    "Confirmar a lista exata de atos conjuntos alcançados pelo Ato nº 30 e o conteúdo do Ato Conjunto nº 32, que não foi localizado.",
+    "Decreto com a lista definitiva de produtos com IPI em 2027 (ZFM), ato definitivo do cashback e sanção da LOA de 2027.",
+    "Data do julgamento do acordo no plenário físico do STF."
+   ],
+   "acoes": [
+    "SAP/fiscal: confira se as alíquotas parametrizadas para 2027 (CBS 10,4%; IBS 0,05% UF e 0,05% município; regimes específicos e redutor de 39,7% em compras públicas) batem com o Ato Conjunto nº 29.",
+    "Fiscal/imobiliário: revise cálculos do redutor de ajuste e do valor de mercado de imóveis com as novas datas do Ato nº 30 (transações até 28/02/2027).",
+    "Projeto: avise pessoas físicas contribuintes (locadores, autônomos) que o CNPJ obrigatório passou para 01/03/2027. Distribuidoras e postos: avaliem o fator de conversão a 20 °C do Ato nº 31.",
+    "Prazos próximos: beta reabre em 04/01; eventos da NT 2026.011 em teste em 11/01 e em produção em 18/01; DeRE de dezembro vence em 15/01/2027."
+   ]
   }
  ],
  "meses": [
@@ -1039,7 +1068,7 @@
   },
   {
    "mes": "2027-01",
-   "resumo": "Com o acordo homologado no STF, janeiro segue as regras de 2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS continuam e a CBS ainda não é cobrada, mas CBS e IBS continuam informados nas notas, com a proteção do Ato Conjunto nº 28 até 28/02. O ambiente beta reabre em 04/01. Estão marcados NFGas e NFAg, o CNPJ técnico, a DeRE de dezembro em 15/01 e, em 18/01, o 1º grupo de eventos da NT 2026.011 e os ajustes da NT 2026.007 v1.12."
+   "resumo": "Janeiro sem cobrança: CBS (10,4%) e IBS (0,1%) só informados nas notas, pelas alíquotas do Ato Conjunto nº 29, e PIS, Cofins, IPI, ICMS e ISS como em 2026. Os Atos Conjuntos nº 28 e 30 levaram a proteção da transição e as datas de atos anteriores para 28/02 e 01/03. O beta reabre em 04/01, a DeRE de dezembro vence em 15/01 e os eventos da NT 2026.011 entram em teste em 11/01 e em produção em 18/01."
   },
   {
    "mes": "2027-02",
@@ -2503,6 +2532,42 @@
    "resumo": "Registro tardio. Publicado em edição extra do DOU de 29/12 e aprovado na 26ª reunião extraordinária do Conselho Superior do CGIBS, no mesmo dia. Manda aplicar o Ato Conjunto nº 5 (programa de conformidade de 2026) de 01/01 a 28/02/2027, enquanto valer o acordo homologado no STF nas ADIs 8053 e 8071, e fixa 28/02/2027 como prazo para corrigir as inconsistências apontadas pelo fisco. Vale desde a publicação. É o ato que formaliza a extensão da proteção contra penalidades anunciada no comunicado de 23/12. O Ato Conjunto nº 9 (programa de 2027) continua valendo até 31/12/2027.",
    "impacto": "alto",
    "link": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf"
+  },
+  {
+   "data": "2026-12-29",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 29 fixa as alíquotas de CBS e IBS para 2027",
+   "resumo": "Registro tardio (DOU extra de 29/12, edição B). Vale para fatos geradores de 01/01 a 31/12/2027. IBS: 0,05% estadual e 0,05% municipal (0,1% no DF). CBS: referência de 10,5% (Resolução do Senado nº 61/2026) menos 0,1 ponto, ou seja, 10,4%. Traz alíquotas por regime: serviços financeiros com alíquota agregada de 10,85% e redutor uniforme de 39,7% nas compras da administração pública direta, autarquias e fundações, entre outras. Há pequenas diferenças entre consultorias em alguns percentuais específicos (ex.: serviços financeiros quando há ISS); conferir no texto oficial. Cobrança só a partir de 01/03/2027, pelo acordo no STF.",
+   "impacto": "alto",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf"
+  },
+  {
+   "data": "2026-12-30",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 30 ajusta datas de atos anteriores ao início da cobrança em 01/03/2027",
+   "resumo": "Registro tardio (DOU extra de 30/12; no site do CGIBS em 31/12). Aprovado na reunião extraordinária do Conselho Superior do CGIBS de 30/12. Em atos conjuntos anteriores, as referências a 31/12/2026 e 01/01/2027 passam a ser lidas como 28/02/2027 e 01/03/2027. No Ato nº 11 (valor de mercado de imóveis), as transações de referência vão de 01/09/2026 a 28/02/2027. A inscrição obrigatória da pessoa física no CNPJ como contribuinte ou responsável passa a começar em 01/03/2027. Segundo o Atlas Público, os demais marcos das obrigações acessórias ficam mantidos. Saldo a recuperar em 28/02/2027 não é aproveitado na apuração seguinte nem ressarcido (trecho visto apenas em resumo; conferir no texto). Atende em parte o pedido de CFC e Fenacon de 23/12.",
+   "impacto": "alto",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf"
+  },
+  {
+   "data": "2026-12-30",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 31: volume de combustíveis convertido a 20 °C",
+   "resumo": "Registro tardio. Define que o IBS e a CBS dos combustíveis líquidos vendidos por litro, no regime específico, são calculados sobre o volume convertido à temperatura de 20 °C, com um fator de correção por estado (anexo do ato). Aprovado na reunião extraordinária do Conselho Superior do CGIBS de 30/12.",
+   "impacto": "medio",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf"
+  },
+  {
+   "data": "2026-12-30",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "titulo": "Ato Conjunto RFB/CGIBS nº 33: CBS e IBS nas remessas internacionais com DIR",
+   "resumo": "Registro tardio (DOU extra de 30/12). Trata das remessas internacionais despachadas com Declaração de Importação de Remessa (DIR): o destinatário paga CBS e IBS aos Correios ou à empresa de courier, que deve entregar demonstrativo e comprovante com os tributos separados. Vale desde a publicação. Informações de resumo do Atlas Público; o texto oficial não foi conferido.",
+   "impacto": "baixo",
+   "link": "https://atlaspublico.com.br/regulacao/dou/ato-conjunto-rfb-cgibs-n-33-de-30-de-dezembro-de-2026-1080584"
   }
  ],
  "eventos": [
@@ -3035,8 +3100,8 @@
    "tipo": "vigencia"
   },
   {
-   "data": "2027-01-01",
-   "titulo": "CNPJ técnico obrigatório para pessoas físicas nas hipóteses da lei",
+   "data": "2027-03-01",
+   "titulo": "CNPJ obrigatório para pessoas físicas contribuintes ou responsáveis (adiado de 01/01 pelo Ato Conjunto nº 30)",
    "orgao": "Receita Federal",
    "tipo": "vigencia"
   },
@@ -3339,6 +3404,24 @@
    "titulo": "Prazo para corrigir inconsistências apontadas pelo fisco (Ato Conjunto nº 28)",
    "orgao": "RFB + CGIBS",
    "tipo": "prazo"
+  },
+  {
+   "data": "2026-12-29",
+   "titulo": "Ato Conjunto nº 29 (alíquotas de CBS e IBS de 2027) no DOU extra",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-30",
+   "titulo": "Atos Conjuntos nº 30, 31 e 33 no DOU extra (datas ajustadas a 01/03, combustíveis a 20 °C, remessas com DIR)",
+   "orgao": "RFB + CGIBS",
+   "tipo": "publicacao"
+  },
+  {
+   "data": "2026-12-30",
+   "titulo": "Reunião extraordinária do Conselho Superior do CGIBS aprova os Atos Conjuntos nº 30 e 31",
+   "orgao": "CGIBS",
+   "tipo": "reuniao"
   }
  ],
  "normas": [
@@ -3539,7 +3622,7 @@
    "data": "2026-12-09",
    "orgao": "RFB + CGIBS",
    "tipo": "Ato conjunto",
-   "status": "Em vigor (a CNM cita o DOU de 11/12; o site do CGIBS indica publicação em 14/12)",
+   "status": "Alterado (Ato Conjunto nº 30/2026: datas levadas a 28/02 e 01/03/2027; transações de 01/09/2026 a 28/02/2027)",
    "resumo": "Regras para estimar e comprovar o valor de mercado de imóveis sem valor de referência no CIB em 31/12/2026, para o redutor de ajuste do IBS e da CBS."
   },
   {
@@ -3845,6 +3928,38 @@
    "tipo": "Ato conjunto",
    "status": "Em vigor (DOU extra de 29/12/2026); efeitos de 01/01 a 28/02/2027",
    "resumo": "Aplica a jan–fev de 2027 as regras do programa de conformidade de 2026 (Ato Conjunto nº 5) e fixa 28/02/2027 como prazo para corrigir inconsistências apontadas pelo fisco."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 29/2026",
+   "data": "2026-12-29",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (DOU extra de 29/12/2026); fatos geradores de 2027",
+   "resumo": "Alíquotas de 2027: CBS 10,4% (referência 10,5% menos 0,1 ponto), IBS 0,05% estadual e 0,05% municipal, e alíquotas dos regimes diferenciados e específicos (ex.: redutor de 39,7% nas compras públicas)."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 30/2026",
+   "data": "2026-12-30",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (DOU extra de 30/12/2026)",
+   "resumo": "Troca as datas de 31/12/2026 e 01/01/2027 de atos conjuntos anteriores por 28/02 e 01/03/2027; CNPJ obrigatório da pessoa física a partir de 01/03/2027."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 31/2026",
+   "data": "2026-12-30",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor",
+   "resumo": "Conversão a 20 °C do volume de combustíveis líquidos para o cálculo do IBS e da CBS no regime específico."
+  },
+  {
+   "norma": "Ato Conjunto RFB/CGIBS nº 33/2026",
+   "data": "2026-12-30",
+   "orgao": "RFB + CGIBS",
+   "tipo": "Ato conjunto",
+   "status": "Em vigor (DOU extra de 30/12/2026)",
+   "resumo": "Pagamento de CBS e IBS nas remessas internacionais com DIR, por meio dos Correios ou do courier."
   }
  ],
  "notasTecnicas": [
@@ -4120,8 +4235,8 @@
    "tema": "Orientações de Receita e CGIBS para jan–fev de 2027",
    "quem": "RFB + CGIBS",
    "prazo": "2027-02-28",
-   "status": "Comunicado de 23/12 e Ato Conjunto nº 28 responderam parte; demais atos pendentes",
-   "nota": "O comunicado conjunto de 23/12 definiu: destaque de CBS e IBS sem recolhimento até 28/02, proteção contra penalidades até 28/02, crédito de PIS/Cofins de jan–fev usável na CBS e cashback só a partir de março. Ainda faltam os atos que ajustam o calendário de estimativa e saldo da CBS do Ato nº 15 (26/02 e 31/03), a DeRE de jan–fev, a data-base do estoque de abertura e a nova instrução normativa sobre os créditos. Em 23/12, CFC e Fenacon (Ofícios nº 2170 e 2171) pediram também que regras de transição presas a 31/12/2026, como as de imóveis e o redutor de ajuste, sigam até 28/02/2027. Em 29/12 saiu o Ato Conjunto nº 28, que formaliza a proteção contra penalidades até 28/02."
+   "status": "Comunicado de 23/12 e Atos Conjuntos nº 28 e 30 responderam parte; demais atos pendentes",
+   "nota": "O comunicado conjunto de 23/12 definiu: destaque de CBS e IBS sem recolhimento até 28/02, proteção contra penalidades até 28/02, crédito de PIS/Cofins de jan–fev usável na CBS e cashback só a partir de março. Ainda faltam os atos que ajustam o calendário de estimativa e saldo da CBS do Ato nº 15 (26/02 e 31/03), a DeRE de jan–fev, a data-base do estoque de abertura e a nova instrução normativa sobre os créditos. Em 23/12, CFC e Fenacon (Ofícios nº 2170 e 2171) pediram também que regras de transição presas a 31/12/2026, como as de imóveis e o redutor de ajuste, sigam até 28/02/2027. Em 29/12 saiu o Ato Conjunto nº 28, que formaliza a proteção contra penalidades até 28/02. Em 30/12 saiu o Ato Conjunto nº 30, que troca as datas de 31/12/2026 e 01/01/2027 de atos anteriores por 28/02 e 01/03/2027 (inclui o Ato nº 11 de imóveis e o CNPJ da pessoa física). Não foi localizado ato que mude o calendário de pagamento do Ato nº 15 nem a DeRE de jan–fev."
   },
   {
    "tema": "Lista definitiva dos produtos com IPI em 2027",
@@ -4163,7 +4278,7 @@
    "quem": "RFB + CGIBS",
    "prazo": "",
    "status": "Em andamento",
-   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. Saíram, entre outros, os Atos Conjuntos nº 19 a 23 (21/12) nº 24 a 27 (DOU extra de 23/12: habilitação para exportação, valor de mercado de imóveis, nafta e NFS-e de locações e Simples) e nº 28 (DOU extra de 29/12: conformidade de 2026 estendida até 28/02/2027). O percentual do transportador autônomo saiu na Portaria Conjunta MF/CGIBS nº 16 (DOU extra de 17/12). Ainda faltam, por exemplo, a lista das empresas de aviação regional da LC 242, o ato de alocação de créditos na construção civil fora da incorporação e os ajustes prometidos no comunicado de 23/12."
+   "nota": "A Receita anunciou cerca de 30 atos conjuntos até o fim de 2026. Saíram, entre outros, os Atos Conjuntos nº 19 a 23 (21/12) nº 24 a 27 (DOU extra de 23/12: habilitação para exportação, valor de mercado de imóveis, nafta e NFS-e de locações e Simples) e nº 28 (DOU extra de 29/12: conformidade de 2026 estendida até 28/02/2027). O percentual do transportador autônomo saiu na Portaria Conjunta MF/CGIBS nº 16 (DOU extra de 17/12). Ainda faltam, por exemplo, a lista das empresas de aviação regional da LC 242, o ato de alocação de créditos na construção civil fora da incorporação e os ajustes prometidos no comunicado de 23/12. Depois vieram o nº 29 (alíquotas de 2027), o nº 30 (datas ajustadas a 01/03/2027), o nº 31 (combustíveis a 20 °C) e o nº 33 (remessas com DIR), de 29 e 30/12. O conteúdo do nº 32 não foi localizado."
   },
   {
    "tema": "Limite para compensar tributos federais (LC 239/2026)",
